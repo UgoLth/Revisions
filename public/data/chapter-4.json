@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "c4-001",
+    "chapter": 4,
+    "section": "4.1",
+    "level": 1,
+    "stem": "Le portail a été installé et répond aux tests techniques. Quel résultat est directement établi ?",
+    "options": [
+      "Livraison technique",
+      "Adoption effective",
+      "Bénéfice métier",
+      "Gestion du changement"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un outil disponible, son usage réel et ses bénéfices sont trois résultats distincts. Le changement accompagne leur articulation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-002",
+    "chapter": 4,
+    "section": "4.1",
+    "level": 2,
+    "stem": "Les agents traitent leurs dossiers via le portail plutôt que dans les fichiers parallèles. Quel résultat est observé ?",
+    "options": [
+      "Livraison technique",
+      "Adoption effective",
+      "Bénéfice métier",
+      "Gestion du changement"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un outil disponible, son usage réel et ses bénéfices sont trois résultats distincts. Le changement accompagne leur articulation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-003",
+    "chapter": 4,
+    "section": "4.1",
+    "level": 2,
+    "stem": "Le taux de dossiers incomplets diminue après vérification sur un périmètre comparable. Quel type de résultat mesure-t-on ?",
+    "options": [
+      "Livraison technique",
+      "Adoption effective",
+      "Bénéfice métier",
+      "Gestion du changement"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un outil disponible, son usage réel et ses bénéfices sont trois résultats distincts. Le changement accompagne leur articulation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-004",
+    "chapter": 4,
+    "section": "4.1",
+    "level": 1,
+    "stem": "Une démarche prépare les rôles, la formation et le passage au fonctionnement cible. Comment la nommer ?",
+    "options": [
+      "Livraison technique",
+      "Adoption effective",
+      "Bénéfice métier",
+      "Gestion du changement"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un outil disponible, son usage réel et ses bénéfices sont trois résultats distincts. Le changement accompagne leur articulation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-005",
+    "chapter": 4,
+    "section": "4.1",
+    "level": 2,
+    "stem": "Le portail est accessible, mais les agents ne l’utilisent pas. Quelles dimensions cet écart oblige-t-il à distinguer ?",
+    "options": [
+      "Livraison technique",
+      "Adoption effective",
+      "Bénéfice métier",
+      "Gestion du changement"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un outil disponible, son usage réel et ses bénéfices sont trois résultats distincts. Le changement accompagne leur articulation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-006",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 1,
+    "stem": "On définit les objectifs, le périmètre, les contraintes et la gouvernance. Quelle phase est décrite ?",
+    "options": [
+      "Cadrage",
+      "Analyse des besoins",
+      "Conception",
+      "Tests / recette"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le cadrage fixe les limites ; l’analyse recueille les besoins ; la conception définit la solution ; les tests vérifient son acceptation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-007",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "On recueille et clarifie ce que le métier attend du futur portail. Quelle phase est décrite ?",
+    "options": [
+      "Cadrage",
+      "Analyse des besoins",
+      "Conception",
+      "Tests / recette"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le cadrage fixe les limites ; l’analyse recueille les besoins ; la conception définit la solution ; les tests vérifient son acceptation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-008",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "On transforme les exigences en modèle du fonctionnement cible. Quelle phase est décrite ?",
+    "options": [
+      "Cadrage",
+      "Analyse des besoins",
+      "Conception",
+      "Tests / recette"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le cadrage fixe les limites ; l’analyse recueille les besoins ; la conception définit la solution ; les tests vérifient son acceptation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-009",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "On exécute des scénarios pour vérifier les exigences impératives. Quelle phase est décrite ?",
+    "options": [
+      "Cadrage",
+      "Analyse des besoins",
+      "Conception",
+      "Tests / recette"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le cadrage fixe les limites ; l’analyse recueille les besoins ; la conception définit la solution ; les tests vérifient son acceptation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-010",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Pour connaître d’abord les besoins puis vérifier que le résultat y répond, quelles phases sont indispensables ?",
+    "options": [
+      "Cadrage",
+      "Analyse des besoins",
+      "Conception",
+      "Tests / recette"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Le cadrage fixe les limites ; l’analyse recueille les besoins ; la conception définit la solution ; les tests vérifient son acceptation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-011",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 1,
+    "stem": "Le portail de demandes est un résultat concret que l’équipe doit fournir. De quoi s’agit-il ?",
+    "options": [
+      "Livrable",
+      "Critère d’acceptation",
+      "Périmètre",
+      "Exploitation et maintien du service"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un livrable est un résultat à fournir ; un critère le valide ; le périmètre fixe les inclusions/exclusions. Le service continue après le projet.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-012",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "« Un utilisateur peut soumettre puis suivre sa demande » sert à valider le portail. De quoi s’agit-il ?",
+    "options": [
+      "Livrable",
+      "Critère d’acceptation",
+      "Périmètre",
+      "Exploitation et maintien du service"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un livrable est un résultat à fournir ; un critère le valide ; le périmètre fixe les inclusions/exclusions. Le service continue après le projet.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-013",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Le projet couvre les demandes internes mais exclut les achats fournisseurs. Quel élément est défini ?",
+    "options": [
+      "Livrable",
+      "Critère d’acceptation",
+      "Périmètre",
+      "Exploitation et maintien du service"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un livrable est un résultat à fournir ; un critère le valide ; le périmètre fixe les inclusions/exclusions. Le service continue après le projet.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-014",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Le projet est clôturé, mais la disponibilité et la sécurité doivent être maintenues. Quelle activité se poursuit ?",
+    "options": [
+      "Livrable",
+      "Critère d’acceptation",
+      "Périmètre",
+      "Exploitation et maintien du service"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un livrable est un résultat à fournir ; un critère le valide ; le périmètre fixe les inclusions/exclusions. Le service continue après le projet.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-015",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Pour éviter de déclarer terminé un résultat non vérifié, quels éléments faut-il associer ?",
+    "options": [
+      "Livrable",
+      "Critère d’acceptation",
+      "Périmètre",
+      "Exploitation et maintien du service"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un livrable est un résultat à fournir ; un critère le valide ; le périmètre fixe les inclusions/exclusions. Le service continue après le projet.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-016",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Les exigences sont stables et les phases sont planifiées principalement l’une après l’autre. Quelle démarche est décrite ?",
+    "options": [
+      "Démarche séquentielle",
+      "Démarche itérative",
+      "Évaluation des bénéfices",
+      "Absence de maintenance après livraison"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une démarche peut être séquentielle ou itérative. La livraison ne supprime ni l’exploitation ni la mesure des effets.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-017",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "L’équipe teste un prototype, recueille les retours puis reprend la conception. Quelle démarche est décrite ?",
+    "options": [
+      "Démarche séquentielle",
+      "Démarche itérative",
+      "Évaluation des bénéfices",
+      "Absence de maintenance après livraison"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une démarche peut être séquentielle ou itérative. La livraison ne supprime ni l’exploitation ni la mesure des effets.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-018",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Après mise en service, on compare les résultats à la situation initiale. Quelle étape est décrite ?",
+    "options": [
+      "Démarche séquentielle",
+      "Démarche itérative",
+      "Évaluation des bénéfices",
+      "Absence de maintenance après livraison"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Une démarche peut être séquentielle ou itérative. La livraison ne supprime ni l’exploitation ni la mesure des effets.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-019",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 2,
+    "stem": "Un projet considère que les correctifs et la sécurité deviennent inutiles après la mise en service. Quelle erreur est commise ?",
+    "options": [
+      "Démarche séquentielle",
+      "Démarche itérative",
+      "Évaluation des bénéfices",
+      "Absence de maintenance après livraison"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Une démarche peut être séquentielle ou itérative. La livraison ne supprime ni l’exploitation ni la mesure des effets.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-020",
+    "chapter": 4,
+    "section": "4.2",
+    "level": 3,
+    "stem": "Des besoins incertains demandent des essais progressifs et une vérification finale des effets. Quelles approches sont pertinentes ?",
+    "options": [
+      "Démarche séquentielle",
+      "Démarche itérative",
+      "Évaluation des bénéfices",
+      "Absence de maintenance après livraison"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Une démarche peut être séquentielle ou itérative. La livraison ne supprime ni l’exploitation ni la mesure des effets.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-021",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 1,
+    "stem": "Une développeuse construit l’interface. Quel rôle RACI décrit la réalisation ?",
+    "options": [
+      "R — réalise",
+      "A — répond du résultat et valide",
+      "C — consulté",
+      "I — informé"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "R exécute, A porte la responsabilité finale, C donne un avis et I reçoit l’information. On recherche généralement un A clair par activité.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-022",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 1,
+    "stem": "La responsable métier porte la responsabilité finale et valide les règles. Quel rôle joue-t-elle ?",
+    "options": [
+      "R — réalise",
+      "A — répond du résultat et valide",
+      "C — consulté",
+      "I — informé"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "R exécute, A porte la responsabilité finale, C donne un avis et I reçoit l’information. On recherche généralement un A clair par activité.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-023",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "La sécurité donne son avis avant une décision, sans responsabilité finale sur l’activité décrite. Quel rôle joue-t-elle ?",
+    "options": [
+      "R — réalise",
+      "A — répond du résultat et valide",
+      "C — consulté",
+      "I — informé"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "R exécute, A porte la responsabilité finale, C donne un avis et I reçoit l’information. On recherche généralement un A clair par activité.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-024",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "Les agents reçoivent la date de déploiement sans participer à cette décision. Quel rôle est décrit ?",
+    "options": [
+      "R — réalise",
+      "A — répond du résultat et valide",
+      "C — consulté",
+      "I — informé"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "R exécute, A porte la responsabilité finale, C donne un avis et I reçoit l’information. On recherche généralement un A clair par activité.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-025",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "Une même personne construit un livrable et en assume aussi la responsabilité finale. Quels rôles cumule-t-elle ?",
+    "options": [
+      "R — réalise",
+      "A — répond du résultat et valide",
+      "C — consulté",
+      "I — informé"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "R exécute, A porte la responsabilité finale, C donne un avis et I reçoit l’information. On recherche généralement un A clair par activité.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-026",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "La responsable d’un service peut bloquer le projet et sera fortement affectée. Quelle approche privilégier ?",
+    "options": [
+      "Associer étroitement un acteur influent et concerné",
+      "Adapter la communication aux attentes",
+      "Attribuer plusieurs autorités finales ambiguës",
+      "Utiliser RACI comme substitut à toute coordination"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La communication dépend du pouvoir, de l’intérêt et des contraintes. RACI clarifie les rôles mais ne remplace pas la coordination.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-027",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "Un groupe utilise rarement le nouvel outil mais doit connaître ses changements. Quel principe guide l’information à lui transmettre ?",
+    "options": [
+      "Associer étroitement un acteur influent et concerné",
+      "Adapter la communication aux attentes",
+      "Attribuer plusieurs autorités finales ambiguës",
+      "Utiliser RACI comme substitut à toute coordination"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La communication dépend du pouvoir, de l’intérêt et des contraintes. RACI clarifie les rôles mais ne remplace pas la coordination.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-028",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "Une activité compte trois personnes qui revendiquent chacune la décision finale sans règle d’arbitrage. Quel défaut apparaît ?",
+    "options": [
+      "Associer étroitement un acteur influent et concerné",
+      "Adapter la communication aux attentes",
+      "Attribuer plusieurs autorités finales ambiguës",
+      "Utiliser RACI comme substitut à toute coordination"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "La communication dépend du pouvoir, de l’intérêt et des contraintes. RACI clarifie les rôles mais ne remplace pas la coordination.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-029",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "Une équipe cesse toute réunion et toute escalade parce qu’elle a produit une matrice RACI. Quelle erreur commet-elle ?",
+    "options": [
+      "Associer étroitement un acteur influent et concerné",
+      "Adapter la communication aux attentes",
+      "Attribuer plusieurs autorités finales ambiguës",
+      "Utiliser RACI comme substitut à toute coordination"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "La communication dépend du pouvoir, de l’intérêt et des contraintes. RACI clarifie les rôles mais ne remplace pas la coordination.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-030",
+    "chapter": 4,
+    "section": "4.3",
+    "level": 2,
+    "stem": "Quelles pratiques favorisent un accompagnement adapté des parties prenantes ?",
+    "options": [
+      "Associer étroitement un acteur influent et concerné",
+      "Adapter la communication aux attentes",
+      "Attribuer plusieurs autorités finales ambiguës",
+      "Utiliser RACI comme substitut à toute coordination"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "La communication dépend du pouvoir, de l’intérêt et des contraintes. RACI clarifie les rôles mais ne remplace pas la coordination.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-031",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 1,
+    "stem": "Le schéma montre les deux saisies manuelles effectivement réalisées aujourd’hui. De quoi s’agit-il ?",
+    "options": [
+      "AS-IS",
+      "TO-BE",
+      "Analyse des écarts",
+      "Choix d’un moyen technique"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "AS-IS décrit le présent, TO-BE le fonctionnement cible, l’analyse des écarts les changements nécessaires ; le logiciel est un moyen.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-032",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 2,
+    "stem": "Le modèle propose une saisie unique, des contrôles et un circuit d’exception. Que décrit-il ?",
+    "options": [
+      "AS-IS",
+      "TO-BE",
+      "Analyse des écarts",
+      "Choix d’un moyen technique"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "AS-IS décrit le présent, TO-BE le fonctionnement cible, l’analyse des écarts les changements nécessaires ; le logiciel est un moyen.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-033",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 2,
+    "stem": "On identifie les nouvelles compétences, données et responsabilités nécessaires entre présent et cible. Quelle analyse mène-t-on ?",
+    "options": [
+      "AS-IS",
+      "TO-BE",
+      "Analyse des écarts",
+      "Choix d’un moyen technique"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "AS-IS décrit le présent, TO-BE le fonctionnement cible, l’analyse des écarts les changements nécessaires ; le logiciel est un moyen.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-034",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 2,
+    "stem": "Après définition du processus cible, on retient une interface pour le mettre en œuvre. Quel type de décision prend-on ?",
+    "options": [
+      "AS-IS",
+      "TO-BE",
+      "Analyse des écarts",
+      "Choix d’un moyen technique"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "AS-IS décrit le présent, TO-BE le fonctionnement cible, l’analyse des écarts les changements nécessaires ; le logiciel est un moyen.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-035",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 3,
+    "stem": "Pour préparer le passage au futur fonctionnement, quels éléments décrivent la cible et les changements nécessaires ?",
+    "options": [
+      "AS-IS",
+      "TO-BE",
+      "Analyse des écarts",
+      "Choix d’un moyen technique"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "AS-IS décrit le présent, TO-BE le fonctionnement cible, l’analyse des écarts les changements nécessaires ; le logiciel est un moyen.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-036",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 2,
+    "stem": "Deux validations redondantes sont fusionnées, mais les commandes à risque gardent un contrôle renforcé. Quel principe est respecté ?",
+    "options": [
+      "Conserver les contrôles utiles",
+      "Prévoir les exceptions et reprises",
+      "Supprimer toutes les validations par principe",
+      "Assimiler le TO-BE à un nom de logiciel"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un processus cible répond aux causes tout en préservant les contrôles et en prévoyant les cas d’échec.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-037",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 2,
+    "stem": "L’intégration peut échouer ; on définit une file d’erreurs et une reprise sans doublon. Quel principe applique-t-on ?",
+    "options": [
+      "Conserver les contrôles utiles",
+      "Prévoir les exceptions et reprises",
+      "Supprimer toutes les validations par principe",
+      "Assimiler le TO-BE à un nom de logiciel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un processus cible répond aux causes tout en préservant les contrôles et en prévoyant les cas d’échec.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-038",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 3,
+    "stem": "Pour accélérer le processus, on retire aussi un contrôle réglementaire indispensable sans analyse. Quelle erreur est commise ?",
+    "options": [
+      "Conserver les contrôles utiles",
+      "Prévoir les exceptions et reprises",
+      "Supprimer toutes les validations par principe",
+      "Assimiler le TO-BE à un nom de logiciel"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un processus cible répond aux causes tout en préservant les contrôles et en prévoyant les cas d’échec.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-039",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 2,
+    "stem": "Le document de cible contient seulement « acheter le produit X », sans activités ni responsabilités. Quelle confusion introduit-il ?",
+    "options": [
+      "Conserver les contrôles utiles",
+      "Prévoir les exceptions et reprises",
+      "Supprimer toutes les validations par principe",
+      "Assimiler le TO-BE à un nom de logiciel"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un processus cible répond aux causes tout en préservant les contrôles et en prévoyant les cas d’échec.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-040",
+    "chapter": 4,
+    "section": "4.4",
+    "level": 3,
+    "stem": "Quelles précautions doivent accompagner une cible reposant sur une saisie unique automatisée ?",
+    "options": [
+      "Conserver les contrôles utiles",
+      "Prévoir les exceptions et reprises",
+      "Supprimer toutes les validations par principe",
+      "Assimiler le TO-BE à un nom de logiciel"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un processus cible répond aux causes tout en préservant les contrôles et en prévoyant les cas d’échec.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-041",
+    "chapter": 4,
+    "section": "4.5",
+    "level": 1,
+    "stem": "Une équipe retire deux champs inutiles d’un formulaire existant. Quelle approche illustre-t-elle ?",
+    "options": [
+      "Amélioration incrémentale",
+      "BPR / refonte fondamentale",
+      "Automatisation de l’ancien fonctionnement",
+      "Vérification des risques de transition"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "BPR repense règles et frontières ; l’incrémental ajuste l’existant. Automatiser les étapes héritées ne constitue pas nécessairement une refonte.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-042",
+    "chapter": 4,
+    "section": "4.5",
+    "level": 2,
+    "stem": "Quatre services sont remplacés par un guichet unique avec de nouvelles responsabilités et règles. Quelle approche est décrite ?",
+    "options": [
+      "Amélioration incrémentale",
+      "BPR / refonte fondamentale",
+      "Automatisation de l’ancien fonctionnement",
+      "Vérification des risques de transition"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "BPR repense règles et frontières ; l’incrémental ajuste l’existant. Automatiser les étapes héritées ne constitue pas nécessairement une refonte.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-043",
+    "chapter": 4,
+    "section": "4.5",
+    "level": 2,
+    "stem": "Les mêmes transferts inutiles sont conservés, mais réalisés par des robots. Quel changement a surtout été effectué ?",
+    "options": [
+      "Amélioration incrémentale",
+      "BPR / refonte fondamentale",
+      "Automatisation de l’ancien fonctionnement",
+      "Vérification des risques de transition"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "BPR repense règles et frontières ; l’incrémental ajuste l’existant. Automatiser les étapes héritées ne constitue pas nécessairement une refonte.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-044",
+    "chapter": 4,
+    "section": "4.5",
+    "level": 2,
+    "stem": "Avant une refonte, on examine continuité d’activité, contrôles et conséquences sociales. Quelle étape est décrite ?",
+    "options": [
+      "Amélioration incrémentale",
+      "BPR / refonte fondamentale",
+      "Automatisation de l’ancien fonctionnement",
+      "Vérification des risques de transition"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "BPR repense règles et frontières ; l’incrémental ajuste l’existant. Automatiser les étapes héritées ne constitue pas nécessairement une refonte.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-045",
+    "chapter": 4,
+    "section": "4.5",
+    "level": 3,
+    "stem": "Une refonte radicale nécessite un examen de la continuité et des impacts. Quels éléments faut-il associer ?",
+    "options": [
+      "Amélioration incrémentale",
+      "BPR / refonte fondamentale",
+      "Automatisation de l’ancien fonctionnement",
+      "Vérification des risques de transition"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "BPR repense règles et frontières ; l’incrémental ajuste l’existant. Automatiser les étapes héritées ne constitue pas nécessairement une refonte.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-046",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 1,
+    "stem": "On repère attentes, ressaisies et surtraitements qui n’apportent pas de valeur. Quelle approche mobilise-t-on ?",
+    "options": [
+      "Lean",
+      "PDCA",
+      "Six Sigma / DMAIC",
+      "Méthodes interchangeables sans distinction"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Lean vise la valeur et les gaspillages ; PDCA l’expérimentation ; DMAIC les défauts et la variabilité. Elles peuvent se compléter.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-047",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "Une équipe planifie un essai, le réalise, mesure ses résultats puis ajuste. Quel cycle suit-elle ?",
+    "options": [
+      "Lean",
+      "PDCA",
+      "Six Sigma / DMAIC",
+      "Méthodes interchangeables sans distinction"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Lean vise la valeur et les gaspillages ; PDCA l’expérimentation ; DMAIC les défauts et la variabilité. Elles peuvent se compléter.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-048",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "Une démarche définit un défaut, mesure, analyse, améliore puis contrôle sa variabilité. Quelle méthode est décrite ?",
+    "options": [
+      "Lean",
+      "PDCA",
+      "Six Sigma / DMAIC",
+      "Méthodes interchangeables sans distinction"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Lean vise la valeur et les gaspillages ; PDCA l’expérimentation ; DMAIC les défauts et la variabilité. Elles peuvent se compléter.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-049",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "Un rapport affirme que Lean, PDCA et DMAIC signifient exactement la même chose. Quelle conception adopte-t-il ?",
+    "options": [
+      "Lean",
+      "PDCA",
+      "Six Sigma / DMAIC",
+      "Méthodes interchangeables sans distinction"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Lean vise la valeur et les gaspillages ; PDCA l’expérimentation ; DMAIC les défauts et la variabilité. Elles peuvent se compléter.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-050",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "Pour réduire les gaspillages et tester progressivement une nouvelle procédure, quelles méthodes peuvent être combinées ?",
+    "options": [
+      "Lean",
+      "PDCA",
+      "Six Sigma / DMAIC",
+      "Méthodes interchangeables sans distinction"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Lean vise la valeur et les gaspillages ; PDCA l’expérimentation ; DMAIC les défauts et la variabilité. Elles peuvent se compléter.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-051",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 1,
+    "stem": "On formule l’objectif et l’hypothèse avant le pilote. Quelle phase PDCA est-ce ?",
+    "options": [
+      "Plan",
+      "Do",
+      "Check",
+      "Act"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "PDCA : planifier, réaliser, vérifier, agir/standardiser ou ajuster. La mesure précède la décision de généralisation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-052",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 1,
+    "stem": "On teste le nouveau formulaire dans une petite équipe. Quelle phase est-ce ?",
+    "options": [
+      "Plan",
+      "Do",
+      "Check",
+      "Act"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "PDCA : planifier, réaliser, vérifier, agir/standardiser ou ajuster. La mesure précède la décision de généralisation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-053",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "On compare les délais et les erreurs du pilote à la référence. Quelle phase est-ce ?",
+    "options": [
+      "Plan",
+      "Do",
+      "Check",
+      "Act"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "PDCA : planifier, réaliser, vérifier, agir/standardiser ou ajuster. La mesure précède la décision de généralisation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-054",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "Les résultats sont bons et l’équipe standardise la nouvelle règle. Quelle phase est-ce ?",
+    "options": [
+      "Plan",
+      "Do",
+      "Check",
+      "Act"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "PDCA : planifier, réaliser, vérifier, agir/standardiser ou ajuster. La mesure précède la décision de généralisation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-055",
+    "chapter": 4,
+    "section": "4.6",
+    "level": 2,
+    "stem": "Après un essai, on mesure les résultats puis on décide de modifier la règle. Quelles phases s’enchaînent ?",
+    "options": [
+      "Plan",
+      "Do",
+      "Check",
+      "Act"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "PDCA : planifier, réaliser, vérifier, agir/standardiser ou ajuster. La mesure précède la décision de généralisation.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-056",
+    "chapter": 4,
+    "section": "4.7",
+    "level": 2,
+    "stem": "Une tâche est fréquente, ses règles stables et les données validées ; ses erreurs sont maîtrisables. Quelle orientation est adaptée ?",
+    "options": [
+      "Automatiser avec contrôles",
+      "Simplifier ou stabiliser d’abord",
+      "Assister avec jugement humain",
+      "Surveiller et gérer les exceptions"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’automatisation dépend des règles, de la qualité des données et des conséquences. Elle exige supervision, traçabilité et reprise.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-057",
+    "chapter": 4,
+    "section": "4.7",
+    "level": 2,
+    "stem": "Une procédure change chaque semaine et produit des données incohérentes. Quelle action privilégier avant de l’automatiser ?",
+    "options": [
+      "Automatiser avec contrôles",
+      "Simplifier ou stabiliser d’abord",
+      "Assister avec jugement humain",
+      "Surveiller et gérer les exceptions"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’automatisation dépend des règles, de la qualité des données et des conséquences. Elle exige supervision, traçabilité et reprise.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-058",
+    "chapter": 4,
+    "section": "4.7",
+    "level": 2,
+    "stem": "Un dossier litigieux exige une appréciation contextuelle à fort impact. Quelle approche est préférable ?",
+    "options": [
+      "Automatiser avec contrôles",
+      "Simplifier ou stabiliser d’abord",
+      "Assister avec jugement humain",
+      "Surveiller et gérer les exceptions"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’automatisation dépend des règles, de la qualité des données et des conséquences. Elle exige supervision, traçabilité et reprise.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-059",
+    "chapter": 4,
+    "section": "4.7",
+    "level": 2,
+    "stem": "Un robot fonctionne déjà ; il faut repérer les échecs et traiter les dossiers inhabituels. Quelle activité reste nécessaire ?",
+    "options": [
+      "Automatiser avec contrôles",
+      "Simplifier ou stabiliser d’abord",
+      "Assister avec jugement humain",
+      "Surveiller et gérer les exceptions"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’automatisation dépend des règles, de la qualité des données et des conséquences. Elle exige supervision, traçabilité et reprise.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-060",
+    "chapter": 4,
+    "section": "4.7",
+    "level": 3,
+    "stem": "Des champs obligatoires peuvent être vérifiés automatiquement, mais les dossiers ambigus doivent rester examinés par un agent. Quelles approches combiner ?",
+    "options": [
+      "Automatiser avec contrôles",
+      "Simplifier ou stabiliser d’abord",
+      "Assister avec jugement humain",
+      "Surveiller et gérer les exceptions"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "L’automatisation dépend des règles, de la qualité des données et des conséquences. Elle exige supervision, traçabilité et reprise.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-061",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Une solution viole une exigence de sécurité impérative, même si son score moyen est élevé. Que faire ?",
+    "options": [
+      "Éliminer l’option non conforme",
+      "Comparer les options admissibles par critères pondérés",
+      "Tester la sensibilité aux hypothèses",
+      "Choisir uniquement le prix d’achat le plus bas"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les impératifs sont des filtres ; les poids classent les options admissibles. TCO et sensibilité évitent une comparaison trompeuse.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-062",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Deux solutions respectent toutes les exigences impératives. Comment structurer leur comparaison selon les objectifs ?",
+    "options": [
+      "Éliminer l’option non conforme",
+      "Comparer les options admissibles par critères pondérés",
+      "Tester la sensibilité aux hypothèses",
+      "Choisir uniquement le prix d’achat le plus bas"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les impératifs sont des filtres ; les poids classent les options admissibles. TCO et sensibilité évitent une comparaison trompeuse.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-063",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Un classement dépend fortement du poids donné au coût. Quelle vérification faut-il réaliser ?",
+    "options": [
+      "Éliminer l’option non conforme",
+      "Comparer les options admissibles par critères pondérés",
+      "Tester la sensibilité aux hypothèses",
+      "Choisir uniquement le prix d’achat le plus bas"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les impératifs sont des filtres ; les poids classent les options admissibles. TCO et sensibilité évitent une comparaison trompeuse.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-064",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Migration et maintenance sont ignorées pour ne comparer que les licences. Quelle méthode insuffisante est utilisée ?",
+    "options": [
+      "Éliminer l’option non conforme",
+      "Comparer les options admissibles par critères pondérés",
+      "Tester la sensibilité aux hypothèses",
+      "Choisir uniquement le prix d’achat le plus bas"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les impératifs sont des filtres ; les poids classent les options admissibles. TCO et sensibilité évitent une comparaison trompeuse.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-065",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 3,
+    "stem": "Après le filtre des impératifs, quelles démarches permettent de comparer et d’éprouver le classement ?",
+    "options": [
+      "Éliminer l’option non conforme",
+      "Comparer les options admissibles par critères pondérés",
+      "Tester la sensibilité aux hypothèses",
+      "Choisir uniquement le prix d’achat le plus bas"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Les impératifs sont des filtres ; les poids classent les options admissibles. TCO et sensibilité évitent une comparaison trompeuse.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-066",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Poids : métier 50 %, coût 30 %, intégration 20 %. Notes A : 4, 3, 5. Quel score obtient A ?",
+    "options": [
+      "3,9 / 5",
+      "3,6 / 5",
+      "Le classement peut changer avec les poids",
+      "Le score prouve une supériorité absolue"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Avec les poids 50/30/20, A (4/3/5) vaut 3,9 et B (3/5/3) vaut 3,6. Les scores dépendent des poids et des échelles.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-067",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Mêmes poids 50/30/20. Notes B : 3, 5, 3. Quel score obtient B ?",
+    "options": [
+      "3,9 / 5",
+      "3,6 / 5",
+      "Le classement peut changer avec les poids",
+      "Le score prouve une supériorité absolue"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Avec les poids 50/30/20, A (4/3/5) vaut 3,9 et B (3/5/3) vaut 3,6. Les scores dépendent des poids et des échelles.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-068",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 3,
+    "stem": "En donnant davantage de poids au coût, B dépasse A. Quelle conclusion cette analyse illustre-t-elle ?",
+    "options": [
+      "3,9 / 5",
+      "3,6 / 5",
+      "Le classement peut changer avec les poids",
+      "Le score prouve une supériorité absolue"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Avec les poids 50/30/20, A (4/3/5) vaut 3,9 et B (3/5/3) vaut 3,6. Les scores dépendent des poids et des échelles.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-069",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 2,
+    "stem": "Une équipe traite son classement pondéré comme valable pour tous les objectifs et toutes les hypothèses. Quelle affirmation fait-elle ?",
+    "options": [
+      "3,9 / 5",
+      "3,6 / 5",
+      "Le classement peut changer avec les poids",
+      "Le score prouve une supériorité absolue"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Avec les poids 50/30/20, A (4/3/5) vaut 3,9 et B (3/5/3) vaut 3,6. Les scores dépendent des poids et des échelles.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-070",
+    "chapter": 4,
+    "section": "4.8",
+    "level": 3,
+    "stem": "Avec les données initiales, quels constats sont exacts pour le score de A et la portée du classement ?",
+    "options": [
+      "3,9 / 5",
+      "3,6 / 5",
+      "Le classement peut changer avec les poids",
+      "Le score prouve une supériorité absolue"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Avec les poids 50/30/20, A (4/3/5) vaut 3,9 et B (3/5/3) vaut 3,6. Les scores dépendent des poids et des échelles.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-071",
+    "chapter": 4,
+    "section": "4.9",
+    "level": 2,
+    "stem": "On veut savoir si le portail remplace effectivement les fichiers parallèles. Quel indicateur privilégier ?",
+    "options": [
+      "Usage réel dans les dossiers",
+      "Connexions seules",
+      "Écouter et examiner les difficultés concrètes",
+      "Formation adaptée et assistance"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’adoption se mesure dans les pratiques. Une résistance peut signaler un défaut réel ; connexions et adoption ne sont pas équivalentes.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-072",
+    "chapter": 4,
+    "section": "4.9",
+    "level": 2,
+    "stem": "Un tableau ne mesure que le nombre d’ouvertures de session et conclut à l’adoption complète. Sur quelle mesure insuffisante repose-t-il ?",
+    "options": [
+      "Usage réel dans les dossiers",
+      "Connexions seules",
+      "Écouter et examiner les difficultés concrètes",
+      "Formation adaptée et assistance"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’adoption se mesure dans les pratiques. Une résistance peut signaler un défaut réel ; connexions et adoption ne sont pas équivalentes.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-073",
+    "chapter": 4,
+    "section": "4.9",
+    "level": 2,
+    "stem": "Les agents signalent une hausse de la charge liée au nouveau formulaire. Quelle première attitude est adaptée ?",
+    "options": [
+      "Usage réel dans les dossiers",
+      "Connexions seules",
+      "Écouter et examiner les difficultés concrètes",
+      "Formation adaptée et assistance"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’adoption se mesure dans les pratiques. Une résistance peut signaler un défaut réel ; connexions et adoption ne sont pas équivalentes.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-074",
+    "chapter": 4,
+    "section": "4.9",
+    "level": 2,
+    "stem": "Les agents ne maîtrisent pas les fonctions liées à leur rôle. Quel accompagnement répond au problème ?",
+    "options": [
+      "Usage réel dans les dossiers",
+      "Connexions seules",
+      "Écouter et examiner les difficultés concrètes",
+      "Formation adaptée et assistance"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’adoption se mesure dans les pratiques. Une résistance peut signaler un défaut réel ; connexions et adoption ne sont pas équivalentes.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-075",
+    "chapter": 4,
+    "section": "4.9",
+    "level": 2,
+    "stem": "Pour traiter une résistance liée à une difficulté d’usage, quelles actions peuvent se compléter ?",
+    "options": [
+      "Usage réel dans les dossiers",
+      "Connexions seules",
+      "Écouter et examiner les difficultés concrètes",
+      "Formation adaptée et assistance"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "L’adoption se mesure dans les pratiques. Une résistance peut signaler un défaut réel ; connexions et adoption ne sont pas équivalentes.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-076",
+    "chapter": 4,
+    "section": "4.10",
+    "level": 2,
+    "stem": "Sur un an, coûts 40 000 $ et bénéfices réalisés 60 000 $. Quel ROI obtient-on ?",
+    "options": [
+      "50 %",
+      "−25 %",
+      "100 %",
+      "40 000 $ de coût total"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ROI = (bénéfices−coûts)/coûts × 100 sur une période explicite. Le TCO additionne les coûts pertinents de cette période.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-077",
+    "chapter": 4,
+    "section": "4.10",
+    "level": 2,
+    "stem": "Sur un an, coûts 40 000 $ et bénéfices réalisés 30 000 $. Quel ROI obtient-on ?",
+    "options": [
+      "50 %",
+      "−25 %",
+      "100 %",
+      "40 000 $ de coût total"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "ROI = (bénéfices−coûts)/coûts × 100 sur une période explicite. Le TCO additionne les coûts pertinents de cette période.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-078",
+    "chapter": 4,
+    "section": "4.10",
+    "level": 2,
+    "stem": "Sur un an, coûts 40 000 $ et bénéfices réalisés 80 000 $. Quel ROI obtient-on ?",
+    "options": [
+      "50 %",
+      "−25 %",
+      "100 %",
+      "40 000 $ de coût total"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "ROI = (bénéfices−coûts)/coûts × 100 sur une période explicite. Le TCO additionne les coûts pertinents de cette période.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-079",
+    "chapter": 4,
+    "section": "4.10",
+    "level": 2,
+    "stem": "Achat 25 000 $, intégration 10 000 $, exploitation et formation 5 000 $ la première année. Quel est le TCO de cette année ?",
+    "options": [
+      "50 %",
+      "−25 %",
+      "100 %",
+      "40 000 $ de coût total"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "ROI = (bénéfices−coûts)/coûts × 100 sur une période explicite. Le TCO additionne les coûts pertinents de cette période.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  },
+  {
+    "id": "c4-080",
+    "chapter": 4,
+    "section": "4.10",
+    "level": 3,
+    "stem": "Avec ces coûts de première année et 60 000 $ de bénéfices monétaires réalisés, quels résultats sont exacts ?",
+    "options": [
+      "50 %",
+      "−25 %",
+      "100 %",
+      "40 000 $ de coût total"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "ROI = (bénéfices−coûts)/coûts × 100 sur une période explicite. Le TCO additionne les coûts pertinents de cette période.",
+    "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+    "transversal": false
+  }
+]

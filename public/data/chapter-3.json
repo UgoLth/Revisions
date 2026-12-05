@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "c3-001",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 1,
+    "stem": "« 20 % des dossiers dépassent 48 heures » décrit directement quoi ?",
+    "options": [
+      "Symptôme",
+      "Cause à vérifier",
+      "Impact",
+      "Preuve"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un symptôme est observé ; une cause explique ; un impact est une conséquence ; une preuve étaye un constat. Une hypothèse doit être testée.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-002",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "« Les retards viennent peut-être de la double saisie » est présenté sans validation. De quoi s’agit-il ?",
+    "options": [
+      "Symptôme",
+      "Cause à vérifier",
+      "Impact",
+      "Preuve"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un symptôme est observé ; une cause explique ; un impact est une conséquence ; une preuve étaye un constat. Une hypothèse doit être testée.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-003",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "Les clients abandonnent leur demande à cause du retard. Quel élément du diagnostic est décrit ?",
+    "options": [
+      "Symptôme",
+      "Cause à vérifier",
+      "Impact",
+      "Preuve"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un symptôme est observé ; une cause explique ; un impact est une conséquence ; une preuve étaye un constat. Une hypothèse doit être testée.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-004",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "Les horodatages permettent de localiser l’attente avant validation. Quel rôle jouent-ils ?",
+    "options": [
+      "Symptôme",
+      "Cause à vérifier",
+      "Impact",
+      "Preuve"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un symptôme est observé ; une cause explique ; un impact est une conséquence ; une preuve étaye un constat. Une hypothèse doit être testée.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-005",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 3,
+    "stem": "Pour étayer le constat puis expliquer son mécanisme, quels éléments faut-il associer sans les confondre ?",
+    "options": [
+      "Symptôme",
+      "Cause à vérifier",
+      "Impact",
+      "Preuve"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Un symptôme est observé ; une cause explique ; un impact est une conséquence ; une preuve étaye un constat. Une hypothèse doit être testée.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-006",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "Une demande se limite à « notre logiciel est mauvais ». Quelle première action rend le problème analysable ?",
+    "options": [
+      "Définir un écart observable",
+      "Tester les hypothèses avec des preuves",
+      "Acheter immédiatement un logiciel",
+      "Attribuer par défaut toute erreur aux employés"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un diagnostic part d’un écart mesurable et examine les causes avant de choisir une solution.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-007",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "Des agents évoquent une ressaisie inutile, mais les erreurs n’ont pas été localisées. Quelle démarche faut-il engager ?",
+    "options": [
+      "Définir un écart observable",
+      "Tester les hypothèses avec des preuves",
+      "Acheter immédiatement un logiciel",
+      "Attribuer par défaut toute erreur aux employés"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un diagnostic part d’un écart mesurable et examine les causes avant de choisir une solution.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-008",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "Une équipe choisit un fournisseur avant d’avoir mesuré le fonctionnement réel. Quelle action prématurée réalise-t-elle ?",
+    "options": [
+      "Définir un écart observable",
+      "Tester les hypothèses avec des preuves",
+      "Acheter immédiatement un logiciel",
+      "Attribuer par défaut toute erreur aux employés"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un diagnostic part d’un écart mesurable et examine les causes avant de choisir une solution.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-009",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 2,
+    "stem": "Sans observation, un rapport conclut que le personnel est négligent. Quelle erreur de méthode illustre-t-il ?",
+    "options": [
+      "Définir un écart observable",
+      "Tester les hypothèses avec des preuves",
+      "Acheter immédiatement un logiciel",
+      "Attribuer par défaut toute erreur aux employés"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un diagnostic part d’un écart mesurable et examine les causes avant de choisir une solution.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-010",
+    "chapter": 3,
+    "section": "3.1",
+    "level": 3,
+    "stem": "Quelles étapes sont nécessaires pour passer d’une plainte vague à un diagnostic argumenté ?",
+    "options": [
+      "Définir un écart observable",
+      "Tester les hypothèses avec des preuves",
+      "Acheter immédiatement un logiciel",
+      "Attribuer par défaut toute erreur aux employés"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un diagnostic part d’un écart mesurable et examine les causes avant de choisir une solution.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-011",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Pour savoir si un fichier parallèle est réellement utilisé, quelle source examine directement le travail effectué ?",
+    "options": [
+      "Observation de dossiers réels",
+      "Entretiens avec les acteurs",
+      "Procédure écrite seulement",
+      "Modèle de la situation cible"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’AS-IS décrit les pratiques actuelles en croisant plusieurs sources. La cible relève du TO-BE.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-012",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Pour comprendre pourquoi les agents doublent la validation, quelle source permet de recueillir leurs explications ?",
+    "options": [
+      "Observation de dossiers réels",
+      "Entretiens avec les acteurs",
+      "Procédure écrite seulement",
+      "Modèle de la situation cible"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’AS-IS décrit les pratiques actuelles en croisant plusieurs sources. La cible relève du TO-BE.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-013",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Une analyse décrit une validation comme automatique alors que personne n’a vérifié la pratique. Sur quelle source unique repose-t-elle ici ?",
+    "options": [
+      "Observation de dossiers réels",
+      "Entretiens avec les acteurs",
+      "Procédure écrite seulement",
+      "Modèle de la situation cible"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’AS-IS décrit les pratiques actuelles en croisant plusieurs sources. La cible relève du TO-BE.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-014",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Un modèle décrit une saisie unique qui n’existe pas encore. Quelle catégorie représente-t-il ?",
+    "options": [
+      "Observation de dossiers réels",
+      "Entretiens avec les acteurs",
+      "Procédure écrite seulement",
+      "Modèle de la situation cible"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’AS-IS décrit les pratiques actuelles en croisant plusieurs sources. La cible relève du TO-BE.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-015",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Pour confronter les pratiques observées aux explications des agents, quelles sources faut-il croiser ?",
+    "options": [
+      "Observation de dossiers réels",
+      "Entretiens avec les acteurs",
+      "Procédure écrite seulement",
+      "Modèle de la situation cible"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’AS-IS décrit les pratiques actuelles en croisant plusieurs sources. La cible relève du TO-BE.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-016",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Deux saisies sont observées, mais leur durée et leurs erreurs restent inconnues. Quelle action est adaptée ?",
+    "options": [
+      "Documenter et mesurer la double saisie",
+      "Vérifier la fonction de contrôle éventuelle",
+      "Supprimer toute duplication sans examen",
+      "Remplacer l’AS-IS par la procédure idéale"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une double saisie peut être un contrôle ou un contournement. Comprendre sa fonction précède la décision de suppression.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-017",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 3,
+    "stem": "Une seconde saisie pourrait servir à vérifier les montants. Quelle vérification manque avant de la retirer ?",
+    "options": [
+      "Documenter et mesurer la double saisie",
+      "Vérifier la fonction de contrôle éventuelle",
+      "Supprimer toute duplication sans examen",
+      "Remplacer l’AS-IS par la procédure idéale"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une double saisie peut être un contrôle ou un contournement. Comprendre sa fonction précède la décision de suppression.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-018",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Un analyste retire la seconde saisie le jour de sa découverte sans demander pourquoi elle existe. Quelle décision prend-il ?",
+    "options": [
+      "Documenter et mesurer la double saisie",
+      "Vérifier la fonction de contrôle éventuelle",
+      "Supprimer toute duplication sans examen",
+      "Remplacer l’AS-IS par la procédure idéale"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Une double saisie peut être un contrôle ou un contournement. Comprendre sa fonction précède la décision de suppression.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-019",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 2,
+    "stem": "Le schéma actuel est corrigé pour ne montrer que ce que les agents devraient faire. Quelle confusion est introduite ?",
+    "options": [
+      "Documenter et mesurer la double saisie",
+      "Vérifier la fonction de contrôle éventuelle",
+      "Supprimer toute duplication sans examen",
+      "Remplacer l’AS-IS par la procédure idéale"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Une double saisie peut être un contrôle ou un contournement. Comprendre sa fonction précède la décision de suppression.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-020",
+    "chapter": 3,
+    "section": "3.2",
+    "level": 3,
+    "stem": "Quelles démarches permettent de décider si la double saisie est évitable sans perdre un contrôle utile ?",
+    "options": [
+      "Documenter et mesurer la double saisie",
+      "Vérifier la fonction de contrôle éventuelle",
+      "Supprimer toute duplication sans examen",
+      "Remplacer l’AS-IS par la procédure idéale"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Une double saisie peut être un contrôle ou un contournement. Comprendre sa fonction précède la décision de suppression.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-021",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "Trois étapes ont des capacités de 40, 20 et 35 dossiers/h. Quel est le débit maximal de cette chaîne simple ?",
+    "options": [
+      "10 dossiers/h",
+      "20 dossiers/h",
+      "35 dossiers/h",
+      "40 dossiers/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Dans une chaîne simple sans perte, le débit maximal durable est limité par la plus faible capacité, pas par la plus forte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-022",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "La saisie traite 35 dossiers/h, la validation 10 et la clôture 40. Quel débit maximal est possible ?",
+    "options": [
+      "10 dossiers/h",
+      "20 dossiers/h",
+      "35 dossiers/h",
+      "40 dossiers/h"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Dans une chaîne simple sans perte, le débit maximal durable est limité par la plus faible capacité, pas par la plus forte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-023",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "Les capacités passent à 40, 35 et 40 dossiers/h. Quel est le débit maximal ?",
+    "options": [
+      "10 dossiers/h",
+      "20 dossiers/h",
+      "35 dossiers/h",
+      "40 dossiers/h"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Dans une chaîne simple sans perte, le débit maximal durable est limité par la plus faible capacité, pas par la plus forte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-024",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "Les trois étapes peuvent chacune traiter 40 dossiers/h. Quel plafond de débit la capacité impose-t-elle ?",
+    "options": [
+      "10 dossiers/h",
+      "20 dossiers/h",
+      "35 dossiers/h",
+      "40 dossiers/h"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Dans une chaîne simple sans perte, le débit maximal durable est limité par la plus faible capacité, pas par la plus forte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-025",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 3,
+    "stem": "Deux chaînes indépendantes ont respectivement pour capacités (40,20,35) et (35,10,40). Quels débits maximaux correspondent à ces deux chaînes ?",
+    "options": [
+      "10 dossiers/h",
+      "20 dossiers/h",
+      "35 dossiers/h",
+      "40 dossiers/h"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Dans une chaîne simple sans perte, le débit maximal durable est limité par la plus faible capacité, pas par la plus forte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-026",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "35 dossiers/h arrivent devant une validation limitée à 20/h. Quel est l’accroissement de la file ?",
+    "options": [
+      "La file augmente de 15 dossiers/h",
+      "La file augmente de 20 dossiers/h",
+      "La file ne croît pas sous ces hypothèses",
+      "Accélérer une étape non contraignante ne relève pas le plafond"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Pour une file simple, comparer les arrivées à la capacité de traitement. Les conclusions supposent un flux stable et aucune perte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-027",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "40 dossiers/h arrivent devant une validation limitée à 20/h. Quel est l’accroissement de la file ?",
+    "options": [
+      "La file augmente de 15 dossiers/h",
+      "La file augmente de 20 dossiers/h",
+      "La file ne croît pas sous ces hypothèses",
+      "Accélérer une étape non contraignante ne relève pas le plafond"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Pour une file simple, comparer les arrivées à la capacité de traitement. Les conclusions supposent un flux stable et aucune perte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-028",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 2,
+    "stem": "Dans un scénario déterministe stable, 15 dossiers/h arrivent à un poste capable de traiter 20/h. Que peut-on conclure sur la croissance de sa file ?",
+    "options": [
+      "La file augmente de 15 dossiers/h",
+      "La file augmente de 20 dossiers/h",
+      "La file ne croît pas sous ces hypothèses",
+      "Accélérer une étape non contraignante ne relève pas le plafond"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Pour une file simple, comparer les arrivées à la capacité de traitement. Les conclusions supposent un flux stable et aucune perte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-029",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 3,
+    "stem": "La validation limite le débit à 20/h. Accélérer la clôture de 35 à 50/h suffit-il à relever le plafond ? Choisir le constat correct.",
+    "options": [
+      "La file augmente de 15 dossiers/h",
+      "La file augmente de 20 dossiers/h",
+      "La file ne croît pas sous ces hypothèses",
+      "Accélérer une étape non contraignante ne relève pas le plafond"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Pour une file simple, comparer les arrivées à la capacité de traitement. Les conclusions supposent un flux stable et aucune perte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-030",
+    "chapter": 3,
+    "section": "3.3",
+    "level": 3,
+    "stem": "La chaîne reçoit 40/h, la validation traite 20/h et la clôture 35/h. Quels constats sont justifiés ?",
+    "options": [
+      "La file augmente de 15 dossiers/h",
+      "La file augmente de 20 dossiers/h",
+      "La file ne croît pas sous ces hypothèses",
+      "Accélérer une étape non contraignante ne relève pas le plafond"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Pour une file simple, comparer les arrivées à la capacité de traitement. Les conclusions supposent un flux stable et aucune perte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-031",
+    "chapter": 3,
+    "section": "3.4",
+    "level": 1,
+    "stem": "« Réduire les erreurs de saisie » exprime quoi ?",
+    "options": [
+      "Besoin métier",
+      "Exigence fonctionnelle",
+      "Exigence non fonctionnelle",
+      "Critère d’acceptation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le besoin vise un résultat ; la fonction un comportement ; le non-fonctionnel une qualité ; le critère précise la vérification.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-032",
+    "chapter": 3,
+    "section": "3.4",
+    "level": 1,
+    "stem": "« Le système doit notifier le valideur à l’arrivée d’un dossier » exprime quoi ?",
+    "options": [
+      "Besoin métier",
+      "Exigence fonctionnelle",
+      "Exigence non fonctionnelle",
+      "Critère d’acceptation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le besoin vise un résultat ; la fonction un comportement ; le non-fonctionnel une qualité ; le critère précise la vérification.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-033",
+    "chapter": 3,
+    "section": "3.4",
+    "level": 2,
+    "stem": "« 95 % des notifications doivent arriver en moins de 30 secondes » exprime quoi ?",
+    "options": [
+      "Besoin métier",
+      "Exigence fonctionnelle",
+      "Exigence non fonctionnelle",
+      "Critère d’acceptation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le besoin vise un résultat ; la fonction un comportement ; le non-fonctionnel une qualité ; le critère précise la vérification.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-034",
+    "chapter": 3,
+    "section": "3.4",
+    "level": 2,
+    "stem": "« Sur 100 demandes de test, vérifier qu’au moins 95 respectent le seuil » représente quoi ?",
+    "options": [
+      "Besoin métier",
+      "Exigence fonctionnelle",
+      "Exigence non fonctionnelle",
+      "Critère d’acceptation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le besoin vise un résultat ; la fonction un comportement ; le non-fonctionnel une qualité ; le critère précise la vérification.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-035",
+    "chapter": 3,
+    "section": "3.4",
+    "level": 2,
+    "stem": "Une équipe décrit la notification automatique puis la manière de la tester sur un échantillon. Quels éléments produit-elle ?",
+    "options": [
+      "Besoin métier",
+      "Exigence fonctionnelle",
+      "Exigence non fonctionnelle",
+      "Critère d’acceptation"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Le besoin vise un résultat ; la fonction un comportement ; le non-fonctionnel une qualité ; le critère précise la vérification.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-036",
+    "chapter": 3,
+    "section": "3.5",
+    "level": 1,
+    "stem": "On demande successivement pourquoi le colis est faux, pourquoi le code est erroné et pourquoi il est ressaisi. Quelle méthode est utilisée ?",
+    "options": [
+      "Les 5 pourquoi",
+      "Ishikawa",
+      "Test d’une hypothèse causale",
+      "Preuve automatique d’une cause"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les 5 pourquoi approfondissent une chaîne ; Ishikawa classe des hypothèses. Aucun des deux ne remplace leur validation par des données.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-037",
+    "chapter": 3,
+    "section": "3.5",
+    "level": 1,
+    "stem": "On organise les causes possibles en méthodes, personnes, matériel et données. Quel outil utilise-t-on ?",
+    "options": [
+      "Les 5 pourquoi",
+      "Ishikawa",
+      "Test d’une hypothèse causale",
+      "Preuve automatique d’une cause"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les 5 pourquoi approfondissent une chaîne ; Ishikawa classe des hypothèses. Aucun des deux ne remplace leur validation par des données.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-038",
+    "chapter": 3,
+    "section": "3.5",
+    "level": 2,
+    "stem": "On compare des dossiers avec et sans ressaisie pour examiner son lien avec les erreurs. Quelle démarche est décrite ?",
+    "options": [
+      "Les 5 pourquoi",
+      "Ishikawa",
+      "Test d’une hypothèse causale",
+      "Preuve automatique d’une cause"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les 5 pourquoi approfondissent une chaîne ; Ishikawa classe des hypothèses. Aucun des deux ne remplace leur validation par des données.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-039",
+    "chapter": 3,
+    "section": "3.5",
+    "level": 2,
+    "stem": "Un rapport affirme qu’un diagramme de causes suffit à prouver la responsabilité de la formation. Quelle propriété lui attribue-t-il à tort ?",
+    "options": [
+      "Les 5 pourquoi",
+      "Ishikawa",
+      "Test d’une hypothèse causale",
+      "Preuve automatique d’une cause"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les 5 pourquoi approfondissent une chaîne ; Ishikawa classe des hypothèses. Aucun des deux ne remplace leur validation par des données.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-040",
+    "chapter": 3,
+    "section": "3.5",
+    "level": 3,
+    "stem": "Pour approfondir une explication puis vérifier qu’elle correspond aux faits, quelles démarches sont complémentaires ?",
+    "options": [
+      "Les 5 pourquoi",
+      "Ishikawa",
+      "Test d’une hypothèse causale",
+      "Preuve automatique d’une cause"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les 5 pourquoi approfondissent une chaîne ; Ishikawa classe des hypothèses. Aucun des deux ne remplace leur validation par des données.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-041",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 1,
+    "stem": "12 dossiers sont erronés sur 400 dossiers traités. Quel taux d’erreur obtient-on ?",
+    "options": [
+      "3 %",
+      "7 %",
+      "90 %",
+      "20 dossiers/h"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Taux = partie / total × 100 ; débit = volume / durée. Choisir une unité adaptée et un dénominateur explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-042",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "35 demandes sont erronées sur 500. Quel est le taux ?",
+    "options": [
+      "3 %",
+      "7 %",
+      "90 %",
+      "20 dossiers/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Taux = partie / total × 100 ; débit = volume / durée. Choisir une unité adaptée et un dénominateur explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-043",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "90 dossiers sur 100 respectent le délai. Quel est le taux de respect du délai ?",
+    "options": [
+      "3 %",
+      "7 %",
+      "90 %",
+      "20 dossiers/h"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Taux = partie / total × 100 ; débit = volume / durée. Choisir une unité adaptée et un dénominateur explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-044",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "160 dossiers sont terminés en 8 heures. Quel débit obtient-on ?",
+    "options": [
+      "3 %",
+      "7 %",
+      "90 %",
+      "20 dossiers/h"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Taux = partie / total × 100 ; débit = volume / durée. Choisir une unité adaptée et un dénominateur explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-045",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Sur 400 dossiers, 12 sont erronés ; une autre équipe termine 160 dossiers en 8 h. Quelles valeurs décrivent correctement ces deux mesures ?",
+    "options": [
+      "3 %",
+      "7 %",
+      "90 %",
+      "20 dossiers/h"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Taux = partie / total × 100 ; débit = volume / durée. Choisir une unité adaptée et un dénominateur explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-046",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Le taux d’erreur passe de 7 % à 3 %. Quelle différence exprime-t-on en points de pourcentage ?",
+    "options": [
+      "4 points de pourcentage",
+      "Environ 57 % de baisse relative",
+      "40 % de baisse relative",
+      "Une baisse de 4 % relativement au taux initial"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Passer de 7 % à 3 % donne 4 points de différence et (7−3)/7 ≈ 57 % de réduction relative.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-047",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Le taux passe de 7 % à 3 %. Quelle est sa réduction relative approximative ?",
+    "options": [
+      "4 points de pourcentage",
+      "Environ 57 % de baisse relative",
+      "40 % de baisse relative",
+      "Une baisse de 4 % relativement au taux initial"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Passer de 7 % à 3 % donne 4 points de différence et (7−3)/7 ≈ 57 % de réduction relative.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-048",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Le taux passe de 5 % à 3 %. Quelle est sa réduction relative ?",
+    "options": [
+      "4 points de pourcentage",
+      "Environ 57 % de baisse relative",
+      "40 % de baisse relative",
+      "Une baisse de 4 % relativement au taux initial"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Passer de 7 % à 3 % donne 4 points de différence et (7−3)/7 ≈ 57 % de réduction relative.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-049",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 3,
+    "stem": "Un taux passe de 7 % à 3 %. Un rapport confond points et pourcentage relatif : quelle formulation parmi les propositions illustre cette confusion ?",
+    "options": [
+      "4 points de pourcentage",
+      "Environ 57 % de baisse relative",
+      "40 % de baisse relative",
+      "Une baisse de 4 % relativement au taux initial"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Passer de 7 % à 3 % donne 4 points de différence et (7−3)/7 ≈ 57 % de réduction relative.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-050",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 3,
+    "stem": "Quelles formulations décrivent correctement une évolution de 7 % à 3 % ?",
+    "options": [
+      "4 points de pourcentage",
+      "Environ 57 % de baisse relative",
+      "40 % de baisse relative",
+      "Une baisse de 4 % relativement au taux initial"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Passer de 7 % à 3 % donne 4 points de différence et (7−3)/7 ≈ 57 % de réduction relative.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-051",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Les délais sont 1, 2, 2, 3 et 22 heures. Quelle est la moyenne ?",
+    "options": [
+      "Moyenne : 6 h",
+      "Médiane : 2 h",
+      "Le cas extrême reste important",
+      "Tous les dossiers prennent 6 h"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Pour 1, 2, 2, 3 et 22 h, la somme est 30, la moyenne 6 et la médiane 2. Une moyenne ne décrit pas chaque dossier.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-052",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Avec ces mêmes cinq délais triés, quelle est la médiane ?",
+    "options": [
+      "Moyenne : 6 h",
+      "Médiane : 2 h",
+      "Le cas extrême reste important",
+      "Tous les dossiers prennent 6 h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Pour 1, 2, 2, 3 et 22 h, la somme est 30, la moyenne 6 et la médiane 2. Une moyenne ne décrit pas chaque dossier.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-053",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "La médiane semble bonne, mais un dossier prend 22 h. Quelle précaution de lecture reste pertinente ?",
+    "options": [
+      "Moyenne : 6 h",
+      "Médiane : 2 h",
+      "Le cas extrême reste important",
+      "Tous les dossiers prennent 6 h"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Pour 1, 2, 2, 3 et 22 h, la somme est 30, la moyenne 6 et la médiane 2. Une moyenne ne décrit pas chaque dossier.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-054",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 2,
+    "stem": "Un responsable applique la moyenne à chaque dossier individuel. Quelle conclusion injustifiée tire-t-il ?",
+    "options": [
+      "Moyenne : 6 h",
+      "Médiane : 2 h",
+      "Le cas extrême reste important",
+      "Tous les dossiers prennent 6 h"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Pour 1, 2, 2, 3 et 22 h, la somme est 30, la moyenne 6 et la médiane 2. Une moyenne ne décrit pas chaque dossier.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-055",
+    "chapter": 3,
+    "section": "3.6",
+    "level": 3,
+    "stem": "Quels résultats numériques sont exacts pour la série 1, 2, 2, 3, 22 heures ?",
+    "options": [
+      "Moyenne : 6 h",
+      "Médiane : 2 h",
+      "Le cas extrême reste important",
+      "Tous les dossiers prennent 6 h"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Pour 1, 2, 2, 3 et 22 h, la somme est 30, la moyenne 6 et la médiane 2. Une moyenne ne décrit pas chaque dossier.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-056",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 1,
+    "stem": "Une organisation abandonne une activité jugée trop risquée. Quelle réponse choisit-elle ?",
+    "options": [
+      "Éviter",
+      "Réduire",
+      "Transférer",
+      "Accepter"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Éviter renonce à l’activité ; réduire limite probabilité/impact ; transférer partage certaines conséquences ; accepter est une décision explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-057",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 2,
+    "stem": "Elle met en place une reprise testée pour limiter les effets d’une panne. Quelle réponse est décrite ?",
+    "options": [
+      "Éviter",
+      "Réduire",
+      "Transférer",
+      "Accepter"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Éviter renonce à l’activité ; réduire limite probabilité/impact ; transférer partage certaines conséquences ; accepter est une décision explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-058",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 2,
+    "stem": "Elle souscrit une assurance pour partager certaines conséquences financières. Quelle réponse est décrite ?",
+    "options": [
+      "Éviter",
+      "Réduire",
+      "Transférer",
+      "Accepter"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Éviter renonce à l’activité ; réduire limite probabilité/impact ; transférer partage certaines conséquences ; accepter est une décision explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-059",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 2,
+    "stem": "Après évaluation, la direction tolère explicitement un risque résiduel. Quelle réponse choisit-elle ?",
+    "options": [
+      "Éviter",
+      "Réduire",
+      "Transférer",
+      "Accepter"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Éviter renonce à l’activité ; réduire limite probabilité/impact ; transférer partage certaines conséquences ; accepter est une décision explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-060",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 3,
+    "stem": "Une équipe renforce les contrôles et assure certaines conséquences restantes. Quelles réponses combine-t-elle ?",
+    "options": [
+      "Éviter",
+      "Réduire",
+      "Transférer",
+      "Accepter"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Éviter renonce à l’activité ; réduire limite probabilité/impact ; transférer partage certaines conséquences ; accepter est une décision explicite.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-061",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 1,
+    "stem": "Après les mesures de contrôle, une possibilité d’incident demeure. Comment la nommer ?",
+    "options": [
+      "Risque résiduel",
+      "Responsable du risque",
+      "Matrice qualitative de priorité",
+      "Perte financière exacte"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une matrice qualitative hiérarchise selon des échelles définies ; elle ne calcule pas une perte monétaire exacte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-062",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 2,
+    "stem": "Le traitement doit être suivi et réévalué par une personne identifiée. Quel élément faut-il désigner ?",
+    "options": [
+      "Risque résiduel",
+      "Responsable du risque",
+      "Matrice qualitative de priorité",
+      "Perte financière exacte"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une matrice qualitative hiérarchise selon des échelles définies ; elle ne calcule pas une perte monétaire exacte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-063",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 2,
+    "stem": "Une organisation croise probabilité faible/moyenne/forte et impact faible/moyen/fort. Quel outil utilise-t-elle ?",
+    "options": [
+      "Risque résiduel",
+      "Responsable du risque",
+      "Matrice qualitative de priorité",
+      "Perte financière exacte"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Une matrice qualitative hiérarchise selon des échelles définies ; elle ne calcule pas une perte monétaire exacte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-064",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 3,
+    "stem": "Un rapport transforme directement un score ordinal 3 × 3 en euros de dommage attendu. Quel résultat prétend-il obtenir à tort ?",
+    "options": [
+      "Risque résiduel",
+      "Responsable du risque",
+      "Matrice qualitative de priorité",
+      "Perte financière exacte"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Une matrice qualitative hiérarchise selon des échelles définies ; elle ne calcule pas une perte monétaire exacte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-065",
+    "chapter": 3,
+    "section": "3.7",
+    "level": 2,
+    "stem": "Après un traitement, quels éléments permettent de reconnaître ce qui subsiste et qui doit le suivre ?",
+    "options": [
+      "Risque résiduel",
+      "Responsable du risque",
+      "Matrice qualitative de priorité",
+      "Perte financière exacte"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Une matrice qualitative hiérarchise selon des échelles définies ; elle ne calcule pas une perte monétaire exacte.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-066",
+    "chapter": 3,
+    "section": "3.8",
+    "level": 1,
+    "stem": "Un service est accessible 99,9 % du temps prévu. Quelle dimension mesure-t-on ?",
+    "options": [
+      "Disponibilité",
+      "Latence",
+      "Performance métier",
+      "Causalité établie"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Disponibilité : accès au service ; latence : temps de réponse ; performance métier : résultat du processus. Une succession temporelle ne prouve pas une cause.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-067",
+    "chapter": 3,
+    "section": "3.8",
+    "level": 1,
+    "stem": "Une requête reçoit une réponse en 100 ms. Quelle mesure est décrite ?",
+    "options": [
+      "Disponibilité",
+      "Latence",
+      "Performance métier",
+      "Causalité établie"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Disponibilité : accès au service ; latence : temps de réponse ; performance métier : résultat du processus. Une succession temporelle ne prouve pas une cause.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-068",
+    "chapter": 3,
+    "section": "3.8",
+    "level": 2,
+    "stem": "Le délai de validation des dossiers reste de quatre jours malgré des requêtes rapides. Quelle dimension reste dégradée ?",
+    "options": [
+      "Disponibilité",
+      "Latence",
+      "Performance métier",
+      "Causalité établie"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Disponibilité : accès au service ; latence : temps de réponse ; performance métier : résultat du processus. Une succession temporelle ne prouve pas une cause.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-069",
+    "chapter": 3,
+    "section": "3.8",
+    "level": 3,
+    "stem": "Après un déploiement, les délais diminuent, mais le volume a aussi chuté. Quelle conclusion n’est pas encore démontrée ?",
+    "options": [
+      "Disponibilité",
+      "Latence",
+      "Performance métier",
+      "Causalité établie"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Disponibilité : accès au service ; latence : temps de réponse ; performance métier : résultat du processus. Une succession temporelle ne prouve pas une cause.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-070",
+    "chapter": 3,
+    "section": "3.8",
+    "level": 2,
+    "stem": "Pour examiner à la fois la rapidité technique d’une requête et l’atteinte du résultat organisationnel, quelles dimensions faut-il distinguer ?",
+    "options": [
+      "Disponibilité",
+      "Latence",
+      "Performance métier",
+      "Causalité établie"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Disponibilité : accès au service ; latence : temps de réponse ; performance métier : résultat du processus. Une succession temporelle ne prouve pas une cause.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-071",
+    "chapter": 3,
+    "section": "3.9",
+    "level": 2,
+    "stem": "Une recommandation propose une intégration sans expliquer le problème qu’elle résout. Quel lien manque ?",
+    "options": [
+      "Relier la proposition à une cause étayée",
+      "Définir KPI, cible et conditions de vérification",
+      "Masquer les limites de l’échantillon",
+      "Choisir uniquement la technologie la plus récente"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une recommandation relie preuves, causes, options et résultats mesurables. Les limites doivent être explicites.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-072",
+    "chapter": 3,
+    "section": "3.9",
+    "level": 2,
+    "stem": "Un pilote est annoncé « réussi » sans mesure ni seuil. Que faut-il préciser ?",
+    "options": [
+      "Relier la proposition à une cause étayée",
+      "Définir KPI, cible et conditions de vérification",
+      "Masquer les limites de l’échantillon",
+      "Choisir uniquement la technologie la plus récente"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une recommandation relie preuves, causes, options et résultats mesurables. Les limites doivent être explicites.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-073",
+    "chapter": 3,
+    "section": "3.9",
+    "level": 2,
+    "stem": "Une étude ne porte que sur deux dossiers atypiques, mais le rapport ne le mentionne pas. Quelle pratique fautive est décrite ?",
+    "options": [
+      "Relier la proposition à une cause étayée",
+      "Définir KPI, cible et conditions de vérification",
+      "Masquer les limites de l’échantillon",
+      "Choisir uniquement la technologie la plus récente"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Une recommandation relie preuves, causes, options et résultats mesurables. Les limites doivent être explicites.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-074",
+    "chapter": 3,
+    "section": "3.9",
+    "level": 2,
+    "stem": "Le coût, le risque et les besoins sont ignorés au profit de la nouveauté. Quelle méthode de choix est utilisée ?",
+    "options": [
+      "Relier la proposition à une cause étayée",
+      "Définir KPI, cible et conditions de vérification",
+      "Masquer les limites de l’échantillon",
+      "Choisir uniquement la technologie la plus récente"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Une recommandation relie preuves, causes, options et résultats mesurables. Les limites doivent être explicites.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  },
+  {
+    "id": "c3-075",
+    "chapter": 3,
+    "section": "3.9",
+    "level": 3,
+    "stem": "Quelles composantes rendent une recommandation vérifiable après mise en œuvre ?",
+    "options": [
+      "Relier la proposition à une cause étayée",
+      "Définir KPI, cible et conditions de vérification",
+      "Masquer les limites de l’échantillon",
+      "Choisir uniquement la technologie la plus récente"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Une recommandation relie preuves, causes, options et résultats mesurables. Les limites doivent être explicites.",
+    "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+    "transversal": false
+  }
+]

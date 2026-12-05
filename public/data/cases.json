@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "colis",
+    "title": "Les colis qui attendent",
+    "sector": "Logistique",
+    "description": "Trouver le goulot, choisir une amélioration et vérifier ses effets.",
+    "context": "NordColis reçoit 40 commandes par heure. La réception peut traiter 50/h, la validation 20/h et la préparation 35/h. Les trois étapes forment une chaîne simple, sans perte.",
+    "minutes": 12,
+    "chapters": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "questions": [
+      {
+        "id": "case-colis-1",
+        "chapter": 2,
+        "section": "2.1",
+        "level": 2,
+        "stem": "Quel périmètre permet de mesurer le délai réellement subi par le client ?",
+        "options": [
+          "Uniquement la saisie",
+          "De la commande reçue à la livraison confirmée",
+          "Uniquement le service TI",
+          "Uniquement les commandes sans retard"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Le processus traverse les services ; ses limites doivent couvrir le résultat pour le bénéficiaire.",
+        "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+        "update": "Les commandes traversent ventes, validation et entrepôt.",
+        "transversal": false
+      },
+      {
+        "id": "case-colis-2",
+        "chapter": 3,
+        "section": "3.3",
+        "level": 2,
+        "stem": "Quel est le débit maximal durable de cette chaîne ?",
+        "options": [
+          "50/h",
+          "35/h",
+          "20/h",
+          "105/h"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "La validation, à 20/h, limite le débit global.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Les capacités sont confirmées : 50, 20 et 35 commandes/h.",
+        "transversal": false
+      },
+      {
+        "id": "case-colis-3",
+        "chapter": 3,
+        "section": "3.3",
+        "level": 3,
+        "stem": "De combien la file devant validation augmente-t-elle par heure ?",
+        "options": [
+          "0",
+          "15",
+          "20",
+          "40"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "Sous les hypothèses données : 40−20 = 20 commandes supplémentaires en attente par heure.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Les arrivées restent à 40/h et la validation à 20/h.",
+        "transversal": false
+      },
+      {
+        "id": "case-colis-4",
+        "chapter": 4,
+        "section": "4.7",
+        "level": 3,
+        "stem": "Quelle amélioration tester en priorité ?",
+        "options": [
+          "Accélérer seulement la réception",
+          "Supprimer tout contrôle de validation",
+          "Intégrer les données avec contrôles et reprise",
+          "Acheter une imprimante plus rapide"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "L’amélioration cible une cause confirmée de la contrainte en conservant les contrôles utiles.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "L’observation confirme que la validation ressaisit manuellement les mêmes références ; elles sont fiables et les règles stables.",
+        "transversal": false
+      },
+      {
+        "id": "case-colis-5",
+        "chapter": 5,
+        "section": "5.7",
+        "level": 3,
+        "stem": "Quelle propriété évite de créer deux commandes ?",
+        "options": [
+          "Une taille d’écran fixe",
+          "L’idempotence avec identifiant unique",
+          "Un fichier sans identifiant",
+          "Une hausse du nombre de notifications"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Une répétition identifiée ne doit pas produire un effet métier additionnel.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Une API adaptée existe, mais un appel peut être répété après un délai d’attente.",
+        "transversal": false
+      },
+      {
+        "id": "case-colis-6",
+        "chapter": 3,
+        "section": "3.8",
+        "level": 3,
+        "stem": "Quelle conclusion est justifiée ?",
+        "options": [
+          "Le problème global a disparu",
+          "Le nouveau plafond est 35/h, il faut suivre la nouvelle contrainte",
+          "Le débit est forcément 45/h",
+          "La capacité de réception est maintenant le goulot"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "La préparation à 35/h devient la contrainte ; avec 40 arrivées/h une accumulation reste possible.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Après le pilote, les capacités passent à 50, 45 et 35/h ; les arrivées restent à 40/h.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "campus",
+    "title": "Un portail, deux pratiques",
+    "sector": "Université",
+    "description": "Comprendre l’adoption au-delà des connexions.",
+    "context": "Un service universitaire installe un portail de demandes. Les agents se connectent tous les jours, mais continuent à recopier les dossiers dans des fichiers personnels.",
+    "minutes": 12,
+    "chapters": [
+      1,
+      3,
+      4
+    ],
+    "questions": [
+      {
+        "id": "case-campus-1",
+        "chapter": 1,
+        "section": "1.3",
+        "level": 2,
+        "stem": "Quel diagnostic initial est le plus pertinent ?",
+        "options": [
+          "Tout est un problème de serveur",
+          "Le SI inclut aussi les pratiques et responsabilités à examiner",
+          "Le nombre de comptes prouve la réussite",
+          "Les données n’ont aucun rôle"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Les TI ne constituent qu’une composante du SI.",
+        "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+        "update": "L’application est rapide ; les rôles et procédures n’ont pas été revus.",
+        "transversal": false
+      },
+      {
+        "id": "case-campus-2",
+        "chapter": 3,
+        "section": "3.2",
+        "level": 2,
+        "stem": "Comment construire l’AS-IS ?",
+        "options": [
+          "Reprendre seulement la procédure",
+          "Observer des dossiers et croiser les entretiens",
+          "Dessiner directement le circuit souhaité",
+          "Supprimer les fichiers sans examen"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Le fonctionnement réel inclut les contournements et doit être vérifié par plusieurs sources.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "La procédure écrite ne mentionne pas les fichiers personnels.",
+        "transversal": false
+      },
+      {
+        "id": "case-campus-3",
+        "chapter": 3,
+        "section": "3.4",
+        "level": 3,
+        "stem": "Quelle exigence fonctionnelle répond directement à ce manque ?",
+        "options": [
+          "Réduire les délais",
+          "Afficher le statut d’une demande",
+          "Être agréable",
+          "Avoir une disponibilité de 99,9 %"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Une exigence fonctionnelle décrit ce que le système doit faire.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Les agents expliquent qu’aucune fonction ne leur permet de suivre le statut d’un dossier.",
+        "transversal": false
+      },
+      {
+        "id": "case-campus-4",
+        "chapter": 4,
+        "section": "4.3",
+        "level": 3,
+        "stem": "Quels rôles correspondent à ces deux personnes ?",
+        "options": [
+          "Agente I ; responsable C",
+          "Agente R ; responsable A",
+          "Agente A ; responsable I",
+          "Toutes deux uniquement C"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "R réalise ; A porte la responsabilité finale.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Une agente réalise les essais ; la responsable du service valide le résultat et en répond.",
+        "transversal": false
+      },
+      {
+        "id": "case-campus-5",
+        "chapter": 4,
+        "section": "4.9",
+        "level": 3,
+        "stem": "Quelles mesures favorisent une adoption réelle ?",
+        "options": [
+          "Former selon les rôles",
+          "Offrir une assistance et traiter les retours",
+          "Compter seulement les connexions",
+          "Imposer sans écouter les difficultés"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "La formation et le support répondent aux difficultés concrètes ; la connexion seule ne suffit pas.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Le nouveau suivi de statut est ajouté.",
+        "transversal": false
+      },
+      {
+        "id": "case-campus-6",
+        "chapter": 4,
+        "section": "4.1",
+        "level": 3,
+        "stem": "Que démontre le plus directement ce résultat ?",
+        "options": [
+          "Une progression de l’adoption",
+          "Un ROI de 80 %",
+          "La disparition de tout risque",
+          "Une causalité établie sur les délais"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "La mesure porte sur l’usage réel ; elle ne calcule pas le ROI et ne prouve pas seule les bénéfices métier.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Les connexions sont stables, mais la part de dossiers traités intégralement dans le portail passe de 20 % à 80 %.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "retours",
+    "title": "Le retour sous conditions",
+    "sector": "Commerce",
+    "description": "Formaliser des règles sans oublier les exceptions.",
+    "context": "Une boutique accepte un retour uniquement si la demande respecte le délai et si le produit est admissible. L’inspection physique intervient ensuite. Les règles initiales sont binaires, sans exception.",
+    "minutes": 12,
+    "chapters": [
+      2,
+      5,
+      3
+    ],
+    "questions": [
+      {
+        "id": "case-retours-1",
+        "chapter": 2,
+        "section": "2.4",
+        "level": 2,
+        "stem": "Quel modèle utiliser pour ce cadrage ?",
+        "options": [
+          "SIPOC",
+          "ROI",
+          "RACI seulement",
+          "Entrepôt analytique"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "SIPOC cadre fournisseurs, entrées, processus, sorties et bénéficiaires.",
+        "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+        "update": "L’équipe veut d’abord identifier la demande entrante, les grandes étapes et le bénéficiaire.",
+        "transversal": false
+      },
+      {
+        "id": "case-retours-2",
+        "chapter": 2,
+        "section": "2.8",
+        "level": 2,
+        "stem": "Combien de combinaisons initiales faut-il examiner ?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "Deux conditions binaires donnent 2² = 4 combinaisons avant simplification.",
+        "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+        "update": "Deux conditions indépendantes : délai respecté et produit admissible.",
+        "transversal": false
+      },
+      {
+        "id": "case-retours-3",
+        "chapter": 2,
+        "section": "2.7",
+        "level": 3,
+        "stem": "Selon les règles initiales, quelle décision prendre ?",
+        "options": [
+          "Accepter car le délai suffit",
+          "Refuser la demande",
+          "Inspecter puis accepter forcément",
+          "Accepter automatiquement si le client insiste"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "L’acceptation initiale exige les deux conditions vraies.",
+        "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+        "update": "Une demande respecte le délai, mais le produit n’est pas admissible.",
+        "transversal": false
+      },
+      {
+        "id": "case-retours-4",
+        "chapter": 2,
+        "section": "2.9",
+        "level": 3,
+        "stem": "Quelle passerelle représente ce choix ?",
+        "options": [
+          "AND",
+          "XOR",
+          "OR obligatoire sur toutes les branches",
+          "Aucune décision"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "XOR sélectionne une seule branche : le dossier est remboursé ou envoyé en revue, sans lancer les deux chemins.",
+        "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+        "update": "Après acceptation, l’inspection conduit soit au remboursement, soit à une revue manuelle. Une seule branche doit être choisie.",
+        "transversal": false
+      },
+      {
+        "id": "case-retours-5",
+        "chapter": 5,
+        "section": "5.7",
+        "level": 3,
+        "stem": "Quels mécanismes prévoir ?",
+        "options": [
+          "Une clé d’idempotence",
+          "Un suivi du résultat et des reprises",
+          "Un nouveau remboursement à chaque tentative",
+          "La suppression des journaux"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "La répétition ne doit pas rembourser deux fois ; l’état et les erreurs doivent rester suivis.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Le paiement du remboursement peut être demandé à nouveau après une expiration réseau.",
+        "transversal": false
+      },
+      {
+        "id": "case-retours-6",
+        "chapter": 3,
+        "section": "3.9",
+        "level": 3,
+        "stem": "Quelle conclusion est appropriée ?",
+        "options": [
+          "Les cas inconnus sont identiques aux refus explicites",
+          "Documenter une règle d’exception avant généralisation",
+          "Ignorer ces demandes dans les résultats",
+          "Le modèle binaire couvre nécessairement tous les cas réels"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Les hypothèses initiales ne suffisent plus ; la règle pour les valeurs inconnues doit être explicite.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Le pilote révèle des défauts sur les produits dont l’admissibilité est inconnue.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "tickets",
+    "title": "Bien router, vraiment",
+    "sector": "Assistance client",
+    "description": "Évaluer un pilote IA et ses effets sur le service.",
+    "context": "Une entreprise traite 1 000 tickets par mois, avec 48 h de délai médian et 10 % de réaffectations. Les agents saisissent dans deux outils. Les objectifs sont 24 h et au plus 5 % de réaffectations.",
+    "minutes": 12,
+    "chapters": [
+      3,
+      5,
+      4
+    ],
+    "questions": [
+      {
+        "id": "case-tickets-1",
+        "chapter": 3,
+        "section": "3.1",
+        "level": 2,
+        "stem": "Que faut-il faire avant de retenir un outil ?",
+        "options": [
+          "Confirmer les causes avec observations et données",
+          "Acheter immédiatement une IA",
+          "Remplacer tout le personnel",
+          "Choisir seulement la meilleure démonstration"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Le diagnostic teste les explications avant le choix technologique.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "On soupçonne la ressaisie et les erreurs de routage, mais elles ne sont pas encore mesurées.",
+        "transversal": false
+      },
+      {
+        "id": "case-tickets-2",
+        "chapter": 5,
+        "section": "5.3",
+        "level": 2,
+        "stem": "Quel apprentissage est utilisé ?",
+        "options": [
+          "Non supervisé",
+          "Supervisé",
+          "Une simple règle toujours explicite",
+          "Numérisation d’archives"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Les exemples étiquetés caractérisent l’apprentissage supervisé.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Le pilote apprend à partir de tickets associés à leurs catégories correctes.",
+        "transversal": false
+      },
+      {
+        "id": "case-tickets-3",
+        "chapter": 5,
+        "section": "5.3",
+        "level": 3,
+        "stem": "Quelles précautions adopter ?",
+        "options": [
+          "Suivre les erreurs par catégorie",
+          "Prévoir une revue humaine des cas incertains",
+          "Se fier uniquement à la moyenne",
+          "Supprimer les catégories rares du rapport"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "Une moyenne masque les écarts ; la revue humaine traite les cas à risque.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Les catégories rares ont peu d’exemples ; certains tickets sont incertains.",
+        "transversal": false
+      },
+      {
+        "id": "case-tickets-4",
+        "chapter": 3,
+        "section": "3.6",
+        "level": 3,
+        "stem": "Quel taux obtient-on ?",
+        "options": [
+          "0,5 %",
+          "5 %",
+          "10 %",
+          "20 %"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Le taux est le nombre de tickets réaffectés divisé par le nombre total de tickets : 45/900 × 100 = 5 %.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Après pilote, 45 tickets sur 900 sont réaffectés.",
+        "transversal": false
+      },
+      {
+        "id": "case-tickets-5",
+        "chapter": 3,
+        "section": "3.8",
+        "level": 3,
+        "stem": "Quel bilan est correct ?",
+        "options": [
+          "Les deux objectifs sont atteints",
+          "La réaffectation atteint sa cible, le délai non",
+          "Le délai est atteint car il a diminué",
+          "Aucune mesure n’est exploitable"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Atteindre au plus 5 % satisfait cette cible ; 40 h reste au-dessus de 24 h.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Le taux atteint 5 %, mais le délai médian reste de 40 h.",
+        "transversal": false
+      },
+      {
+        "id": "case-tickets-6",
+        "chapter": 4,
+        "section": "4.6",
+        "level": 3,
+        "stem": "Quelle décision du cycle d’amélioration est appropriée ?",
+        "options": [
+          "Généraliser sans changement",
+          "Ajuster le pilote et mesurer à nouveau",
+          "Effacer les résultats défavorables",
+          "Arrêter tout suivi après le premier essai"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "PDCA permet d’ajuster à partir des résultats au lieu de confondre progrès et succès complet.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Les résultats sont partiels et les erreurs rares persistent.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "title": "Le bon niveau de contrôle",
+    "sector": "Hébergement",
+    "description": "Comparer des offres avec leurs contraintes et leurs coûts.",
+    "context": "Une petite équipe veut héberger son application sans administrer le système d’exploitation. Elle impose un format exportable pour ses données et une disponibilité mesurable.",
+    "minutes": 12,
+    "chapters": [
+      3,
+      5,
+      4
+    ],
+    "questions": [
+      {
+        "id": "case-cloud-1",
+        "chapter": 3,
+        "section": "3.4",
+        "level": 2,
+        "stem": "Quelle catégorie décrit cette exigence ?",
+        "options": [
+          "Fonctionnelle",
+          "Non fonctionnelle",
+          "Donnée brute",
+          "Rôle RACI"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "La disponibilité est une qualité de service mesurable.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Le service doit être disponible 99,9 % sur la période prévue.",
+        "transversal": false
+      },
+      {
+        "id": "case-cloud-2",
+        "chapter": 5,
+        "section": "5.2",
+        "level": 2,
+        "stem": "Quel modèle correspond le mieux ?",
+        "options": [
+          "IaaS",
+          "PaaS",
+          "SaaS prêt à l’emploi uniquement",
+          "Registre papier"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "PaaS fournit un environnement d’exécution géré.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "L’équipe veut déployer son propre code sans gérer le système sous-jacent.",
+        "transversal": false
+      },
+      {
+        "id": "case-cloud-3",
+        "chapter": 4,
+        "section": "4.8",
+        "level": 3,
+        "stem": "Comment traiter A ?",
+        "options": [
+          "La retenir pour son score",
+          "L’écarter du classement des offres admissibles",
+          "Ignorer la contrainte",
+          "Compenser avec une belle interface"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Un impératif n’est pas compensé par d’autres bonnes notes.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "L’offre A a le meilleur score moyen mais ne permet pas l’export dans le format exigé comme impératif.",
+        "transversal": false
+      },
+      {
+        "id": "case-cloud-4",
+        "chapter": 5,
+        "section": "5.2",
+        "level": 3,
+        "stem": "Quels aspects examiner ?",
+        "options": [
+          "Élasticité et coût variable",
+          "Seulement le prix de départ",
+          "Le nombre de couleurs du logo",
+          "Uniquement la marque du fournisseur"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "L’ajustement de capacité et son coût doivent être considérés ensemble.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Deux offres admissibles facturent selon la consommation ; un pic de charge est prévu.",
+        "transversal": false
+      },
+      {
+        "id": "case-cloud-5",
+        "chapter": 5,
+        "section": "5.8",
+        "level": 3,
+        "stem": "Quelle responsabilité reste à assumer ?",
+        "options": [
+          "Limiter les accès selon les rôles",
+          "Considérer tout utilisateur comme administrateur",
+          "Déléguer automatiquement tout usage au fournisseur",
+          "Supprimer les règles de conservation"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Un service managé ne retire pas les responsabilités client sur ses données et usages.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Le fournisseur gère la plateforme ; l’équipe attribue les accès aux dossiers.",
+        "transversal": false
+      },
+      {
+        "id": "case-cloud-6",
+        "chapter": 4,
+        "section": "4.8",
+        "level": 3,
+        "stem": "Quelles analyses sont pertinentes ?",
+        "options": [
+          "Tester la récupération des données",
+          "Inclure le coût de sortie dans le TCO",
+          "Supposer que la réversibilité est automatique",
+          "Ne comparer que le premier mois"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "La réversibilité doit être vérifiable et son coût fait partie du coût complet.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Avant signature, la direction veut pouvoir changer de fournisseur.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "factures",
+    "title": "Le robot et les factures",
+    "sector": "Comptabilité",
+    "description": "Choisir entre RPA et API, puis prévoir les erreurs.",
+    "context": "Un ancien portail fournisseur ne dispose d’aucune API. Chaque jour, des agents recopient des références de factures dans l’ERP. Les écrans et les règles sont stables.",
+    "minutes": 12,
+    "chapters": [
+      3,
+      5,
+      4
+    ],
+    "questions": [
+      {
+        "id": "case-factures-1",
+        "chapter": 3,
+        "section": "3.2",
+        "level": 2,
+        "stem": "Quelle investigation précède la suppression de cette saisie ?",
+        "options": [
+          "Vérifier sa fonction et mesurer erreurs et durée",
+          "La supprimer sans analyse",
+          "Considérer qu’elle ne sert jamais",
+          "Ne lire que le manuel"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Une duplication peut être un contrôle intentionnel ; sa fonction doit être comprise.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Les agents utilisent parfois une deuxième saisie pour contrôler les montants.",
+        "transversal": false
+      },
+      {
+        "id": "case-factures-2",
+        "chapter": 5,
+        "section": "5.6",
+        "level": 2,
+        "stem": "Quelle technique peut être évaluée pour la copie répétitive ?",
+        "options": [
+          "RPA",
+          "Classification non supervisée obligatoire",
+          "Entrepôt BI seul",
+          "Rien ne peut être automatisé"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "La RPA peut agir via les interfaces existantes quand les règles et écrans s’y prêtent.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "L’absence d’API et la stabilité des écrans sont confirmées.",
+        "transversal": false
+      },
+      {
+        "id": "case-factures-3",
+        "chapter": 4,
+        "section": "4.7",
+        "level": 3,
+        "stem": "Comment traiter ces exceptions ?",
+        "options": [
+          "Les accepter toutes",
+          "Les transférer à un agent avec les informations utiles",
+          "Les supprimer",
+          "Arrêter tout contrôle"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "L’automatisation doit garder un canal humain pour les cas ambigus.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Certains montants atypiques exigent un jugement.",
+        "transversal": false
+      },
+      {
+        "id": "case-factures-4",
+        "chapter": 5,
+        "section": "5.8",
+        "level": 3,
+        "stem": "Quels contrôles prévoir ?",
+        "options": [
+          "Droits minimaux",
+          "Journalisation protégée",
+          "Partage du compte administrateur de tous les agents",
+          "Aucune trace pour gagner du temps"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "Une identité dédiée avec droits limités et traces exploitables réduit les risques.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Le robot va utiliser un compte technique.",
+        "transversal": false
+      },
+      {
+        "id": "case-factures-5",
+        "chapter": 5,
+        "section": "5.6",
+        "level": 3,
+        "stem": "Quelle limite apparaît ?",
+        "options": [
+          "La dépendance aux interfaces",
+          "L’absence de toute règle métier",
+          "Une garantie de disponibilité absolue",
+          "La fin du besoin de supervision"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Une modification d’interface peut casser une automatisation RPA.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Le fournisseur modifie un bouton ; le robot échoue.",
+        "transversal": false
+      },
+      {
+        "id": "case-factures-6",
+        "chapter": 4,
+        "section": "4.8",
+        "level": 3,
+        "stem": "Quelle décision est justifiée ?",
+        "options": [
+          "Garder le robot sans comparer",
+          "Comparer API et RPA sur adéquation, maintenance, risques et TCO",
+          "Choisir l’API sans aucun examen",
+          "Évaluer seulement la couleur des écrans"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Le choix doit être réévalué au regard des nouvelles options et du coût complet.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Une API adaptée devient disponible l’année suivante.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "tableau",
+    "title": "Deux régions, deux chiffres",
+    "sector": "Pilotage",
+    "description": "Rendre les indicateurs comparables avant de conclure.",
+    "context": "Deux régions affichent leurs délais de livraison dans un tableau de bord. L’une mesure depuis la commande, l’autre depuis l’expédition. Les commandes annulées ne sont pas traitées de la même façon.",
+    "minutes": 12,
+    "chapters": [
+      1,
+      5,
+      3,
+      4
+    ],
+    "questions": [
+      {
+        "id": "case-tableau-1",
+        "chapter": 1,
+        "section": "1.2",
+        "level": 2,
+        "stem": "Quel problème de qualité apparaît le plus directement ?",
+        "options": [
+          "Cohérence",
+          "Nombre de serveurs",
+          "Disponibilité uniquement",
+          "Capacité de stockage uniquement"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Les sources ne concordent pas sur le sens des valeurs présentées.",
+        "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+        "update": "Les mêmes intitulés cachent des définitions différentes.",
+        "transversal": false
+      },
+      {
+        "id": "case-tableau-2",
+        "chapter": 5,
+        "section": "5.5",
+        "level": 2,
+        "stem": "Quel préalable est nécessaire ?",
+        "options": [
+          "Harmoniser début, fin et population des mesures",
+          "Classer immédiatement les régions",
+          "Ajouter des animations",
+          "Prendre le plus petit chiffre"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Une comparaison exige des métriques et périmètres cohérents.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Le comité veut comparer les régions.",
+        "transversal": false
+      },
+      {
+        "id": "case-tableau-3",
+        "chapter": 5,
+        "section": "5.5",
+        "level": 3,
+        "stem": "Quel schéma est utilisé ?",
+        "options": [
+          "ETL",
+          "ELT",
+          "RACI",
+          "BPR"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "ELT signifie extraction, chargement puis transformation.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "On charge d’abord les données brutes dans la cible puis on les transforme.",
+        "transversal": false
+      },
+      {
+        "id": "case-tableau-4",
+        "chapter": 3,
+        "section": "3.6",
+        "level": 3,
+        "stem": "Quels constats sont exacts ?",
+        "options": [
+          "Moyenne 6 h",
+          "Médiane 2 h",
+          "Tous les délais sont inférieurs à 6 h",
+          "Le dossier de 22 h est sans importance"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "La moyenne vaut 30/5 = 6 ; la valeur centrale est 2. Le cas extrême reste pertinent.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Une série de cinq délais donne 1, 2, 2, 3 et 22 heures.",
+        "transversal": false
+      },
+      {
+        "id": "case-tableau-5",
+        "chapter": 3,
+        "section": "3.8",
+        "level": 3,
+        "stem": "Quelle conclusion éviter ?",
+        "options": [
+          "La distance est à elle seule une cause démontrée",
+          "Il faut examiner les facteurs possibles",
+          "Les volumes doivent être considérés",
+          "Le périmètre doit être documenté"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "La corrélation ne prouve pas seule la causalité.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Une région plus éloignée a davantage de retards, mais elle reçoit aussi les commandes les plus complexes.",
+        "transversal": false
+      },
+      {
+        "id": "case-tableau-6",
+        "chapter": 4,
+        "section": "4.6",
+        "level": 3,
+        "stem": "Que faut-il comparer ?",
+        "options": [
+          "Résultats avant/après sur périmètres et charges comparables",
+          "Seulement le meilleur jour du pilote",
+          "Uniquement les impressions des promoteurs",
+          "Le nombre d’écrans du tableau de bord"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "La phase Check exige des mesures interprétables et comparables.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Une règle est testée dans une région ; on veut savoir si elle doit être conservée.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "guichet",
+    "title": "Repenser les demandes",
+    "sector": "Service public",
+    "description": "Construire une cible et accompagner une refonte.",
+    "context": "Une demande passe entre quatre services. Chaque service ressaisit les données et le citoyen ignore qui suivre. Le diagnostic confirme des transferts et ressaisies inutiles.",
+    "minutes": 12,
+    "chapters": [
+      2,
+      4,
+      3
+    ],
+    "questions": [
+      {
+        "id": "case-guichet-1",
+        "chapter": 2,
+        "section": "2.1",
+        "level": 2,
+        "stem": "Quelle unité d’analyse est la plus pertinente ?",
+        "options": [
+          "Le processus de bout en bout",
+          "Chaque service isolé seulement",
+          "Le parc d’imprimantes",
+          "Le logiciel sans les personnes"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Le processus traverse les frontières administratives.",
+        "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+        "update": "Les quatre services participent au même résultat pour le citoyen.",
+        "transversal": false
+      },
+      {
+        "id": "case-guichet-2",
+        "chapter": 4,
+        "section": "4.5",
+        "level": 2,
+        "stem": "Quelle approche cette cible peut-elle illustrer ?",
+        "options": [
+          "BPR",
+          "Simple numérisation de papier",
+          "Uniquement une hausse de RAM",
+          "Archivage sans changement"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Les règles et frontières sont repensées, au-delà d’un ajustement mineur.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "La cible crée un guichet unique avec de nouveaux rôles et supprime des transferts.",
+        "transversal": false
+      },
+      {
+        "id": "case-guichet-3",
+        "chapter": 4,
+        "section": "4.4",
+        "level": 3,
+        "stem": "Comment concevoir le TO-BE ?",
+        "options": [
+          "Supprimer tous les contrôles",
+          "Conserver le contrôle utile et prévoir un circuit adapté au risque",
+          "Reproduire toutes les étapes sans examen",
+          "Ne décrire qu’une marque de logiciel"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "La simplification ne justifie pas la suppression d’une obligation utile.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Un contrôle obligatoire doit rester pour certaines demandes sensibles.",
+        "transversal": false
+      },
+      {
+        "id": "case-guichet-4",
+        "chapter": 4,
+        "section": "4.3",
+        "level": 3,
+        "stem": "Quel principe RACI appliquer ?",
+        "options": [
+          "Une autorité A claire et des réalisateurs R identifiés",
+          "Tout le monde A sans arbitrage",
+          "Personne n’est responsable",
+          "Les citoyens réalisent les tâches internes"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "RACI clarifie réalisation et responsabilité finale.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Une responsable valide le résultat final ; les agents mettent en œuvre les nouvelles tâches.",
+        "transversal": false
+      },
+      {
+        "id": "case-guichet-5",
+        "chapter": 4,
+        "section": "4.9",
+        "level": 3,
+        "stem": "Quelles réponses sont adaptées ?",
+        "options": [
+          "Les associer à la conception",
+          "Examiner leurs cas et adapter la formation",
+          "Les considérer automatiquement comme opposants irrationnels",
+          "Ignorer les exceptions"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "Les résistances peuvent révéler des défauts de conception et des besoins d’accompagnement.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Les agents craignent une perte d’autonomie et signalent des exceptions oubliées.",
+        "transversal": false
+      },
+      {
+        "id": "case-guichet-6",
+        "chapter": 3,
+        "section": "3.9",
+        "level": 3,
+        "stem": "Comment présenter la recommandation ?",
+        "options": [
+          "Généraliser sans limite",
+          "Mentionner la limite et tester les cas manquants avant extension",
+          "Masquer le périmètre du pilote",
+          "Déclarer le risque nul"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "La portée de la preuve et les conditions de réussite doivent être explicites.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Le pilote est plus rapide mais l’échantillon ne couvre pas les demandes sensibles.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "reprise",
+    "title": "Le jour de la panne",
+    "sector": "Continuité",
+    "description": "Relier sécurité, risque et reprise du service.",
+    "context": "Un service de facturation dépend d’un ERP. Les sauvegardes sont créées chaque nuit, mais la restauration n’a jamais été testée. Certains comptes disposent de droits trop larges.",
+    "minutes": 12,
+    "chapters": [
+      5,
+      1,
+      3
+    ],
+    "questions": [
+      {
+        "id": "case-reprise-1",
+        "chapter": 5,
+        "section": "5.8",
+        "level": 2,
+        "stem": "Quel objectif de sécurité est directement affecté ?",
+        "options": [
+          "Disponibilité",
+          "Confidentialité uniquement",
+          "Équité",
+          "Variété"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "La disponibilité concerne l’accès attendu au service.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Une panne rend l’ERP inaccessible pendant les heures de travail.",
+        "transversal": false
+      },
+      {
+        "id": "case-reprise-2",
+        "chapter": 1,
+        "section": "1.9",
+        "level": 2,
+        "stem": "Quel type de contrôle met-elle en œuvre ?",
+        "options": [
+          "Préventif",
+          "Détectif",
+          "Correctif",
+          "Aucun contrôle"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "La restauration limite les conséquences et aide à rétablir le service.",
+        "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+        "update": "L’équipe restaure les données après l’incident.",
+        "transversal": false
+      },
+      {
+        "id": "case-reprise-3",
+        "chapter": 5,
+        "section": "5.8",
+        "level": 3,
+        "stem": "Quelle action manque au dispositif ?",
+        "options": [
+          "Tester la restauration dans les conditions attendues",
+          "Créer seulement une nouvelle étiquette",
+          "Déclarer les copies forcément valides",
+          "Ouvrir les accès à tout le monde"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Une sauvegarde utile doit pouvoir être restaurée.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Les copies existent, mais leur récupération reste incertaine.",
+        "transversal": false
+      },
+      {
+        "id": "case-reprise-4",
+        "chapter": 3,
+        "section": "3.7",
+        "level": 3,
+        "stem": "Quelle réponse au risque est décrite ?",
+        "options": [
+          "Éviter toute activité",
+          "Réduire le risque",
+          "Transférer automatiquement toute responsabilité",
+          "Ignorer le risque"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "Les mesures réduisent l’impact ou la probabilité sans supprimer nécessairement le risque.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Un mode dégradé et une reprise testée sont mis en place.",
+        "transversal": false
+      },
+      {
+        "id": "case-reprise-5",
+        "chapter": 5,
+        "section": "5.8",
+        "level": 3,
+        "stem": "Quels principes sont adaptés ?",
+        "options": [
+          "Moindre privilège",
+          "Traçabilité des actions sensibles",
+          "Droits administrateurs universels",
+          "Suppression de tous les journaux"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "Les droits minimaux et des traces protégées limitent et rendent investigables les actions.",
+        "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+        "update": "Les droits sont revus pour chaque rôle.",
+        "transversal": false
+      },
+      {
+        "id": "case-reprise-6",
+        "chapter": 3,
+        "section": "3.7",
+        "level": 3,
+        "stem": "Quelle décision de gouvernance faut-il encore préparer ?",
+        "options": [
+          "Évaluer le risque résiduel et son responsable",
+          "Considérer le risque nul",
+          "Remplacer toute analyse par un score en euros exact",
+          "Cesser le suivi pour toujours"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Le risque subsistant doit rester identifié, suivi et explicitement accepté ou traité.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Après ces mesures, une panne reste possible.",
+        "transversal": false
+      }
+    ]
+  },
+  {
+    "id": "investissement",
+    "title": "Un projet rentable ?",
+    "sector": "Gestion de projet",
+    "description": "Comparer les coûts, les bénéfices et la réalité du pilote.",
+    "context": "Une organisation étudie un portail. Sur un an : achat 25 000 $, intégration 10 000 $, exploitation et formation 5 000 $. Les bénéfices monétaires réalisables sont estimés à 60 000 $.",
+    "minutes": 12,
+    "chapters": [
+      4,
+      3
+    ],
+    "questions": [
+      {
+        "id": "case-investissement-1",
+        "chapter": 4,
+        "section": "4.10",
+        "level": 2,
+        "stem": "Quel est le coût total sur cette période ?",
+        "options": [
+          "25 000 $",
+          "35 000 $",
+          "40 000 $",
+          "60 000 $"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "25 000 + 10 000 + 5 000 = 40 000 $.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Les coûts annoncés concernent tous la première année.",
+        "transversal": false
+      },
+      {
+        "id": "case-investissement-2",
+        "chapter": 4,
+        "section": "4.10",
+        "level": 2,
+        "stem": "Quel ROI prévisionnel obtient-on ?",
+        "options": [
+          "20 %",
+          "50 %",
+          "150 %",
+          "−25 %"
+        ],
+        "correct": [
+          1
+        ],
+        "explanation": "(60 000−40 000)/40 000 × 100 = 50 %.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Coûts 40 000 $ et bénéfices estimés 60 000 $.",
+        "transversal": false
+      },
+      {
+        "id": "case-investissement-3",
+        "chapter": 4,
+        "section": "4.8",
+        "level": 3,
+        "stem": "Comment la traiter ?",
+        "options": [
+          "L’écarter des options admissibles",
+          "L’accepter car elle est moins chère",
+          "Compenser avec un score de design",
+          "Ignorer la sécurité dans le TCO"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Un impératif doit être satisfait avant le classement pondéré.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Une option très peu coûteuse ne satisfait pas une exigence de sécurité impérative.",
+        "transversal": false
+      },
+      {
+        "id": "case-investissement-4",
+        "chapter": 4,
+        "section": "4.10",
+        "level": 3,
+        "stem": "Quelle précaution prendre ?",
+        "options": [
+          "Ne pas assimiler automatiquement ce temps à une économie monétaire",
+          "Ajouter automatiquement tout le salaire aux gains",
+          "Compter le même temps deux fois",
+          "Déclarer le ROI réalisé identique au prévisionnel"
+        ],
+        "correct": [
+          0
+        ],
+        "explanation": "Une économie de temps devient monétaire seulement si elle se concrétise.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Le pilote libère du temps, mais aucune dépense n’est supprimée et aucun revenu supplémentaire n’est établi.",
+        "transversal": false
+      },
+      {
+        "id": "case-investissement-5",
+        "chapter": 4,
+        "section": "4.10",
+        "level": 3,
+        "stem": "Quel est le ROI réalisé ?",
+        "options": [
+          "50 %",
+          "25 %",
+          "−25 %",
+          "100 %"
+        ],
+        "correct": [
+          2
+        ],
+        "explanation": "(30 000−40 000)/40 000 × 100 = −25 %.",
+        "source": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e",
+        "update": "Au terme de l’année, les bénéfices monétaires réalisés ne sont que de 30 000 $, pour 40 000 $ de coûts.",
+        "transversal": false
+      },
+      {
+        "id": "case-investissement-6",
+        "chapter": 3,
+        "section": "3.9",
+        "level": 3,
+        "stem": "Quels éléments doivent figurer au bilan ?",
+        "options": [
+          "Résultats métier et financiers distincts",
+          "Hypothèses, limites et pistes d’ajustement",
+          "Uniquement le ROI prévisionnel favorable",
+          "Les économies non réalisées présentées comme acquises"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explanation": "Un rapport distingue effets constatés, hypothèses initiales et limites au lieu de sélectionner seulement les résultats favorables.",
+        "source": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6",
+        "update": "Les délais ont progressé, mais les bénéfices financiers sont inférieurs aux prévisions.",
+        "transversal": false
+      }
+    ]
+  }
+]

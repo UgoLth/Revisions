@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "t-001",
+    "chapter": 0,
+    "section": "1.3 / 3.1 / 4.9",
+    "level": 3,
+    "stem": "Un CRM répond vite mais reste vide ; les vendeurs disent que la saisie double leur travail. Quelle investigation doit précéder un nouvel achat ?",
+    "options": [
+      "Examiner pratiques, rôles et données",
+      "Mesurer l’usage réel et les effets",
+      "Ajouter seulement de la puissance",
+      "Confondre livraison et résultat"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le SI dépasse les outils : le diagnostic examine les causes et le changement mesure adoption et bénéfices.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "1.3",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.1",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-002",
+    "chapter": 0,
+    "section": "1.3 / 3.1 / 4.9",
+    "level": 2,
+    "stem": "Un portail a été livré et les agents se connectent, mais continuent les dossiers sur papier. Quelle vérification manque ?",
+    "options": [
+      "Examiner pratiques, rôles et données",
+      "Mesurer l’usage réel et les effets",
+      "Ajouter seulement de la puissance",
+      "Confondre livraison et résultat"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le SI dépasse les outils : le diagnostic examine les causes et le changement mesure adoption et bénéfices.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "1.3",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.1",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-003",
+    "chapter": 0,
+    "section": "1.3 / 3.1 / 4.9",
+    "level": 2,
+    "stem": "Le diagnostic établit une responsabilité de validation non attribuée. Une direction achète uniquement un serveur plus rapide. Quelle réponse inadéquate choisit-elle ?",
+    "options": [
+      "Examiner pratiques, rôles et données",
+      "Mesurer l’usage réel et les effets",
+      "Ajouter seulement de la puissance",
+      "Confondre livraison et résultat"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le SI dépasse les outils : le diagnostic examine les causes et le changement mesure adoption et bénéfices.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "1.3",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.1",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-004",
+    "chapter": 0,
+    "section": "1.3 / 3.1 / 4.9",
+    "level": 2,
+    "stem": "Un ERP est installé à temps ; on en déduit immédiatement que les retards ont diminué. Quelle confusion est faite ?",
+    "options": [
+      "Examiner pratiques, rôles et données",
+      "Mesurer l’usage réel et les effets",
+      "Ajouter seulement de la puissance",
+      "Confondre livraison et résultat"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le SI dépasse les outils : le diagnostic examine les causes et le changement mesure adoption et bénéfices.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "1.3",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.1",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-005",
+    "chapter": 0,
+    "section": "1.3 / 3.1 / 4.9",
+    "level": 3,
+    "stem": "Après le lancement d’un outil peu adopté, quelles démarches combinent analyse du SI et accompagnement du changement ?",
+    "options": [
+      "Examiner pratiques, rôles et données",
+      "Mesurer l’usage réel et les effets",
+      "Ajouter seulement de la puissance",
+      "Confondre livraison et résultat"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Le SI dépasse les outils : le diagnostic examine les causes et le changement mesure adoption et bénéfices.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "1.3",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.1",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-006",
+    "chapter": 0,
+    "section": "2.5 / 2.9 / 5.7",
+    "level": 2,
+    "stem": "Avant une intégration, on veut localiser les données de commande et leurs transformations, sans représenter la chronologie. Quel modèle choisir ?",
+    "options": [
+      "DFI",
+      "BPMN",
+      "API avec idempotence",
+      "Table de décision"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La représentation des données, celle du déroulement et la mise en œuvre d’un échange répondent à des besoins différents.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      5
+    ],
+    "sources": [
+      {
+        "section": "2.5",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "2.9",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "5.7",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-007",
+    "chapter": 0,
+    "section": "2.5 / 2.9 / 5.7",
+    "level": 2,
+    "stem": "Un échange asynchrone nécessite de montrer les activités de réception, de traitement et les responsabilités. Quel modèle de processus choisir ?",
+    "options": [
+      "DFI",
+      "BPMN",
+      "API avec idempotence",
+      "Table de décision"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La représentation des données, celle du déroulement et la mise en œuvre d’un échange répondent à des besoins différents.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      5
+    ],
+    "sources": [
+      {
+        "section": "2.5",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "2.9",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "5.7",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-008",
+    "chapter": 0,
+    "section": "2.5 / 2.9 / 5.7",
+    "level": 3,
+    "stem": "Un message de commande peut être livré deux fois ; il faut éviter deux expéditions. Quelle propriété technique prévoir ?",
+    "options": [
+      "DFI",
+      "BPMN",
+      "API avec idempotence",
+      "Table de décision"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "La représentation des données, celle du déroulement et la mise en œuvre d’un échange répondent à des besoins différents.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      5
+    ],
+    "sources": [
+      {
+        "section": "2.5",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "2.9",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "5.7",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-009",
+    "chapter": 0,
+    "section": "2.5 / 2.9 / 5.7",
+    "level": 2,
+    "stem": "Avant de coder l’admissibilité d’un retour, on veut couvrir toutes les combinaisons de conditions. Quel modèle aide à vérifier les règles ?",
+    "options": [
+      "DFI",
+      "BPMN",
+      "API avec idempotence",
+      "Table de décision"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "La représentation des données, celle du déroulement et la mise en œuvre d’un échange répondent à des besoins différents.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      5
+    ],
+    "sources": [
+      {
+        "section": "2.5",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "2.9",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "5.7",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-010",
+    "chapter": 0,
+    "section": "2.5 / 2.9 / 5.7",
+    "level": 3,
+    "stem": "Pour examiner les données échangées et sécuriser les répétitions d’un appel, quels outils ou mécanismes sont complémentaires ?",
+    "options": [
+      "DFI",
+      "BPMN",
+      "API avec idempotence",
+      "Table de décision"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "La représentation des données, celle du déroulement et la mise en œuvre d’un échange répondent à des besoins différents.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      5
+    ],
+    "sources": [
+      {
+        "section": "2.5",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "2.9",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "5.7",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-011",
+    "chapter": 0,
+    "section": "3.3 / 3.6 / 4.7",
+    "level": 3,
+    "stem": "La saisie traite 60/h et la validation 15/h. Le projet peut ajouter des contrôleurs qualifiés. Quelle orientation répond à la contrainte ?",
+    "options": [
+      "Agir sur le goulot confirmé",
+      "Mesurer le processus de bout en bout",
+      "Automatiser seulement le poste déjà le plus rapide",
+      "Généraliser sans mesurer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’automatisation utile traite une contrainte démontrée et ses effets sont mesurés sur le processus entier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "3.3",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.7",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-012",
+    "chapter": 0,
+    "section": "3.3 / 3.6 / 4.7",
+    "level": 2,
+    "stem": "Une saisie passe de 4 à 1 minute, mais les dossiers attendent toujours deux jours. Quelle mesure complète manque ?",
+    "options": [
+      "Agir sur le goulot confirmé",
+      "Mesurer le processus de bout en bout",
+      "Automatiser seulement le poste déjà le plus rapide",
+      "Généraliser sans mesurer"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’automatisation utile traite une contrainte démontrée et ses effets sont mesurés sur le processus entier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "3.3",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.7",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-013",
+    "chapter": 0,
+    "section": "3.3 / 3.6 / 4.7",
+    "level": 2,
+    "stem": "La validation limite le débit ; on accélère uniquement l’impression, qui avait de la capacité disponible. Quelle action réalise-t-on ?",
+    "options": [
+      "Agir sur le goulot confirmé",
+      "Mesurer le processus de bout en bout",
+      "Automatiser seulement le poste déjà le plus rapide",
+      "Généraliser sans mesurer"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’automatisation utile traite une contrainte démontrée et ses effets sont mesurés sur le processus entier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "3.3",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.7",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-014",
+    "chapter": 0,
+    "section": "3.3 / 3.6 / 4.7",
+    "level": 2,
+    "stem": "Un robot fonctionne une fois en démonstration ; le service l’étend à tous les dossiers sans pilote. Quelle erreur est commise ?",
+    "options": [
+      "Agir sur le goulot confirmé",
+      "Mesurer le processus de bout en bout",
+      "Automatiser seulement le poste déjà le plus rapide",
+      "Généraliser sans mesurer"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’automatisation utile traite une contrainte démontrée et ses effets sont mesurés sur le processus entier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "3.3",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.7",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-015",
+    "chapter": 0,
+    "section": "3.3 / 3.6 / 4.7",
+    "level": 3,
+    "stem": "Pour justifier une automatisation visant les retards, quelles actions relient diagnostic et résultats ?",
+    "options": [
+      "Agir sur le goulot confirmé",
+      "Mesurer le processus de bout en bout",
+      "Automatiser seulement le poste déjà le plus rapide",
+      "Généraliser sans mesurer"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’automatisation utile traite une contrainte démontrée et ses effets sont mesurés sur le processus entier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "3.3",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.7",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-016",
+    "chapter": 0,
+    "section": "3.4 / 4.8 / 5.2",
+    "level": 3,
+    "stem": "Une offre cloud ne respecte pas une exigence de localisation non négociable. Quelle étape doit l’écarter ?",
+    "options": [
+      "Filtrer les impératifs",
+      "Comparer le TCO",
+      "Évaluer la réversibilité",
+      "Retenir la meilleure moyenne malgré une obligation violée"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un choix cloud satisfait d’abord les exigences impératives, puis compare les coûts complets et la capacité de sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.4",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.8",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.2",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-017",
+    "chapter": 0,
+    "section": "3.4 / 4.8 / 5.2",
+    "level": 2,
+    "stem": "Une offre a des licences peu coûteuses, mais exige une migration et une exploitation importantes. Quelle analyse corrige la comparaison ?",
+    "options": [
+      "Filtrer les impératifs",
+      "Comparer le TCO",
+      "Évaluer la réversibilité",
+      "Retenir la meilleure moyenne malgré une obligation violée"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un choix cloud satisfait d’abord les exigences impératives, puis compare les coûts complets et la capacité de sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.4",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.8",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.2",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-018",
+    "chapter": 0,
+    "section": "3.4 / 4.8 / 5.2",
+    "level": 2,
+    "stem": "L’équipe veut récupérer les dossiers dans un format utilisable à la fin du contrat. Quel enjeu vérifier ?",
+    "options": [
+      "Filtrer les impératifs",
+      "Comparer le TCO",
+      "Évaluer la réversibilité",
+      "Retenir la meilleure moyenne malgré une obligation violée"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un choix cloud satisfait d’abord les exigences impératives, puis compare les coûts complets et la capacité de sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.4",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.8",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.2",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-019",
+    "chapter": 0,
+    "section": "3.4 / 4.8 / 5.2",
+    "level": 2,
+    "stem": "Un fournisseur est excellent sur le prix mais échoue à une contrainte impérative ; il est quand même choisi au score. Quelle erreur est commise ?",
+    "options": [
+      "Filtrer les impératifs",
+      "Comparer le TCO",
+      "Évaluer la réversibilité",
+      "Retenir la meilleure moyenne malgré une obligation violée"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un choix cloud satisfait d’abord les exigences impératives, puis compare les coûts complets et la capacité de sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.4",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.8",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.2",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-020",
+    "chapter": 0,
+    "section": "3.4 / 4.8 / 5.2",
+    "level": 3,
+    "stem": "Deux offres conformes doivent être comparées sur le coût de vie et le départ du fournisseur. Quelles analyses sont pertinentes ?",
+    "options": [
+      "Filtrer les impératifs",
+      "Comparer le TCO",
+      "Évaluer la réversibilité",
+      "Retenir la meilleure moyenne malgré une obligation violée"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Un choix cloud satisfait d’abord les exigences impératives, puis compare les coûts complets et la capacité de sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.4",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.8",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.2",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-021",
+    "chapter": 0,
+    "section": "3.6 / 4.10 / 5.5",
+    "level": 3,
+    "stem": "Le nombre d’erreurs reste identique alors que le volume double. Quelle démarche évite une conclusion trompeuse ?",
+    "options": [
+      "Comparer des taux et périmètres cohérents",
+      "Séparer gain de temps et économie monétaire réalisée",
+      "Assimiler corrélation à causalité",
+      "Compter deux fois le même bénéfice"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La BI et l’évaluation financière exigent définitions stables, comparaisons cohérentes et bénéfices monétaires réalisables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.10",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.5",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-022",
+    "chapter": 0,
+    "section": "3.6 / 4.10 / 5.5",
+    "level": 3,
+    "stem": "Un outil libère deux heures par semaine sans réduire de dépense ni créer de revenu identifié. Quelle précaution prendre pour le ROI ?",
+    "options": [
+      "Comparer des taux et périmètres cohérents",
+      "Séparer gain de temps et économie monétaire réalisée",
+      "Assimiler corrélation à causalité",
+      "Compter deux fois le même bénéfice"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La BI et l’évaluation financière exigent définitions stables, comparaisons cohérentes et bénéfices monétaires réalisables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.10",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.5",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-023",
+    "chapter": 0,
+    "section": "3.6 / 4.10 / 5.5",
+    "level": 2,
+    "stem": "Le tableau de bord montre une baisse des délais après le projet, alors que la charge a chuté ; on attribue tout au logiciel. Quelle erreur est commise ?",
+    "options": [
+      "Comparer des taux et périmètres cohérents",
+      "Séparer gain de temps et économie monétaire réalisée",
+      "Assimiler corrélation à causalité",
+      "Compter deux fois le même bénéfice"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "La BI et l’évaluation financière exigent définitions stables, comparaisons cohérentes et bénéfices monétaires réalisables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.10",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.5",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-024",
+    "chapter": 0,
+    "section": "3.6 / 4.10 / 5.5",
+    "level": 3,
+    "stem": "Le même temps économisé est valorisé comme réduction de salaire et capacité supplémentaire, sans justification distincte. Quel défaut menace le ROI ?",
+    "options": [
+      "Comparer des taux et périmètres cohérents",
+      "Séparer gain de temps et économie monétaire réalisée",
+      "Assimiler corrélation à causalité",
+      "Compter deux fois le même bénéfice"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "La BI et l’évaluation financière exigent définitions stables, comparaisons cohérentes et bénéfices monétaires réalisables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.10",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.5",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-025",
+    "chapter": 0,
+    "section": "3.6 / 4.10 / 5.5",
+    "level": 3,
+    "stem": "Quelles précautions améliorent une évaluation des bénéfices à partir de tableaux de bord ?",
+    "options": [
+      "Comparer des taux et périmètres cohérents",
+      "Séparer gain de temps et économie monétaire réalisée",
+      "Assimiler corrélation à causalité",
+      "Compter deux fois le même bénéfice"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "La BI et l’évaluation financière exigent définitions stables, comparaisons cohérentes et bénéfices monétaires réalisables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.10",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.5",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-026",
+    "chapter": 0,
+    "section": "1.9 / 3.7 / 5.8",
+    "level": 2,
+    "stem": "On limite les accès et on surveille les anomalies pour réduire le risque de fuite. Quelle réponse au risque est décrite ?",
+    "options": [
+      "Réduire le risque par des contrôles",
+      "Évaluer le risque résiduel",
+      "Tester la restauration",
+      "Considérer tout risque supprimé par une sauvegarde"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Prévention, détection et correction réduisent des risques ; leurs effets doivent être vérifiés et un risque résiduel peut subsister.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "section": "1.9",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.7",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "5.8",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-027",
+    "chapter": 0,
+    "section": "1.9 / 3.7 / 5.8",
+    "level": 2,
+    "stem": "Après les contrôles, une panne reste possible. Quel examen doit suivre ?",
+    "options": [
+      "Réduire le risque par des contrôles",
+      "Évaluer le risque résiduel",
+      "Tester la restauration",
+      "Considérer tout risque supprimé par une sauvegarde"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Prévention, détection et correction réduisent des risques ; leurs effets doivent être vérifiés et un risque résiduel peut subsister.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "section": "1.9",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.7",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "5.8",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-028",
+    "chapter": 0,
+    "section": "1.9 / 3.7 / 5.8",
+    "level": 2,
+    "stem": "Une sauvegarde existe pour un service critique, mais son usage n’a jamais été éprouvé. Quelle vérification manque ?",
+    "options": [
+      "Réduire le risque par des contrôles",
+      "Évaluer le risque résiduel",
+      "Tester la restauration",
+      "Considérer tout risque supprimé par une sauvegarde"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Prévention, détection et correction réduisent des risques ; leurs effets doivent être vérifiés et un risque résiduel peut subsister.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "section": "1.9",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.7",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "5.8",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-029",
+    "chapter": 0,
+    "section": "1.9 / 3.7 / 5.8",
+    "level": 2,
+    "stem": "Une équipe arrête toute évaluation des risques parce qu’une copie nocturne est créée. Quelle supposition fait-elle ?",
+    "options": [
+      "Réduire le risque par des contrôles",
+      "Évaluer le risque résiduel",
+      "Tester la restauration",
+      "Considérer tout risque supprimé par une sauvegarde"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Prévention, détection et correction réduisent des risques ; leurs effets doivent être vérifiés et un risque résiduel peut subsister.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "section": "1.9",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.7",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "5.8",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-030",
+    "chapter": 0,
+    "section": "1.9 / 3.7 / 5.8",
+    "level": 3,
+    "stem": "Pour rendre un plan de reprise crédible, quelles actions vérifient son fonctionnement et reconnaissent ses limites ?",
+    "options": [
+      "Réduire le risque par des contrôles",
+      "Évaluer le risque résiduel",
+      "Tester la restauration",
+      "Considérer tout risque supprimé par une sauvegarde"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Prévention, détection et correction réduisent des risques ; leurs effets doivent être vérifiés et un risque résiduel peut subsister.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      1,
+      3,
+      5
+    ],
+    "sources": [
+      {
+        "section": "1.9",
+        "url": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f"
+      },
+      {
+        "section": "3.7",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "5.8",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-031",
+    "chapter": 0,
+    "section": "3.6 / 4.9 / 5.3",
+    "level": 3,
+    "stem": "Le routage IA est bon en moyenne, mais les tickets de facturation sont rares et souvent mal classés. Quelle mesure faut-il approfondir ?",
+    "options": [
+      "Examiner les erreurs par catégorie",
+      "Mesurer l’adoption réelle",
+      "Prévoir une revue humaine",
+      "Prendre la précision globale comme garantie universelle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un pilote IA évalue résultats par catégorie, usages effectifs et supervision. Un seul score global ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.3",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-032",
+    "chapter": 0,
+    "section": "3.6 / 4.9 / 5.3",
+    "level": 2,
+    "stem": "Les agents ouvrent l’outil mais désactivent ses propositions et travaillent ailleurs. Quelle dimension faut-il mesurer ?",
+    "options": [
+      "Examiner les erreurs par catégorie",
+      "Mesurer l’adoption réelle",
+      "Prévoir une revue humaine",
+      "Prendre la précision globale comme garantie universelle"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un pilote IA évalue résultats par catégorie, usages effectifs et supervision. Un seul score global ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.3",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-033",
+    "chapter": 0,
+    "section": "3.6 / 4.9 / 5.3",
+    "level": 2,
+    "stem": "Les cas incertains ont des conséquences importantes pour les clients. Quel dispositif prévoir ?",
+    "options": [
+      "Examiner les erreurs par catégorie",
+      "Mesurer l’adoption réelle",
+      "Prévoir une revue humaine",
+      "Prendre la précision globale comme garantie universelle"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un pilote IA évalue résultats par catégorie, usages effectifs et supervision. Un seul score global ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.3",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-034",
+    "chapter": 0,
+    "section": "3.6 / 4.9 / 5.3",
+    "level": 2,
+    "stem": "Une direction autorise tous les usages parce que la précision moyenne atteint 97 %. Quelle erreur de raisonnement fait-elle ?",
+    "options": [
+      "Examiner les erreurs par catégorie",
+      "Mesurer l’adoption réelle",
+      "Prévoir une revue humaine",
+      "Prendre la précision globale comme garantie universelle"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un pilote IA évalue résultats par catégorie, usages effectifs et supervision. Un seul score global ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.3",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-035",
+    "chapter": 0,
+    "section": "3.6 / 4.9 / 5.3",
+    "level": 3,
+    "stem": "Pour un pilote de routage à catégories très déséquilibrées, quelles protections et mesures sont directement nécessaires ?",
+    "options": [
+      "Examiner les erreurs par catégorie",
+      "Mesurer l’adoption réelle",
+      "Prévoir une revue humaine",
+      "Prendre la précision globale comme garantie universelle"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Un pilote IA évalue résultats par catégorie, usages effectifs et supervision. Un seul score global ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      {
+        "section": "3.6",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.9",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      },
+      {
+        "section": "5.3",
+        "url": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa"
+      }
+    ]
+  },
+  {
+    "id": "t-036",
+    "chapter": 0,
+    "section": "2.4 / 3.2 / 4.4",
+    "level": 2,
+    "stem": "Un projet hésite entre un retour produit et tout le service après-vente. Quelle action doit précéder le détail de l’AS-IS ?",
+    "options": [
+      "Délimiter le processus et son bénéficiaire",
+      "Décrire les pratiques actuelles",
+      "Concevoir la cible après diagnostic",
+      "Choisir d’abord une marque de logiciel"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La démarche relie cadrage, AS-IS, diagnostic et TO-BE. Les modèles et technologies répondent à des questions distinctes.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "2.4",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "3.2",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.4",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-037",
+    "chapter": 0,
+    "section": "2.4 / 3.2 / 4.4",
+    "level": 2,
+    "stem": "Le règlement et les agents décrivent deux circuits différents. Quelle étape doit intégrer l’observation des dossiers ?",
+    "options": [
+      "Délimiter le processus et son bénéficiaire",
+      "Décrire les pratiques actuelles",
+      "Concevoir la cible après diagnostic",
+      "Choisir d’abord une marque de logiciel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La démarche relie cadrage, AS-IS, diagnostic et TO-BE. Les modèles et technologies répondent à des questions distinctes.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "2.4",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "3.2",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.4",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-038",
+    "chapter": 0,
+    "section": "2.4 / 3.2 / 4.4",
+    "level": 2,
+    "stem": "La double saisie est confirmée comme source d’erreur ; il faut définir les nouvelles activités et responsabilités. Quelle étape réaliser ?",
+    "options": [
+      "Délimiter le processus et son bénéficiaire",
+      "Décrire les pratiques actuelles",
+      "Concevoir la cible après diagnostic",
+      "Choisir d’abord une marque de logiciel"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "La démarche relie cadrage, AS-IS, diagnostic et TO-BE. Les modèles et technologies répondent à des questions distinctes.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "2.4",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "3.2",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.4",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-039",
+    "chapter": 0,
+    "section": "2.4 / 3.2 / 4.4",
+    "level": 2,
+    "stem": "Une équipe décrit sa future organisation uniquement par le nom d’un produit choisi avant toute analyse. Quelle démarche suit-elle ?",
+    "options": [
+      "Délimiter le processus et son bénéficiaire",
+      "Décrire les pratiques actuelles",
+      "Concevoir la cible après diagnostic",
+      "Choisir d’abord une marque de logiciel"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "La démarche relie cadrage, AS-IS, diagnostic et TO-BE. Les modèles et technologies répondent à des questions distinctes.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "2.4",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "3.2",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.4",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  },
+  {
+    "id": "t-040",
+    "chapter": 0,
+    "section": "2.4 / 3.2 / 4.4",
+    "level": 3,
+    "stem": "Avant de proposer une cible, quelles étapes permettent de savoir ce qui est étudié et comment cela fonctionne aujourd’hui ?",
+    "options": [
+      "Délimiter le processus et son bénéficiaire",
+      "Décrire les pratiques actuelles",
+      "Concevoir la cible après diagnostic",
+      "Choisir d’abord une marque de logiciel"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "La démarche relie cadrage, AS-IS, diagnostic et TO-BE. Les modèles et technologies répondent à des questions distinctes.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": true,
+    "chapters": [
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "section": "2.4",
+        "url": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8"
+      },
+      {
+        "section": "3.2",
+        "url": "https://app.notion.com/p/426825d2e0c7819b93b5d902f5c1aea6"
+      },
+      {
+        "section": "4.4",
+        "url": "https://app.notion.com/p/426825d2e0c78123bf78f35b75e7603e"
+      }
+    ]
+  }
+]

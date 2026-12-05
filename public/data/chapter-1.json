@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "c1-001",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 1,
+    "stem": "Un agent enregistre pour la première fois une demande reçue par téléphone. Quelle fonction du SI est illustrée ?",
+    "options": [
+      "Collecter",
+      "Traiter",
+      "Conserver",
+      "Diffuser"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le SI collecte, traite, conserve et diffuse les informations ; le rôle dépend de l’action décrite.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-002",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 1,
+    "stem": "Un programme calcule le total des lignes d’une facture. Quelle fonction réalise-t-il ?",
+    "options": [
+      "Collecter",
+      "Traiter",
+      "Conserver",
+      "Diffuser"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le SI collecte, traite, conserve et diffuse les informations ; le rôle dépend de l’action décrite.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-003",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 2,
+    "stem": "Une université archive les résultats des années précédentes pour pouvoir les consulter. Quelle fonction est prioritaire ici ?",
+    "options": [
+      "Collecter",
+      "Traiter",
+      "Conserver",
+      "Diffuser"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le SI collecte, traite, conserve et diffuse les informations ; le rôle dépend de l’action décrite.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-004",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 2,
+    "stem": "Un tableau de bord transmet les retards aux responsables. Quelle fonction décrit la transmission ?",
+    "options": [
+      "Collecter",
+      "Traiter",
+      "Conserver",
+      "Diffuser"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le SI collecte, traite, conserve et diffuse les informations ; le rôle dépend de l’action décrite.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-005",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 2,
+    "stem": "Un portail reçoit les demandes puis envoie un accusé de réception, sans calcul ni archivage dans le périmètre décrit. Quelles fonctions sont explicitement présentes ?",
+    "options": [
+      "Collecter",
+      "Traiter",
+      "Conserver",
+      "Diffuser"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Le SI collecte, traite, conserve et diffuse les informations ; le rôle dépend de l’action décrite.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-006",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 1,
+    "stem": "Un registre papier organise les prêts et les retours d’une bibliothèque. Quelle affirmation explique qu’il puisse constituer un SI ?",
+    "options": [
+      "Un SI peut fonctionner sans ordinateur",
+      "Un SI se réduit à une application",
+      "La rétroaction ajuste les décisions à partir des résultats",
+      "Stocker des données suffit toujours pour décider"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un SI associe ressources et règles. La rétroaction mobilise les résultats observés pour adapter les actions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-007",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 2,
+    "stem": "Une équipe observe une diminution des ruptures après modification des seuils, puis ajuste ces seuils. Quel principe applique-t-elle ?",
+    "options": [
+      "Un SI peut fonctionner sans ordinateur",
+      "Un SI se réduit à une application",
+      "La rétroaction ajuste les décisions à partir des résultats",
+      "Stocker des données suffit toujours pour décider"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un SI associe ressources et règles. La rétroaction mobilise les résultats observés pour adapter les actions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-008",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 2,
+    "stem": "Une entreprise achète un logiciel mais ne définit ni responsables ni règles de saisie. Quelle assimilation explique son erreur ?",
+    "options": [
+      "Un SI peut fonctionner sans ordinateur",
+      "Un SI se réduit à une application",
+      "La rétroaction ajuste les décisions à partir des résultats",
+      "Stocker des données suffit toujours pour décider"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un SI associe ressources et règles. La rétroaction mobilise les résultats observés pour adapter les actions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-009",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 2,
+    "stem": "Un entrepôt garde tous ses relevés, mais personne ne les interprète. Quelle croyance faut-il remettre en question ?",
+    "options": [
+      "Un SI peut fonctionner sans ordinateur",
+      "Un SI se réduit à une application",
+      "La rétroaction ajuste les décisions à partir des résultats",
+      "Stocker des données suffit toujours pour décider"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un SI associe ressources et règles. La rétroaction mobilise les résultats observés pour adapter les actions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-010",
+    "chapter": 1,
+    "section": "1.1",
+    "level": 3,
+    "stem": "Quelles affirmations restent valables pour une organisation qui suit ses opérations sur papier ?",
+    "options": [
+      "Un SI peut fonctionner sans ordinateur",
+      "Un SI se réduit à une application",
+      "La rétroaction ajuste les décisions à partir des résultats",
+      "Stocker des données suffit toujours pour décider"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Un SI associe ressources et règles. La rétroaction mobilise les résultats observés pour adapter les actions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-011",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 1,
+    "stem": "Une cellule contient seulement « 42 », sans unité ni description. Comment la qualifier ?",
+    "options": [
+      "Donnée brute",
+      "Information contextualisée",
+      "Connaissance mobilisable",
+      "Décision"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une donnée est brute ; une information lui donne du sens ; la connaissance aide à interpréter ; la décision choisit une action.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-012",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 1,
+    "stem": "« 42 articles restent en stock à 9 h » : de quelle catégorie relève cet énoncé ?",
+    "options": [
+      "Donnée brute",
+      "Information contextualisée",
+      "Connaissance mobilisable",
+      "Décision"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une donnée est brute ; une information lui donne du sens ; la connaissance aide à interpréter ; la décision choisit une action.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-013",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 2,
+    "stem": "Un responsable sait qu’il faut commander avant que le délai fournisseur dépasse l’autonomie du stock. De quoi s’agit-il ?",
+    "options": [
+      "Donnée brute",
+      "Information contextualisée",
+      "Connaissance mobilisable",
+      "Décision"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Une donnée est brute ; une information lui donne du sens ; la connaissance aide à interpréter ; la décision choisit une action.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-014",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 2,
+    "stem": "Après analyse, une responsable choisit de commander 80 articles aujourd’hui. Comment qualifier ce choix ?",
+    "options": [
+      "Donnée brute",
+      "Information contextualisée",
+      "Connaissance mobilisable",
+      "Décision"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Une donnée est brute ; une information lui donne du sens ; la connaissance aide à interpréter ; la décision choisit une action.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-015",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 3,
+    "stem": "Un analyste consulte un stock daté puis applique une règle connue pour interpréter le risque de rupture. Quels éléments mobilise-t-il avant de choisir une action ?",
+    "options": [
+      "Donnée brute",
+      "Information contextualisée",
+      "Connaissance mobilisable",
+      "Décision"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Une donnée est brute ; une information lui donne du sens ; la connaissance aide à interpréter ; la décision choisit une action.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-016",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 1,
+    "stem": "Le stock enregistré vaut 12 alors que le comptage physique donne 8. Quelle dimension est directement en défaut ?",
+    "options": [
+      "Exactitude",
+      "Complétude",
+      "Actualité",
+      "Cohérence"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Exactitude : valeur correcte ; complétude : champs présents ; actualité : fraîcheur ; cohérence : concordance entre sources.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-017",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 1,
+    "stem": "L’adresse de livraison obligatoire est absente. Quelle dimension manque ?",
+    "options": [
+      "Exactitude",
+      "Complétude",
+      "Actualité",
+      "Cohérence"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Exactitude : valeur correcte ; complétude : champs présents ; actualité : fraîcheur ; cohérence : concordance entre sources.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-018",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 2,
+    "stem": "Un tableau de stock affiche une valeur correcte hier, devenue inutilisable aujourd’hui. Quelle dimension pose problème ?",
+    "options": [
+      "Exactitude",
+      "Complétude",
+      "Actualité",
+      "Cohérence"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Exactitude : valeur correcte ; complétude : champs présents ; actualité : fraîcheur ; cohérence : concordance entre sources.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-019",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 2,
+    "stem": "Deux applications présentent simultanément deux prix différents pour la même référence. Quel contrôle de qualité faut-il privilégier ?",
+    "options": [
+      "Exactitude",
+      "Complétude",
+      "Actualité",
+      "Cohérence"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Exactitude : valeur correcte ; complétude : champs présents ; actualité : fraîcheur ; cohérence : concordance entre sources.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-020",
+    "chapter": 1,
+    "section": "1.2",
+    "level": 2,
+    "stem": "Une fiche client ne contient pas de téléphone et a été mise à jour il y a cinq ans. Quelles dimensions sont directement mises en cause ?",
+    "options": [
+      "Exactitude",
+      "Complétude",
+      "Actualité",
+      "Cohérence"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Exactitude : valeur correcte ; complétude : champs présents ; actualité : fraîcheur ; cohérence : concordance entre sources.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-021",
+    "chapter": 1,
+    "section": "1.3",
+    "level": 1,
+    "stem": "Réseaux, serveurs et bases de données appartiennent directement à quelle catégorie ?",
+    "options": [
+      "Technologies de l’information",
+      "Système d’information au sens large",
+      "Approche sociotechnique",
+      "Simple augmentation de capacité matérielle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les TI sont les outils ; le SI inclut les personnes et procédures. L’approche sociotechnique étudie leurs interactions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-022",
+    "chapter": 1,
+    "section": "1.3",
+    "level": 1,
+    "stem": "Des personnes, des règles de validation, des données et des outils forment ensemble quoi ?",
+    "options": [
+      "Technologies de l’information",
+      "Système d’information au sens large",
+      "Approche sociotechnique",
+      "Simple augmentation de capacité matérielle"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les TI sont les outils ; le SI inclut les personnes et procédures. L’approche sociotechnique étudie leurs interactions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-023",
+    "chapter": 1,
+    "section": "1.3",
+    "level": 2,
+    "stem": "Une étude examine à la fois l’ergonomie du CRM, la formation et les incitations à le renseigner. Quelle approche utilise-t-elle ?",
+    "options": [
+      "Technologies de l’information",
+      "Système d’information au sens large",
+      "Approche sociotechnique",
+      "Simple augmentation de capacité matérielle"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les TI sont les outils ; le SI inclut les personnes et procédures. L’approche sociotechnique étudie leurs interactions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-024",
+    "chapter": 1,
+    "section": "1.3",
+    "level": 2,
+    "stem": "La saisie du CRM est abandonnée parce qu’elle est trop longue ; on ajoute seulement de la mémoire au serveur. Quelle action a été réalisée ?",
+    "options": [
+      "Technologies de l’information",
+      "Système d’information au sens large",
+      "Approche sociotechnique",
+      "Simple augmentation de capacité matérielle"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les TI sont les outils ; le SI inclut les personnes et procédures. L’approche sociotechnique étudie leurs interactions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-025",
+    "chapter": 1,
+    "section": "1.3",
+    "level": 3,
+    "stem": "Pour comprendre pourquoi un outil identique donne des résultats différents selon les équipes, quels cadres dépassent l’examen du seul matériel ?",
+    "options": [
+      "Technologies de l’information",
+      "Système d’information au sens large",
+      "Approche sociotechnique",
+      "Simple augmentation de capacité matérielle"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Les TI sont les outils ; le SI inclut les personnes et procédures. L’approche sociotechnique étudie leurs interactions.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-026",
+    "chapter": 1,
+    "section": "1.4",
+    "level": 2,
+    "stem": "Le rôle du valideur n’est attribué à aucun employé. Quelle composante est directement concernée ?",
+    "options": [
+      "Personnes",
+      "Procédures",
+      "Données métier",
+      "Infrastructure et réseau"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les composantes du SI interagissent. Identifier la composante décrite aide à orienter le diagnostic sans préjuger de la cause.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-027",
+    "chapter": 1,
+    "section": "1.4",
+    "level": 1,
+    "stem": "Une consigne impose de vérifier la référence avant expédition. Quelle composante décrit-elle ?",
+    "options": [
+      "Personnes",
+      "Procédures",
+      "Données métier",
+      "Infrastructure et réseau"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les composantes du SI interagissent. Identifier la composante décrite aide à orienter le diagnostic sans préjuger de la cause.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-028",
+    "chapter": 1,
+    "section": "1.4",
+    "level": 1,
+    "stem": "Le code produit partagé entre services est erroné. Quelle composante faut-il examiner ?",
+    "options": [
+      "Personnes",
+      "Procédures",
+      "Données métier",
+      "Infrastructure et réseau"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les composantes du SI interagissent. Identifier la composante décrite aide à orienter le diagnostic sans préjuger de la cause.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-029",
+    "chapter": 1,
+    "section": "1.4",
+    "level": 2,
+    "stem": "Les applications sont inaccessibles après une panne du routeur. Quelle composante est directement touchée ?",
+    "options": [
+      "Personnes",
+      "Procédures",
+      "Données métier",
+      "Infrastructure et réseau"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les composantes du SI interagissent. Identifier la composante décrite aide à orienter le diagnostic sans préjuger de la cause.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-030",
+    "chapter": 1,
+    "section": "1.4",
+    "level": 2,
+    "stem": "Une équipe ne sait ni qui doit valider ni comment effectuer la vérification. Quelles composantes faut-il clarifier ensemble ?",
+    "options": [
+      "Personnes",
+      "Procédures",
+      "Données métier",
+      "Infrastructure et réseau"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les composantes du SI interagissent. Identifier la composante décrite aide à orienter le diagnostic sans préjuger de la cause.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-031",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 1,
+    "stem": "Une caisse enregistre chaque vente individuelle. Quel usage illustre-t-elle ?",
+    "options": [
+      "TPS",
+      "MIS",
+      "DSS",
+      "ESS"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TPS : transactions ; MIS : rapports structurés ; DSS : comparaison de scénarios ; ESS : synthèse stratégique. Ce sont des usages.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-032",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 1,
+    "stem": "Un responsable reçoit le rapport mensuel des ventes par magasin. Quel usage est principalement décrit ?",
+    "options": [
+      "TPS",
+      "MIS",
+      "DSS",
+      "ESS"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "TPS : transactions ; MIS : rapports structurés ; DSS : comparaison de scénarios ; ESS : synthèse stratégique. Ce sont des usages.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-033",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "Un analyste simule trois politiques de prix avant de choisir. Quel type de SI soutient ce travail ?",
+    "options": [
+      "TPS",
+      "MIS",
+      "DSS",
+      "ESS"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TPS : transactions ; MIS : rapports structurés ; DSS : comparaison de scénarios ; ESS : synthèse stratégique. Ce sont des usages.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-034",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "La direction suit les tendances globales de rentabilité par rapport aux objectifs stratégiques. Quel usage domine ?",
+    "options": [
+      "TPS",
+      "MIS",
+      "DSS",
+      "ESS"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "TPS : transactions ; MIS : rapports structurés ; DSS : comparaison de scénarios ; ESS : synthèse stratégique. Ce sont des usages.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-035",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "Un ERP enregistre les achats et produit un rapport hebdomadaire pour le responsable. Quels usages sont explicitement couverts ?",
+    "options": [
+      "TPS",
+      "MIS",
+      "DSS",
+      "ESS"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "TPS : transactions ; MIS : rapports structurés ; DSS : comparaison de scénarios ; ESS : synthèse stratégique. Ce sont des usages.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-036",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "Deux modules d’un même ERP servent respectivement aux transactions et aux simulations. Quel principe permet de les distinguer ?",
+    "options": [
+      "Classer selon l’usage",
+      "Classer uniquement selon la marque du logiciel",
+      "Le DSS impose nécessairement la décision",
+      "Un produit peut couvrir plusieurs types de SI"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les catégories TPS/MIS/DSS/ESS décrivent les usages. Un même produit peut en couvrir plusieurs et une aide à la décision ne décide pas nécessairement.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-037",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "Une analyse attribue toujours la même catégorie à tous les modules parce qu’ils portent le même nom commercial. Quelle méthode est-elle en train d’utiliser ?",
+    "options": [
+      "Classer selon l’usage",
+      "Classer uniquement selon la marque du logiciel",
+      "Le DSS impose nécessairement la décision",
+      "Un produit peut couvrir plusieurs types de SI"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les catégories TPS/MIS/DSS/ESS décrivent les usages. Un même produit peut en couvrir plusieurs et une aide à la décision ne décide pas nécessairement.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-038",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "Un directeur consulte une simulation puis choisit une autre option pour un motif documenté. Quelle affirmation ce cas contredit-il ?",
+    "options": [
+      "Classer selon l’usage",
+      "Classer uniquement selon la marque du logiciel",
+      "Le DSS impose nécessairement la décision",
+      "Un produit peut couvrir plusieurs types de SI"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les catégories TPS/MIS/DSS/ESS décrivent les usages. Un même produit peut en couvrir plusieurs et une aide à la décision ne décide pas nécessairement.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-039",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 2,
+    "stem": "Un logiciel fournit caisse, rapports et simulations. Quelle affirmation permet de décrire cette situation sans contradiction ?",
+    "options": [
+      "Classer selon l’usage",
+      "Classer uniquement selon la marque du logiciel",
+      "Le DSS impose nécessairement la décision",
+      "Un produit peut couvrir plusieurs types de SI"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les catégories TPS/MIS/DSS/ESS décrivent les usages. Un même produit peut en couvrir plusieurs et une aide à la décision ne décide pas nécessairement.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-040",
+    "chapter": 1,
+    "section": "1.5",
+    "level": 3,
+    "stem": "Quelles règles faut-il retenir pour classifier un logiciel qui sert aux agents et à la direction ?",
+    "options": [
+      "Classer selon l’usage",
+      "Classer uniquement selon la marque du logiciel",
+      "Le DSS impose nécessairement la décision",
+      "Un produit peut couvrir plusieurs types de SI"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Les catégories TPS/MIS/DSS/ESS décrivent les usages. Un même produit peut en couvrir plusieurs et une aide à la décision ne décide pas nécessairement.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-041",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 1,
+    "stem": "Une organisation veut coordonner achats, stocks et comptabilité autour de règles communes. Quel outil correspond le mieux ?",
+    "options": [
+      "ERP / PGI",
+      "CRM",
+      "SCM",
+      "Référentiel partagé"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ERP : intégration des fonctions internes ; CRM : relation client ; SCM : chaîne logistique ; référentiel : données de référence communes.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-042",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 1,
+    "stem": "Un service veut suivre prospects, opportunités et demandes de support. Quel outil est le plus adapté ?",
+    "options": [
+      "ERP / PGI",
+      "CRM",
+      "SCM",
+      "Référentiel partagé"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "ERP : intégration des fonctions internes ; CRM : relation client ; SCM : chaîne logistique ; référentiel : données de référence communes.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-043",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 2,
+    "stem": "Une entreprise coordonne fournisseurs, production et distribution. Quel type de solution vise ce besoin ?",
+    "options": [
+      "ERP / PGI",
+      "CRM",
+      "SCM",
+      "Référentiel partagé"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "ERP : intégration des fonctions internes ; CRM : relation client ; SCM : chaîne logistique ; référentiel : données de référence communes.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-044",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 2,
+    "stem": "Tous les services utilisent une liste commune de produits avec un identifiant unique. De quoi s’agit-il ?",
+    "options": [
+      "ERP / PGI",
+      "CRM",
+      "SCM",
+      "Référentiel partagé"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "ERP : intégration des fonctions internes ; CRM : relation client ; SCM : chaîne logistique ; référentiel : données de référence communes.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-045",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 3,
+    "stem": "Une vente doit réserver le stock et produire les écritures, en utilisant des codes produit communs. Quels éléments répondent directement à ces deux besoins ?",
+    "options": [
+      "ERP / PGI",
+      "CRM",
+      "SCM",
+      "Référentiel partagé"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "ERP : intégration des fonctions internes ; CRM : relation client ; SCM : chaîne logistique ; référentiel : données de référence communes.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-046",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 2,
+    "stem": "Un CRM et un ERP utilisent deux codes incompatibles pour le même produit. Quelle action est prioritaire avant l’échange automatique ?",
+    "options": [
+      "Harmoniser les identifiants et les données",
+      "Former et associer les utilisateurs",
+      "Multiplier les ressaisies manuelles",
+      "Considérer l’installation comme une garantie de valeur"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’intégration exige des données cohérentes et une adoption réelle. L’achat et la multiplication des saisies ne garantissent pas la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-047",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 2,
+    "stem": "Un CRM bien configuré reste vide parce que les vendeurs ne savent pas l’utiliser. Quelle action répond au problème décrit ?",
+    "options": [
+      "Harmoniser les identifiants et les données",
+      "Former et associer les utilisateurs",
+      "Multiplier les ressaisies manuelles",
+      "Considérer l’installation comme une garantie de valeur"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’intégration exige des données cohérentes et une adoption réelle. L’achat et la multiplication des saisies ne garantissent pas la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-048",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 2,
+    "stem": "Pour connecter deux outils, une proposition demande aux agents de recopier chaque champ dans trois fichiers. Quelle pratique est proposée ?",
+    "options": [
+      "Harmoniser les identifiants et les données",
+      "Former et associer les utilisateurs",
+      "Multiplier les ressaisies manuelles",
+      "Considérer l’installation comme une garantie de valeur"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’intégration exige des données cohérentes et une adoption réelle. L’achat et la multiplication des saisies ne garantissent pas la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-049",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 2,
+    "stem": "Une direction annonce que les bénéfices sont acquis le jour où la licence est activée. Sur quelle supposition repose cette annonce ?",
+    "options": [
+      "Harmoniser les identifiants et les données",
+      "Former et associer les utilisateurs",
+      "Multiplier les ressaisies manuelles",
+      "Considérer l’installation comme une garantie de valeur"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’intégration exige des données cohérentes et une adoption réelle. L’achat et la multiplication des saisies ne garantissent pas la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-050",
+    "chapter": 1,
+    "section": "1.6",
+    "level": 3,
+    "stem": "Quelles mesures complémentaires favorisent une intégration réellement utilisable entre applications ?",
+    "options": [
+      "Harmoniser les identifiants et les données",
+      "Former et associer les utilisateurs",
+      "Multiplier les ressaisies manuelles",
+      "Considérer l’installation comme une garantie de valeur"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’intégration exige des données cohérentes et une adoption réelle. L’achat et la multiplication des saisies ne garantissent pas la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-051",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 1,
+    "stem": "Une direction décide d’entrer sur un nouveau marché sur cinq ans. Quel est le niveau de décision ?",
+    "options": [
+      "Stratégique",
+      "Tactique",
+      "Opérationnel",
+      "Aucun niveau décisionnel : simple observation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Stratégique : orientations ; tactique : allocation des moyens ; opérationnel : gestion quotidienne. Une mesure seule n’est pas une décision.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-052",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "Une responsable répartit le budget et les effectifs pour préparer l’ouverture décidée par la direction. Quel niveau intervient ?",
+    "options": [
+      "Stratégique",
+      "Tactique",
+      "Opérationnel",
+      "Aucun niveau décisionnel : simple observation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Stratégique : orientations ; tactique : allocation des moyens ; opérationnel : gestion quotidienne. Une mesure seule n’est pas une décision.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-053",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 1,
+    "stem": "Un employé déclenche aujourd’hui un réapprovisionnement suivant une règle établie. Quel niveau est illustré ?",
+    "options": [
+      "Stratégique",
+      "Tactique",
+      "Opérationnel",
+      "Aucun niveau décisionnel : simple observation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Stratégique : orientations ; tactique : allocation des moyens ; opérationnel : gestion quotidienne. Une mesure seule n’est pas une décision.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-054",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "Un capteur relève 18 °C sans déclencher ni choisir aucune action. Comment qualifier cette étape ?",
+    "options": [
+      "Stratégique",
+      "Tactique",
+      "Opérationnel",
+      "Aucun niveau décisionnel : simple observation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Stratégique : orientations ; tactique : allocation des moyens ; opérationnel : gestion quotidienne. Une mesure seule n’est pas une décision.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-055",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "Ouvrir un marché puis allouer un budget annuel mobilise quels niveaux, dans cet ordre général ?",
+    "options": [
+      "Stratégique",
+      "Tactique",
+      "Opérationnel",
+      "Aucun niveau décisionnel : simple observation"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Stratégique : orientations ; tactique : allocation des moyens ; opérationnel : gestion quotidienne. Une mesure seule n’est pas une décision.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-056",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "Un agent doit vérifier les lignes exactes d’une commande en cours. Quelle information lui est la plus utile ?",
+    "options": [
+      "Données détaillées et fréquentes",
+      "Rapports agrégés de pilotage",
+      "Tendances et indicateurs stratégiques",
+      "Circulation descendante des objectifs"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le détail est généralement utile aux opérations ; le pilotage agrège ; la direction synthétise. Les objectifs descendent et les mesures remontent.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-057",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "Un responsable organise les moyens à partir du bilan mensuel de son équipe. Quel support correspond le mieux ?",
+    "options": [
+      "Données détaillées et fréquentes",
+      "Rapports agrégés de pilotage",
+      "Tendances et indicateurs stratégiques",
+      "Circulation descendante des objectifs"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le détail est généralement utile aux opérations ; le pilotage agrège ; la direction synthétise. Les objectifs descendent et les mesures remontent.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-058",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "La direction évalue l’évolution globale de la rentabilité. Quel niveau d’information privilégier ?",
+    "options": [
+      "Données détaillées et fréquentes",
+      "Rapports agrégés de pilotage",
+      "Tendances et indicateurs stratégiques",
+      "Circulation descendante des objectifs"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le détail est généralement utile aux opérations ; le pilotage agrège ; la direction synthétise. Les objectifs descendent et les mesures remontent.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-059",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 2,
+    "stem": "La direction fixe une cible que les responsables traduisent en consignes. Quel mouvement est décrit ?",
+    "options": [
+      "Données détaillées et fréquentes",
+      "Rapports agrégés de pilotage",
+      "Tendances et indicateurs stratégiques",
+      "Circulation descendante des objectifs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le détail est généralement utile aux opérations ; le pilotage agrège ; la direction synthétise. Les objectifs descendent et les mesures remontent.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-060",
+    "chapter": 1,
+    "section": "1.7",
+    "level": 3,
+    "stem": "Un tableau de bord de direction doit montrer la rentabilité globale et permettre d’explorer les factures en cas d’écart. Quels niveaux d’information sont à articuler ?",
+    "options": [
+      "Données détaillées et fréquentes",
+      "Rapports agrégés de pilotage",
+      "Tendances et indicateurs stratégiques",
+      "Circulation descendante des objectifs"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Le détail est généralement utile aux opérations ; le pilotage agrège ; la direction synthétise. Les objectifs descendent et les mesures remontent.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-061",
+    "chapter": 1,
+    "section": "1.8",
+    "level": 1,
+    "stem": "« Réduire le délai de réponse à 24 heures » : quel rôle joue cet énoncé ?",
+    "options": [
+      "Objectif métier",
+      "Moyen / capacité SI",
+      "Indicateur de performance",
+      "Résultat observé"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’objectif exprime le but, le moyen décrit comment agir, l’indicateur ce qui est mesuré et le résultat la valeur obtenue.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-062",
+    "chapter": 1,
+    "section": "1.8",
+    "level": 2,
+    "stem": "« Mettre en place un routage des demandes et former les agents » : de quoi s’agit-il ?",
+    "options": [
+      "Objectif métier",
+      "Moyen / capacité SI",
+      "Indicateur de performance",
+      "Résultat observé"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’objectif exprime le but, le moyen décrit comment agir, l’indicateur ce qui est mesuré et le résultat la valeur obtenue.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-063",
+    "chapter": 1,
+    "section": "1.8",
+    "level": 1,
+    "stem": "« Délai médian de réponse en heures » : quelle catégorie convient ?",
+    "options": [
+      "Objectif métier",
+      "Moyen / capacité SI",
+      "Indicateur de performance",
+      "Résultat observé"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’objectif exprime le but, le moyen décrit comment agir, l’indicateur ce qui est mesuré et le résultat la valeur obtenue.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-064",
+    "chapter": 1,
+    "section": "1.8",
+    "level": 2,
+    "stem": "Après le pilote, le délai mesuré est de 20 heures. Comment qualifier cette valeur ?",
+    "options": [
+      "Objectif métier",
+      "Moyen / capacité SI",
+      "Indicateur de performance",
+      "Résultat observé"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’objectif exprime le but, le moyen décrit comment agir, l’indicateur ce qui est mesuré et le résultat la valeur obtenue.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-065",
+    "chapter": 1,
+    "section": "1.8",
+    "level": 3,
+    "stem": "Pour vérifier un investissement annoncé comme bénéfique, quels éléments faut-il comparer au but fixé, en distinguant mesure et valeur obtenue ?",
+    "options": [
+      "Objectif métier",
+      "Moyen / capacité SI",
+      "Indicateur de performance",
+      "Résultat observé"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "L’objectif exprime le but, le moyen décrit comment agir, l’indicateur ce qui est mesuré et le résultat la valeur obtenue.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-066",
+    "chapter": 1,
+    "section": "1.9",
+    "level": 1,
+    "stem": "Limiter les droits avant toute tentative d’accès relève de quel type de contrôle ?",
+    "options": [
+      "Contrôle préventif",
+      "Contrôle détectif",
+      "Contrôle correctif",
+      "Dette technique"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Prévenir agit avant l’incident ; détecter signale ; corriger limite les effets ou restaure. La dette technique crée du travail futur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-067",
+    "chapter": 1,
+    "section": "1.9",
+    "level": 1,
+    "stem": "Une alerte signale une connexion anormale. Quel type de contrôle est décrit ?",
+    "options": [
+      "Contrôle préventif",
+      "Contrôle détectif",
+      "Contrôle correctif",
+      "Dette technique"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Prévenir agit avant l’incident ; détecter signale ; corriger limite les effets ou restaure. La dette technique crée du travail futur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-068",
+    "chapter": 1,
+    "section": "1.9",
+    "level": 2,
+    "stem": "Après une perte de données, l’équipe restaure une sauvegarde. Quel contrôle applique-t-elle ?",
+    "options": [
+      "Contrôle préventif",
+      "Contrôle détectif",
+      "Contrôle correctif",
+      "Dette technique"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Prévenir agit avant l’incident ; détecter signale ; corriger limite les effets ou restaure. La dette technique crée du travail futur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-069",
+    "chapter": 1,
+    "section": "1.9",
+    "level": 2,
+    "stem": "Un raccourci de développement accélère la livraison mais rend les évolutions futures plus coûteuses. Quel concept décrit cette conséquence ?",
+    "options": [
+      "Contrôle préventif",
+      "Contrôle détectif",
+      "Contrôle correctif",
+      "Dette technique"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Prévenir agit avant l’incident ; détecter signale ; corriger limite les effets ou restaure. La dette technique crée du travail futur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  },
+  {
+    "id": "c1-070",
+    "chapter": 1,
+    "section": "1.9",
+    "level": 2,
+    "stem": "Une organisation veut repérer une anomalie puis rétablir les données après l’incident. Quels types de contrôles lui faut-il ?",
+    "options": [
+      "Contrôle préventif",
+      "Contrôle détectif",
+      "Contrôle correctif",
+      "Dette technique"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Prévenir agit avant l’incident ; détecter signale ; corriger limite les effets ou restaure. La dette technique crée du travail futur.",
+    "source": "https://app.notion.com/p/426825d2e0c78178a584e4eb01b5496f",
+    "transversal": false
+  }
+]

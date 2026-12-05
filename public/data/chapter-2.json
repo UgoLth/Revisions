@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "c2-001",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 1,
+    "stem": "De la demande de prêt jusqu’à la remise du livre, plusieurs tâches produisent un résultat pour l’usager. Que décrit-on ?",
+    "options": [
+      "Processus",
+      "Activité",
+      "Procédure",
+      "Service"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un processus produit un résultat global ; une activité est une étape ; une procédure décrit comment l’exécuter ; un service est une unité.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-002",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 1,
+    "stem": "« Emballer le colis » représente une seule étape de la livraison. De quoi s’agit-il ?",
+    "options": [
+      "Processus",
+      "Activité",
+      "Procédure",
+      "Service"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un processus produit un résultat global ; une activité est une étape ; une procédure décrit comment l’exécuter ; un service est une unité.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-003",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 2,
+    "stem": "Un document précise comment contrôler, emballer et étiqueter un colis. Que représente-t-il ?",
+    "options": [
+      "Processus",
+      "Activité",
+      "Procédure",
+      "Service"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un processus produit un résultat global ; une activité est une étape ; une procédure décrit comment l’exécuter ; un service est une unité.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-004",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 2,
+    "stem": "« Comptabilité » désigne ici une unité de l’organisation. Quelle catégorie convient ?",
+    "options": [
+      "Processus",
+      "Activité",
+      "Procédure",
+      "Service"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un processus produit un résultat global ; une activité est une étape ; une procédure décrit comment l’exécuter ; un service est une unité.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-005",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 2,
+    "stem": "Un étudiant confond le résultat de bout en bout avec l’unité qui n’en assure qu’une partie. Quelles notions doit-il distinguer ?",
+    "options": [
+      "Processus",
+      "Activité",
+      "Procédure",
+      "Service"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Un processus produit un résultat global ; une activité est une étape ; une procédure décrit comment l’exécuter ; un service est une unité.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-006",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 1,
+    "stem": "Le processus débute lorsqu’une demande de remboursement est reçue. Quel rôle joue cette réception ?",
+    "options": [
+      "Déclencheur",
+      "Résultat final",
+      "Ressource",
+      "Règle métier"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Délimiter un processus demande de distinguer ce qui le déclenche, son résultat, ses ressources et ses règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-007",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 2,
+    "stem": "Le processus se termine quand la décision de remboursement a été notifiée. Quel élément est défini ?",
+    "options": [
+      "Déclencheur",
+      "Résultat final",
+      "Ressource",
+      "Règle métier"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Délimiter un processus demande de distinguer ce qui le déclenche, son résultat, ses ressources et ses règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-008",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 1,
+    "stem": "Un agent et son application sont mobilisés pour traiter le dossier. Que représentent-ils ?",
+    "options": [
+      "Déclencheur",
+      "Résultat final",
+      "Ressource",
+      "Règle métier"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Délimiter un processus demande de distinguer ce qui le déclenche, son résultat, ses ressources et ses règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-009",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 2,
+    "stem": "« Une demande hors délai doit être refusée » relève de quelle catégorie ?",
+    "options": [
+      "Déclencheur",
+      "Résultat final",
+      "Ressource",
+      "Règle métier"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Délimiter un processus demande de distinguer ce qui le déclenche, son résultat, ses ressources et ses règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-010",
+    "chapter": 2,
+    "section": "2.1",
+    "level": 2,
+    "stem": "Pour fixer les frontières temporelles d’un processus de retour, quels éléments faut-il identifier ?",
+    "options": [
+      "Déclencheur",
+      "Résultat final",
+      "Ressource",
+      "Règle métier"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Délimiter un processus demande de distinguer ce qui le déclenche, son résultat, ses ressources et ses règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-011",
+    "chapter": 2,
+    "section": "2.2",
+    "level": 2,
+    "stem": "Dans une université dont la mission est l’enseignement, assurer un cours relève de quel processus ?",
+    "options": [
+      "Opérationnel",
+      "Soutien",
+      "Pilotage",
+      "Impossible sans connaître la mission"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La classification dépend de la mission. Les opérations fournissent le service, le soutien les moyens et le pilotage les orientations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-012",
+    "chapter": 2,
+    "section": "2.2",
+    "level": 2,
+    "stem": "Une usine forme son personnel pour soutenir sa production. Quel type de processus est décrit ?",
+    "options": [
+      "Opérationnel",
+      "Soutien",
+      "Pilotage",
+      "Impossible sans connaître la mission"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La classification dépend de la mission. Les opérations fournissent le service, le soutien les moyens et le pilotage les orientations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-013",
+    "chapter": 2,
+    "section": "2.2",
+    "level": 1,
+    "stem": "La direction définit les objectifs annuels de qualité et suit les résultats. Quel type de processus réalise-t-elle ?",
+    "options": [
+      "Opérationnel",
+      "Soutien",
+      "Pilotage",
+      "Impossible sans connaître la mission"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "La classification dépend de la mission. Les opérations fournissent le service, le soutien les moyens et le pilotage les orientations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-014",
+    "chapter": 2,
+    "section": "2.2",
+    "level": 3,
+    "stem": "Une activité est seulement intitulée « gérer les TI », sans aucune description de l’organisation. Peut-on la classer avec certitude ?",
+    "options": [
+      "Opérationnel",
+      "Soutien",
+      "Pilotage",
+      "Impossible sans connaître la mission"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "La classification dépend de la mission. Les opérations fournissent le service, le soutien les moyens et le pilotage les orientations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-015",
+    "chapter": 2,
+    "section": "2.2",
+    "level": 2,
+    "stem": "Fournir une infrastructure est le service vendu par un hébergeur ; maintenir son réseau interne aide un magasin à vendre. Quels types sont respectivement mobilisés ?",
+    "options": [
+      "Opérationnel",
+      "Soutien",
+      "Pilotage",
+      "Impossible sans connaître la mission"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "La classification dépend de la mission. Les opérations fournissent le service, le soutien les moyens et le pilotage les orientations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-016",
+    "chapter": 2,
+    "section": "2.3",
+    "level": 1,
+    "stem": "Un service transmet un bon de commande à l’entrepôt. Quel type de flux est décrit ?",
+    "options": [
+      "Flux informationnel",
+      "Flux matériel",
+      "Flux financier",
+      "Acteur / rôle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un flux décrit ce qui circule. Un acteur peut être humain, organisationnel ou automatisé ; son rôle n’est pas nécessairement une personne unique.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-017",
+    "chapter": 2,
+    "section": "2.3",
+    "level": 1,
+    "stem": "Un transporteur remet un colis à l’acheteur. Quel flux est en jeu ?",
+    "options": [
+      "Flux informationnel",
+      "Flux matériel",
+      "Flux financier",
+      "Acteur / rôle"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un flux décrit ce qui circule. Un acteur peut être humain, organisationnel ou automatisé ; son rôle n’est pas nécessairement une personne unique.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-018",
+    "chapter": 2,
+    "section": "2.3",
+    "level": 2,
+    "stem": "Un client règle sa facture par virement. Quel flux est décrit ?",
+    "options": [
+      "Flux informationnel",
+      "Flux matériel",
+      "Flux financier",
+      "Acteur / rôle"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un flux décrit ce qui circule. Un acteur peut être humain, organisationnel ou automatisé ; son rôle n’est pas nécessairement une personne unique.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-019",
+    "chapter": 2,
+    "section": "2.3",
+    "level": 2,
+    "stem": "Trois employés peuvent occuper à tour de rôle la fonction de valideur. Quel élément commun modélise-t-on ?",
+    "options": [
+      "Flux informationnel",
+      "Flux matériel",
+      "Flux financier",
+      "Acteur / rôle"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un flux décrit ce qui circule. Un acteur peut être humain, organisationnel ou automatisé ; son rôle n’est pas nécessairement une personne unique.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-020",
+    "chapter": 2,
+    "section": "2.3",
+    "level": 2,
+    "stem": "Un achat déclenche un paiement et l’expédition d’un objet. Quels types de flux sont explicitement présents ?",
+    "options": [
+      "Flux informationnel",
+      "Flux matériel",
+      "Flux financier",
+      "Acteur / rôle"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Un flux décrit ce qui circule. Un acteur peut être humain, organisationnel ou automatisé ; son rôle n’est pas nécessairement une personne unique.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-021",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 1,
+    "stem": "Avant de détailler les tâches, on veut identifier fournisseurs, entrées, sorties et bénéficiaires. Quel outil choisir ?",
+    "options": [
+      "SIPOC",
+      "DFI",
+      "BPMN",
+      "Table de décision"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SIPOC cadre le périmètre ; DFI montre les données ; BPMN le déroulement ; une table formalise les règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-022",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 2,
+    "stem": "On veut comprendre où les données sont transformées et conservées. Quel modèle choisir ?",
+    "options": [
+      "SIPOC",
+      "DFI",
+      "BPMN",
+      "Table de décision"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "SIPOC cadre le périmètre ; DFI montre les données ; BPMN le déroulement ; une table formalise les règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-023",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 2,
+    "stem": "On veut représenter les responsabilités, les événements et les activités successives. Quel modèle choisir ?",
+    "options": [
+      "SIPOC",
+      "DFI",
+      "BPMN",
+      "Table de décision"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "SIPOC cadre le périmètre ; DFI montre les données ; BPMN le déroulement ; une table formalise les règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-024",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 2,
+    "stem": "On veut vérifier toutes les combinaisons de conditions donnant droit à un remboursement. Quel outil convient ?",
+    "options": [
+      "SIPOC",
+      "DFI",
+      "BPMN",
+      "Table de décision"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "SIPOC cadre le périmètre ; DFI montre les données ; BPMN le déroulement ; une table formalise les règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-025",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 3,
+    "stem": "Un atelier veut cadrer le périmètre puis détailler le déroulement et les responsabilités. Quels modèles sont complémentaires ?",
+    "options": [
+      "SIPOC",
+      "DFI",
+      "BPMN",
+      "Table de décision"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "SIPOC cadre le périmètre ; DFI montre les données ; BPMN le déroulement ; une table formalise les règles.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-026",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 2,
+    "stem": "Dans le SIPOC d’un retour, le client envoie une demande. Quel rôle joue le client en apportant cette entrée ?",
+    "options": [
+      "Fournisseur",
+      "Entrée",
+      "Sortie",
+      "Bénéficiaire"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Dans SIPOC, le fournisseur apporte une entrée, sans être nécessairement un vendeur. Le bénéficiaire reçoit la sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-027",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 1,
+    "stem": "La demande de retour reçue est classée dans quelle colonne ?",
+    "options": [
+      "Fournisseur",
+      "Entrée",
+      "Sortie",
+      "Bénéficiaire"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Dans SIPOC, le fournisseur apporte une entrée, sans être nécessairement un vendeur. Le bénéficiaire reçoit la sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-028",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 1,
+    "stem": "La confirmation de remboursement produite est classée dans quelle colonne ?",
+    "options": [
+      "Fournisseur",
+      "Entrée",
+      "Sortie",
+      "Bénéficiaire"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Dans SIPOC, le fournisseur apporte une entrée, sans être nécessairement un vendeur. Le bénéficiaire reçoit la sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-029",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 2,
+    "stem": "Le client reçoit la décision finale. Quel rôle joue-t-il comme destinataire ?",
+    "options": [
+      "Fournisseur",
+      "Entrée",
+      "Sortie",
+      "Bénéficiaire"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Dans SIPOC, le fournisseur apporte une entrée, sans être nécessairement un vendeur. Le bénéficiaire reçoit la sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-030",
+    "chapter": 2,
+    "section": "2.4",
+    "level": 2,
+    "stem": "Un même client envoie la demande et reçoit le résultat. Quels rôles SIPOC peut-il donc cumuler ?",
+    "options": [
+      "Fournisseur",
+      "Entrée",
+      "Sortie",
+      "Bénéficiaire"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Dans SIPOC, le fournisseur apporte une entrée, sans être nécessairement un vendeur. Le bénéficiaire reçoit la sortie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-031",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 1,
+    "stem": "Un client hors du périmètre transmet des informations au système. Quel élément DFI le représente ?",
+    "options": [
+      "Entité externe",
+      "Processus",
+      "Flux de données",
+      "Dépôt de données"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un DFI comporte entités externes, transformations, flux et dépôts. Les échanges sont informationnels, pas physiques.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-032",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 1,
+    "stem": "« Vérifier la commande » transforme et contrôle les données reçues. Quel élément représente ce traitement ?",
+    "options": [
+      "Entité externe",
+      "Processus",
+      "Flux de données",
+      "Dépôt de données"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un DFI comporte entités externes, transformations, flux et dépôts. Les échanges sont informationnels, pas physiques.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-033",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "« Confirmation de commande » nomme une flèche dans le DFI. Quel élément est-ce ?",
+    "options": [
+      "Entité externe",
+      "Processus",
+      "Flux de données",
+      "Dépôt de données"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un DFI comporte entités externes, transformations, flux et dépôts. Les échanges sont informationnels, pas physiques.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-034",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "Le fichier des commandes conserve les données entre deux traitements. Quel élément est-ce ?",
+    "options": [
+      "Entité externe",
+      "Processus",
+      "Flux de données",
+      "Dépôt de données"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un DFI comporte entités externes, transformations, flux et dépôts. Les échanges sont informationnels, pas physiques.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-035",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "Un traitement lit les produits stockés puis enregistre une commande. Quels types d’éléments réalisent respectivement la transformation et la conservation ?",
+    "options": [
+      "Entité externe",
+      "Processus",
+      "Flux de données",
+      "Dépôt de données"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Un DFI comporte entités externes, transformations, flux et dépôts. Les échanges sont informationnels, pas physiques.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-036",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "Le client envoie une demande à « Vérifier », qui enregistre ensuite une commande. Comment qualifier ce chemin ?",
+    "options": [
+      "Flux autorisé via un processus",
+      "Flux direct externe–dépôt à corriger",
+      "Flux direct dépôt–dépôt à corriger",
+      "Données produites sans entrée suffisante à corriger"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un DFI exige des traitements explicites et des entrées/sorties cohérentes. Les entités externes et dépôts n’échangent pas directement ici.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-037",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "Une flèche relie directement le client au dépôt Commandes. Quel défaut faut-il corriger ?",
+    "options": [
+      "Flux autorisé via un processus",
+      "Flux direct externe–dépôt à corriger",
+      "Flux direct dépôt–dépôt à corriger",
+      "Données produites sans entrée suffisante à corriger"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un DFI exige des traitements explicites et des entrées/sorties cohérentes. Les entités externes et dépôts n’échangent pas directement ici.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-038",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "Deux dépôts échangent des données sans aucun traitement intermédiaire. Quel défaut est présent ?",
+    "options": [
+      "Flux autorisé via un processus",
+      "Flux direct externe–dépôt à corriger",
+      "Flux direct dépôt–dépôt à corriger",
+      "Données produites sans entrée suffisante à corriger"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un DFI exige des traitements explicites et des entrées/sorties cohérentes. Les entités externes et dépôts n’échangent pas directement ici.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-039",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 3,
+    "stem": "Un processus sans entrée ni donnée consultée produit une facture détaillée. Quel problème doit être recherché ?",
+    "options": [
+      "Flux autorisé via un processus",
+      "Flux direct externe–dépôt à corriger",
+      "Flux direct dépôt–dépôt à corriger",
+      "Données produites sans entrée suffisante à corriger"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un DFI exige des traitements explicites et des entrées/sorties cohérentes. Les entités externes et dépôts n’échangent pas directement ici.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-040",
+    "chapter": 2,
+    "section": "2.5",
+    "level": 2,
+    "stem": "Quelles liaisons doivent être remplacées par un passage explicite par un processus selon les règles de ce cours ?",
+    "options": [
+      "Flux autorisé via un processus",
+      "Flux direct externe–dépôt à corriger",
+      "Flux direct dépôt–dépôt à corriger",
+      "Données produites sans entrée suffisante à corriger"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Un DFI exige des traitements explicites et des entrées/sorties cohérentes. Les entités externes et dépôts n’échangent pas directement ici.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-041",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 1,
+    "stem": "On représente tout le système par un processus unique avec le client et ses échanges. Quel principe applique-t-on ?",
+    "options": [
+      "Contexte : système comme boîte noire",
+      "Décomposition : détail interne",
+      "Équilibrage des flux externes",
+      "Numérotation universelle et immuable"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le contexte montre les échanges externes ; le détail conserve ces échanges. Les conventions de numérotation peuvent varier.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-042",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 2,
+    "stem": "On remplace « Traiter » par trois sous-processus et deux dépôts internes. Quelle opération effectue-t-on ?",
+    "options": [
+      "Contexte : système comme boîte noire",
+      "Décomposition : détail interne",
+      "Équilibrage des flux externes",
+      "Numérotation universelle et immuable"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le contexte montre les échanges externes ; le détail conserve ces échanges. Les conventions de numérotation peuvent varier.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-043",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 2,
+    "stem": "Une confirmation visible au parent manque à la frontière du diagramme enfant. Quel principe est violé ?",
+    "options": [
+      "Contexte : système comme boîte noire",
+      "Décomposition : détail interne",
+      "Équilibrage des flux externes",
+      "Numérotation universelle et immuable"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le contexte montre les échanges externes ; le détail conserve ces échanges. Les conventions de numérotation peuvent varier.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-044",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 2,
+    "stem": "Un étudiant prétend que tous les enseignants utilisent exactement les mêmes numéros de niveaux. Quelle affirmation fait-il ?",
+    "options": [
+      "Contexte : système comme boîte noire",
+      "Décomposition : détail interne",
+      "Équilibrage des flux externes",
+      "Numérotation universelle et immuable"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le contexte montre les échanges externes ; le détail conserve ces échanges. Les conventions de numérotation peuvent varier.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-045",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 3,
+    "stem": "Pour détailler un système sans perdre ses échanges avec l’extérieur, quels principes faut-il articuler ?",
+    "options": [
+      "Contexte : système comme boîte noire",
+      "Décomposition : détail interne",
+      "Équilibrage des flux externes",
+      "Numérotation universelle et immuable"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Le contexte montre les échanges externes ; le détail conserve ces échanges. Les conventions de numérotation peuvent varier.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-046",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 2,
+    "stem": "Parent et enfant montrent la demande entrante et la confirmation sortante, sans autre échange externe. Quel constat faire ?",
+    "options": [
+      "Conforme à l’équilibrage",
+      "Flux externe manquant",
+      "Nouveau flux externe à reporter au parent",
+      "Détail interne permis"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’équilibrage conserve les flux traversant la frontière. Les flux internes peuvent apparaître lors de la décomposition.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-047",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 2,
+    "stem": "Le parent reçoit une commande, mais aucun processus enfant ne la reçoit. Quel défaut apparaît ?",
+    "options": [
+      "Conforme à l’équilibrage",
+      "Flux externe manquant",
+      "Nouveau flux externe à reporter au parent",
+      "Détail interne permis"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’équilibrage conserve les flux traversant la frontière. Les flux internes peuvent apparaître lors de la décomposition.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-048",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 3,
+    "stem": "L’enfant demande désormais une autorisation à une banque absente du parent. Quelle correction de cohérence est nécessaire ?",
+    "options": [
+      "Conforme à l’équilibrage",
+      "Flux externe manquant",
+      "Nouveau flux externe à reporter au parent",
+      "Détail interne permis"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’équilibrage conserve les flux traversant la frontière. Les flux internes peuvent apparaître lors de la décomposition.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-049",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 2,
+    "stem": "L’enfant ajoute un échange entre deux sous-processus sans modifier la frontière. Comment qualifier cet ajout ?",
+    "options": [
+      "Conforme à l’équilibrage",
+      "Flux externe manquant",
+      "Nouveau flux externe à reporter au parent",
+      "Détail interne permis"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’équilibrage conserve les flux traversant la frontière. Les flux internes peuvent apparaître lors de la décomposition.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-050",
+    "chapter": 2,
+    "section": "2.6",
+    "level": 3,
+    "stem": "Un diagramme enfant perd la confirmation et ajoute un échange avec un transporteur externe. Quels problèmes faut-il traiter ?",
+    "options": [
+      "Conforme à l’équilibrage",
+      "Flux externe manquant",
+      "Nouveau flux externe à reporter au parent",
+      "Détail interne permis"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "L’équilibrage conserve les flux traversant la frontière. Les flux internes peuvent apparaître lors de la décomposition.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-051",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 1,
+    "stem": "Dans un arbre, « Client admissible ? » est la première question. Quel élément représente-t-elle ?",
+    "options": [
+      "Racine",
+      "Branche",
+      "Feuille",
+      "Couverture des cas"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un arbre commence à la racine ; les branches sont les réponses ; les feuilles les actions. La couverture évite d’oublier des situations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-052",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 1,
+    "stem": "Le chemin marqué « Non » part d’une condition. Quel élément est-ce ?",
+    "options": [
+      "Racine",
+      "Branche",
+      "Feuille",
+      "Couverture des cas"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un arbre commence à la racine ; les branches sont les réponses ; les feuilles les actions. La couverture évite d’oublier des situations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-053",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 2,
+    "stem": "« Refuser la demande » termine un chemin. Quel élément représente cette action ?",
+    "options": [
+      "Racine",
+      "Branche",
+      "Feuille",
+      "Couverture des cas"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un arbre commence à la racine ; les branches sont les réponses ; les feuilles les actions. La couverture évite d’oublier des situations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-054",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 3,
+    "stem": "Un arbre ne prévoit rien lorsque le stock est inconnu à cause d’une panne. Quelle propriété faut-il vérifier ?",
+    "options": [
+      "Racine",
+      "Branche",
+      "Feuille",
+      "Couverture des cas"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un arbre commence à la racine ; les branches sont les réponses ; les feuilles les actions. La couverture évite d’oublier des situations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-055",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 2,
+    "stem": "Pour lire une décision depuis la première question jusqu’à son résultat final, quels éléments marquent le début et la fin ?",
+    "options": [
+      "Racine",
+      "Branche",
+      "Feuille",
+      "Couverture des cas"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Un arbre commence à la racine ; les branches sont les réponses ; les feuilles les actions. La couverture évite d’oublier des situations.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-056",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 1,
+    "stem": "Selon les règles de l’exercice, le client est admissible et le stock disponible. Quelle action choisir ?",
+    "options": [
+      "Confirmer",
+      "Mettre en attente",
+      "Refuser",
+      "Appliquer une règle d’exception explicite"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Règles de cet exercice : client non admissible = refus ; admissible + stock disponible = confirmation ; admissible + rupture = attente ; stock inconnu = exception.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-057",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 2,
+    "stem": "Le client est admissible, mais le stock est égal à zéro. Quelle action choisir selon ces règles ?",
+    "options": [
+      "Confirmer",
+      "Mettre en attente",
+      "Refuser",
+      "Appliquer une règle d’exception explicite"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Règles de cet exercice : client non admissible = refus ; admissible + stock disponible = confirmation ; admissible + rupture = attente ; stock inconnu = exception.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-058",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 2,
+    "stem": "Le client n’est pas admissible. Le stock est abondant. Quelle action les règles imposent-elles ?",
+    "options": [
+      "Confirmer",
+      "Mettre en attente",
+      "Refuser",
+      "Appliquer une règle d’exception explicite"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Règles de cet exercice : client non admissible = refus ; admissible + stock disponible = confirmation ; admissible + rupture = attente ; stock inconnu = exception.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-059",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 3,
+    "stem": "Le client est admissible, mais une panne empêche de connaître le stock. Quelle approche évite d’assimiler « inconnu » à « zéro » ?",
+    "options": [
+      "Confirmer",
+      "Mettre en attente",
+      "Refuser",
+      "Appliquer une règle d’exception explicite"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Règles de cet exercice : client non admissible = refus ; admissible + stock disponible = confirmation ; admissible + rupture = attente ; stock inconnu = exception.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-060",
+    "chapter": 2,
+    "section": "2.7",
+    "level": 2,
+    "stem": "Deux dossiers sont reçus : l’un est admissible avec stock, l’autre non admissible. Quelles actions seront exécutées sur ces deux dossiers ?",
+    "options": [
+      "Confirmer",
+      "Mettre en attente",
+      "Refuser",
+      "Appliquer une règle d’exception explicite"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Règles de cet exercice : client non admissible = refus ; admissible + stock disponible = confirmation ; admissible + rupture = attente ; stock inconnu = exception.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-061",
+    "chapter": 2,
+    "section": "2.8",
+    "level": 1,
+    "stem": "Avant simplification, combien de combinaisons donnent deux conditions binaires indépendantes ?",
+    "options": [
+      "Quatre combinaisons",
+      "Huit combinaisons",
+      "Condition indifférente",
+      "Fusion de règles aux actions identiques"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "n conditions binaires indépendantes donnent au maximum 2^n combinaisons. Un tiret signifie « sans effet », pas « information absente ».",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-062",
+    "chapter": 2,
+    "section": "2.8",
+    "level": 2,
+    "stem": "Avant simplification, combien de combinaisons donnent trois conditions binaires indépendantes ?",
+    "options": [
+      "Quatre combinaisons",
+      "Huit combinaisons",
+      "Condition indifférente",
+      "Fusion de règles aux actions identiques"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "n conditions binaires indépendantes donnent au maximum 2^n combinaisons. Un tiret signifie « sans effet », pas « information absente ».",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-063",
+    "chapter": 2,
+    "section": "2.8",
+    "level": 2,
+    "stem": "Dans une table, le stock est noté « – » lorsque le client est refusé quelle que soit sa valeur. Que signifie ce signe ?",
+    "options": [
+      "Quatre combinaisons",
+      "Huit combinaisons",
+      "Condition indifférente",
+      "Fusion de règles aux actions identiques"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "n conditions binaires indépendantes donnent au maximum 2^n combinaisons. Un tiret signifie « sans effet », pas « information absente ».",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-064",
+    "chapter": 2,
+    "section": "2.8",
+    "level": 2,
+    "stem": "Deux colonnes ne diffèrent que sur le stock, mais imposent toutes deux le refus. Quelle simplification peut être envisagée ?",
+    "options": [
+      "Quatre combinaisons",
+      "Huit combinaisons",
+      "Condition indifférente",
+      "Fusion de règles aux actions identiques"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "n conditions binaires indépendantes donnent au maximum 2^n combinaisons. Un tiret signifie « sans effet », pas « information absente ».",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-065",
+    "chapter": 2,
+    "section": "2.8",
+    "level": 3,
+    "stem": "Pour simplifier sans changer la décision, quels principes concernent une condition sans effet et des règles équivalentes ?",
+    "options": [
+      "Quatre combinaisons",
+      "Huit combinaisons",
+      "Condition indifférente",
+      "Fusion de règles aux actions identiques"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "n conditions binaires indépendantes donnent au maximum 2^n combinaisons. Un tiret signifie « sans effet », pas « information absente ».",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-066",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 1,
+    "stem": "Une demande doit être soit acceptée, soit refusée, jamais les deux. Quel élément est adapté ?",
+    "options": [
+      "Passerelle XOR",
+      "Passerelle AND",
+      "Passerelle OR",
+      "Événement de fin"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "XOR choisit une branche ; AND les active toutes ; OR en active une ou plusieurs selon les conditions ; la fin marque un résultat.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-067",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Après validation, il faut obligatoirement préparer le colis et établir la facture en parallèle. Quelle passerelle choisir ?",
+    "options": [
+      "Passerelle XOR",
+      "Passerelle AND",
+      "Passerelle OR",
+      "Événement de fin"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "XOR choisit une branche ; AND les active toutes ; OR en active une ou plusieurs selon les conditions ; la fin marque un résultat.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-068",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Selon les options souscrites, envoyer un SMS, un courriel ou les deux. Au moins une notification est requise. Quelle passerelle convient ?",
+    "options": [
+      "Passerelle XOR",
+      "Passerelle AND",
+      "Passerelle OR",
+      "Événement de fin"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "XOR choisit une branche ; AND les active toutes ; OR en active une ou plusieurs selon les conditions ; la fin marque un résultat.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-069",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Le processus doit marquer explicitement que la livraison est confirmée et terminée. Quel événement choisir ?",
+    "options": [
+      "Passerelle XOR",
+      "Passerelle AND",
+      "Passerelle OR",
+      "Événement de fin"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "XOR choisit une branche ; AND les active toutes ; OR en active une ou plusieurs selon les conditions ; la fin marque un résultat.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-070",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 3,
+    "stem": "Une activité impose toutes les branches ; une autre n’en active qu’une ou plusieurs selon les conditions. Quels éléments répondent respectivement à ces deux besoins ?",
+    "options": [
+      "Passerelle XOR",
+      "Passerelle AND",
+      "Passerelle OR",
+      "Événement de fin"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "XOR choisit une branche ; AND les active toutes ; OR en active une ou plusieurs selon les conditions ; la fin marque un résultat.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-071",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Une entreprise et son transporteur sont deux participants distincts. Quel contenant utilise-t-on pour chacun ?",
+    "options": [
+      "Pool",
+      "Couloir / lane",
+      "Flux de séquence",
+      "Flux de message"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un pool représente un participant ; les lanes répartissent les responsabilités. La séquence reste dans un pool, le message relie des participants distincts.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-072",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Au sein de l’entreprise, on répartit ventes et entrepôt par responsabilité. Quel élément utiliser ?",
+    "options": [
+      "Pool",
+      "Couloir / lane",
+      "Flux de séquence",
+      "Flux de message"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un pool représente un participant ; les lanes répartissent les responsabilités. La séquence reste dans un pool, le message relie des participants distincts.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-073",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 1,
+    "stem": "Deux tâches successives sont dans le même pool. Quel lien décrit leur enchaînement ?",
+    "options": [
+      "Pool",
+      "Couloir / lane",
+      "Flux de séquence",
+      "Flux de message"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un pool représente un participant ; les lanes répartissent les responsabilités. La séquence reste dans un pool, le message relie des participants distincts.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-074",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Une entreprise transmet une demande à un fournisseur placé dans un autre pool. Quel flux représente cet échange ?",
+    "options": [
+      "Pool",
+      "Couloir / lane",
+      "Flux de séquence",
+      "Flux de message"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un pool représente un participant ; les lanes répartissent les responsabilités. La séquence reste dans un pool, le message relie des participants distincts.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-075",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 3,
+    "stem": "Pour représenter les rôles internes et les échanges entre deux participants, quels éléments sont nécessaires ?",
+    "options": [
+      "Pool",
+      "Couloir / lane",
+      "Flux de séquence",
+      "Flux de message"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Un pool représente un participant ; les lanes répartissent les responsabilités. La séquence reste dans un pool, le message relie des participants distincts.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-076",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 1,
+    "stem": "« Commande reçue » déclenche un processus. Quel type d’élément doit être représenté ?",
+    "options": [
+      "Début : événement déclencheur",
+      "Tâche : travail à accomplir",
+      "Convergence AND : attendre les branches parallèles activées",
+      "DFI : représentation prioritaire de la chronologie"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "BPMN décrit le déroulement ; les tâches sont des travaux et les événements des occurrences. Le DFI ne décrit pas prioritairement la chronologie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-077",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 1,
+    "stem": "« Inspecter le produit » demande un travail de l’entrepôt. Quel élément convient ?",
+    "options": [
+      "Début : événement déclencheur",
+      "Tâche : travail à accomplir",
+      "Convergence AND : attendre les branches parallèles activées",
+      "DFI : représentation prioritaire de la chronologie"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "BPMN décrit le déroulement ; les tâches sont des travaux et les événements des occurrences. Le DFI ne décrit pas prioritairement la chronologie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-078",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 3,
+    "stem": "Une facture et un colis sont préparés en parallèle ; on ne poursuit qu’après les deux. Quel mécanisme choisir ?",
+    "options": [
+      "Début : événement déclencheur",
+      "Tâche : travail à accomplir",
+      "Convergence AND : attendre les branches parallèles activées",
+      "DFI : représentation prioritaire de la chronologie"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "BPMN décrit le déroulement ; les tâches sont des travaux et les événements des occurrences. Le DFI ne décrit pas prioritairement la chronologie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-079",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Un étudiant choisit un DFI pour montrer avant tout l’ordre temporel des activités. Quelle assimilation fait-il ?",
+    "options": [
+      "Début : événement déclencheur",
+      "Tâche : travail à accomplir",
+      "Convergence AND : attendre les branches parallèles activées",
+      "DFI : représentation prioritaire de la chronologie"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "BPMN décrit le déroulement ; les tâches sont des travaux et les événements des occurrences. Le DFI ne décrit pas prioritairement la chronologie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-080",
+    "chapter": 2,
+    "section": "2.9",
+    "level": 2,
+    "stem": "Pour modéliser la réception d’une demande puis le travail de vérification, quels éléments BPMN faut-il distinguer ?",
+    "options": [
+      "Début : événement déclencheur",
+      "Tâche : travail à accomplir",
+      "Convergence AND : attendre les branches parallèles activées",
+      "DFI : représentation prioritaire de la chronologie"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "BPMN décrit le déroulement ; les tâches sont des travaux et les événements des occurrences. Le DFI ne décrit pas prioritairement la chronologie.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-081",
+    "chapter": 2,
+    "section": "2.10",
+    "level": 2,
+    "stem": "Une étude hésite entre traiter uniquement le remboursement et tout le parcours client. Quelle action doit précéder les diagrammes ?",
+    "options": [
+      "Cadrer les limites et les hypothèses",
+      "Valider avec les acteurs concernés",
+      "Déduire les pratiques réelles du seul organigramme",
+      "Omettre les exceptions pour simplifier la réalité"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un modèle utile repose sur un périmètre, des preuves et une validation. Les pratiques et exceptions ne se déduisent pas d’une structure administrative.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-082",
+    "chapter": 2,
+    "section": "2.10",
+    "level": 2,
+    "stem": "Le schéma est rédigé, mais les agents trouvent que certains transferts sont inexacts. Quelle étape faut-il réaliser ?",
+    "options": [
+      "Cadrer les limites et les hypothèses",
+      "Valider avec les acteurs concernés",
+      "Déduire les pratiques réelles du seul organigramme",
+      "Omettre les exceptions pour simplifier la réalité"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un modèle utile repose sur un périmètre, des preuves et une validation. Les pratiques et exceptions ne se déduisent pas d’une structure administrative.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-083",
+    "chapter": 2,
+    "section": "2.10",
+    "level": 2,
+    "stem": "Un analyste dessine les échanges sans entretien ni observation, uniquement depuis les noms des services. Quelle méthode insuffisante emploie-t-il ?",
+    "options": [
+      "Cadrer les limites et les hypothèses",
+      "Valider avec les acteurs concernés",
+      "Déduire les pratiques réelles du seul organigramme",
+      "Omettre les exceptions pour simplifier la réalité"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un modèle utile repose sur un périmètre, des preuves et une validation. Les pratiques et exceptions ne se déduisent pas d’une structure administrative.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-084",
+    "chapter": 2,
+    "section": "2.10",
+    "level": 2,
+    "stem": "Les retours litigieux existent réellement, mais sont supprimés du modèle sans mention. Quelle erreur est commise ?",
+    "options": [
+      "Cadrer les limites et les hypothèses",
+      "Valider avec les acteurs concernés",
+      "Déduire les pratiques réelles du seul organigramme",
+      "Omettre les exceptions pour simplifier la réalité"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un modèle utile repose sur un périmètre, des preuves et une validation. Les pratiques et exceptions ne se déduisent pas d’une structure administrative.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  },
+  {
+    "id": "c2-085",
+    "chapter": 2,
+    "section": "2.10",
+    "level": 3,
+    "stem": "Quelles pratiques rendent un modèle de retour e-commerce vérifiable et partagé ?",
+    "options": [
+      "Cadrer les limites et les hypothèses",
+      "Valider avec les acteurs concernés",
+      "Déduire les pratiques réelles du seul organigramme",
+      "Omettre les exceptions pour simplifier la réalité"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un modèle utile repose sur un périmètre, des preuves et une validation. Les pratiques et exceptions ne se déduisent pas d’une structure administrative.",
+    "source": "https://app.notion.com/p/426825d2e0c78188b8fdd1f1376c45b8",
+    "transversal": false
+  }
+]

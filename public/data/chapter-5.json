@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "c5-001",
+    "chapter": 5,
+    "section": "5.1",
+    "level": 1,
+    "stem": "Une équipe scanne les formulaires papier en PDF. Quel changement est directement réalisé ?",
+    "options": [
+      "Numérisation",
+      "Digitalisation",
+      "Transformation numérique",
+      "Aucune amélioration démontrée par le seul changement de support"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numériser convertit un support ; digitaliser utilise le numérique dans une activité ; transformer repense plus largement le fonctionnement et la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-002",
+    "chapter": 5,
+    "section": "5.1",
+    "level": 2,
+    "stem": "Les usagers remplissent désormais le formulaire en ligne au lieu de l’envoyer sur papier. Quel niveau est principalement décrit ?",
+    "options": [
+      "Numérisation",
+      "Digitalisation",
+      "Transformation numérique",
+      "Aucune amélioration démontrée par le seul changement de support"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Numériser convertit un support ; digitaliser utilise le numérique dans une activité ; transformer repense plus largement le fonctionnement et la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-003",
+    "chapter": 5,
+    "section": "5.1",
+    "level": 2,
+    "stem": "Un guichet unique numérique remplace plusieurs circuits, avec nouveaux rôles et nouvelles règles. Quel changement est décrit ?",
+    "options": [
+      "Numérisation",
+      "Digitalisation",
+      "Transformation numérique",
+      "Aucune amélioration démontrée par le seul changement de support"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numériser convertit un support ; digitaliser utilise le numérique dans une activité ; transformer repense plus largement le fonctionnement et la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-004",
+    "chapter": 5,
+    "section": "5.1",
+    "level": 3,
+    "stem": "Les factures sont scannées, mais une saisie supplémentaire est ajoutée et aucun résultat n’est mesuré. Quelle conclusion prudente retenir ?",
+    "options": [
+      "Numérisation",
+      "Digitalisation",
+      "Transformation numérique",
+      "Aucune amélioration démontrée par le seul changement de support"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Numériser convertit un support ; digitaliser utilise le numérique dans une activité ; transformer repense plus largement le fonctionnement et la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-005",
+    "chapter": 5,
+    "section": "5.1",
+    "level": 2,
+    "stem": "Un projet convertit les archives puis repense l’ensemble de la relation avec les bénéficiaires. Quels niveaux de changement sont explicitement présents ?",
+    "options": [
+      "Numérisation",
+      "Digitalisation",
+      "Transformation numérique",
+      "Aucune amélioration démontrée par le seul changement de support"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Numériser convertit un support ; digitaliser utilise le numérique dans une activité ; transformer repense plus largement le fonctionnement et la valeur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-006",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 1,
+    "stem": "Le client administre son système et ses applications sur une machine virtuelle fournie. Quel modèle est décrit ?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Responsabilités à examiner selon le contrat"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IaaS : système et applications côté client ; PaaS : environnement géré ; SaaS : application fournie. Le contrat précise les responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-007",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 1,
+    "stem": "Une équipe déploie son code sans administrer le système sous-jacent. Quel modèle correspond ?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Responsabilités à examiner selon le contrat"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "IaaS : système et applications côté client ; PaaS : environnement géré ; SaaS : application fournie. Le contrat précise les responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-008",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Une organisation utilise un CRM prêt à l’emploi accessible en ligne. Quel modèle correspond ?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Responsabilités à examiner selon le contrat"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "IaaS : système et applications côté client ; PaaS : environnement géré ; SaaS : application fournie. Le contrat précise les responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-009",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "On veut déterminer exactement qui gère une configuration ou un accès dans une offre donnée. Quelle vérification est nécessaire ?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Responsabilités à examiner selon le contrat"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "IaaS : système et applications côté client ; PaaS : environnement géré ; SaaS : application fournie. Le contrat précise les responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-010",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Une organisation utilise un CRM en ligne et déploie son propre code sur une plateforme managée. Quels modèles sont présents ?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Responsabilités à examiner selon le contrat"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "IaaS : système et applications côté client ; PaaS : environnement géré ; SaaS : application fournie. Le contrat précise les responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-011",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 1,
+    "stem": "Les ressources augmentent pendant un pic puis diminuent. Quel concept est illustré ?",
+    "options": [
+      "Élasticité",
+      "Mutualisation",
+      "Réversibilité",
+      "Responsabilité client sur les accès et usages"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Élasticité : ajuster les ressources ; mutualisation : les partager avec isolation ; réversibilité : quitter/restituer les données ; le cloud n’annule pas les responsabilités client.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-012",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Plusieurs clients utilisent une infrastructure partagée avec isolation. Quel principe est décrit ?",
+    "options": [
+      "Élasticité",
+      "Mutualisation",
+      "Réversibilité",
+      "Responsabilité client sur les accès et usages"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Élasticité : ajuster les ressources ; mutualisation : les partager avec isolation ; réversibilité : quitter/restituer les données ; le cloud n’annule pas les responsabilités client.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-013",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "L’organisation vérifie qu’elle pourra exporter ses données et changer de fournisseur. Quel enjeu examine-t-elle ?",
+    "options": [
+      "Élasticité",
+      "Mutualisation",
+      "Réversibilité",
+      "Responsabilité client sur les accès et usages"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Élasticité : ajuster les ressources ; mutualisation : les partager avec isolation ; réversibilité : quitter/restituer les données ; le cloud n’annule pas les responsabilités client.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-014",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Même en SaaS, l’entreprise doit contrôler qui peut consulter ses dossiers. Quel principe est illustré ?",
+    "options": [
+      "Élasticité",
+      "Mutualisation",
+      "Réversibilité",
+      "Responsabilité client sur les accès et usages"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Élasticité : ajuster les ressources ; mutualisation : les partager avec isolation ; réversibilité : quitter/restituer les données ; le cloud n’annule pas les responsabilités client.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-015",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 3,
+    "stem": "Pour maîtriser une hausse de charge et préparer un futur départ du fournisseur, quels enjeux examiner ?",
+    "options": [
+      "Élasticité",
+      "Mutualisation",
+      "Réversibilité",
+      "Responsabilité client sur les accès et usages"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Élasticité : ajuster les ressources ; mutualisation : les partager avec isolation ; réversibilité : quitter/restituer les données ; le cloud n’annule pas les responsabilités client.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-016",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Une application peut consommer beaucoup plus lors des pics. Quel suivi financier faut-il prévoir ?",
+    "options": [
+      "Surveiller les coûts variables",
+      "Comparer disponibilité et latence aux besoins",
+      "Supposer que toute obligation passe au fournisseur",
+      "Choisir sans examiner la localisation ni la sortie"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le choix cloud dépend du coût total, du service attendu, de la sécurité et de la capacité à quitter le fournisseur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-017",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Le métier exige un accès rapide pendant des heures précises. Quels critères techniques examiner ?",
+    "options": [
+      "Surveiller les coûts variables",
+      "Comparer disponibilité et latence aux besoins",
+      "Supposer que toute obligation passe au fournisseur",
+      "Choisir sans examiner la localisation ni la sortie"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le choix cloud dépend du coût total, du service attendu, de la sécurité et de la capacité à quitter le fournisseur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-018",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Une équipe cesse de gérer les autorisations après le passage au cloud. Quelle supposition dangereuse fait-elle ?",
+    "options": [
+      "Surveiller les coûts variables",
+      "Comparer disponibilité et latence aux besoins",
+      "Supposer que toute obligation passe au fournisseur",
+      "Choisir sans examiner la localisation ni la sortie"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le choix cloud dépend du coût total, du service attendu, de la sécurité et de la capacité à quitter le fournisseur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-019",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 2,
+    "stem": "Un fournisseur est retenu sans examen du retour des données ni des lieux d’hébergement. Quelle méthode de choix est décrite ?",
+    "options": [
+      "Surveiller les coûts variables",
+      "Comparer disponibilité et latence aux besoins",
+      "Supposer que toute obligation passe au fournisseur",
+      "Choisir sans examiner la localisation ni la sortie"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le choix cloud dépend du coût total, du service attendu, de la sécurité et de la capacité à quitter le fournisseur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-020",
+    "chapter": 5,
+    "section": "5.2",
+    "level": 3,
+    "stem": "Avant de choisir une offre pour un service à charge variable et sensible au délai, quelles analyses sont nécessaires ?",
+    "options": [
+      "Surveiller les coûts variables",
+      "Comparer disponibilité et latence aux besoins",
+      "Supposer que toute obligation passe au fournisseur",
+      "Choisir sans examiner la localisation ni la sortie"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Le choix cloud dépend du coût total, du service attendu, de la sécurité et de la capacité à quitter le fournisseur.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-021",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 1,
+    "stem": "Un système applique « si montant > seuil, demander validation », sans apprentissage. Quel mécanisme est décrit ?",
+    "options": [
+      "Règles explicites",
+      "Apprentissage supervisé",
+      "Apprentissage non supervisé",
+      "IA générative"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les règles sont écrites ; le supervisé apprend d’exemples étiquetés ; le non supervisé recherche des structures ; le génératif produit du contenu.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-022",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Un modèle apprend à partir de tickets associés à leurs catégories correctes. Quel apprentissage utilise-t-il ?",
+    "options": [
+      "Règles explicites",
+      "Apprentissage supervisé",
+      "Apprentissage non supervisé",
+      "IA générative"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les règles sont écrites ; le supervisé apprend d’exemples étiquetés ; le non supervisé recherche des structures ; le génératif produit du contenu.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-023",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Un modèle cherche des regroupements dans des demandes sans catégories fournies. Quel apprentissage utilise-t-il ?",
+    "options": [
+      "Règles explicites",
+      "Apprentissage supervisé",
+      "Apprentissage non supervisé",
+      "IA générative"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les règles sont écrites ; le supervisé apprend d’exemples étiquetés ; le non supervisé recherche des structures ; le génératif produit du contenu.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-024",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 1,
+    "stem": "Un outil rédige une proposition de réponse au client. Quel usage est décrit ?",
+    "options": [
+      "Règles explicites",
+      "Apprentissage supervisé",
+      "Apprentissage non supervisé",
+      "IA générative"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les règles sont écrites ; le supervisé apprend d’exemples étiquetés ; le non supervisé recherche des structures ; le génératif produit du contenu.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-025",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Une solution apprend à classer des tickets étiquetés et rédige un brouillon de réponse. Quels mécanismes sont explicitement présents ?",
+    "options": [
+      "Règles explicites",
+      "Apprentissage supervisé",
+      "Apprentissage non supervisé",
+      "IA générative"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Les règles sont écrites ; le supervisé apprend d’exemples étiquetés ; le non supervisé recherche des structures ; le génératif produit du contenu.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-026",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 1,
+    "stem": "Attribuer « facturation » ou « technique » à un ticket relève de quel usage ?",
+    "options": [
+      "Classification",
+      "Prédiction",
+      "Génération",
+      "Décision humaine contextualisée"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Classer attribue une catégorie ; prédire estime une valeur future ; générer produit du contenu. Une sortie du modèle n’est pas à elle seule une décision justifiée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-027",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Estimer le nombre de demandes du mois prochain relève de quel usage ?",
+    "options": [
+      "Classification",
+      "Prédiction",
+      "Génération",
+      "Décision humaine contextualisée"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Classer attribue une catégorie ; prédire estime une valeur future ; générer produit du contenu. Une sortie du modèle n’est pas à elle seule une décision justifiée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-028",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 1,
+    "stem": "Produire un brouillon de courriel relève de quel usage ?",
+    "options": [
+      "Classification",
+      "Prédiction",
+      "Génération",
+      "Décision humaine contextualisée"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Classer attribue une catégorie ; prédire estime une valeur future ; générer produit du contenu. Une sortie du modèle n’est pas à elle seule une décision justifiée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-029",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Un agent examine les conséquences d’un cas incertain et choisit l’action finale. Quel rôle joue-t-il ?",
+    "options": [
+      "Classification",
+      "Prédiction",
+      "Génération",
+      "Décision humaine contextualisée"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Classer attribue une catégorie ; prédire estime une valeur future ; générer produit du contenu. Une sortie du modèle n’est pas à elle seule une décision justifiée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-030",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Un outil attribue un service au ticket puis propose un texte de réponse. Quels usages du modèle sont présents ?",
+    "options": [
+      "Classification",
+      "Prédiction",
+      "Génération",
+      "Décision humaine contextualisée"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Classer attribue une catégorie ; prédire estime une valeur future ; générer produit du contenu. Une sortie du modèle n’est pas à elle seule une décision justifiée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-031",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Pour éviter de mesurer seulement la mémorisation des exemples d’entraînement, quelle démarche adopter ?",
+    "options": [
+      "Évaluer sur des données séparées",
+      "Examiner les erreurs par catégorie",
+      "Confondre précision globale et fiabilité de tous les groupes",
+      "Déployer sans mécanisme de revue des cas incertains"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’évaluation doit considérer généralisation, catégories rares, biais et conséquences. Les cas incertains peuvent nécessiter une revue humaine.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-032",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "La précision globale est élevée, mais les tickets rares semblent souvent mal routés. Quel examen réaliser ?",
+    "options": [
+      "Évaluer sur des données séparées",
+      "Examiner les erreurs par catégorie",
+      "Confondre précision globale et fiabilité de tous les groupes",
+      "Déployer sans mécanisme de revue des cas incertains"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’évaluation doit considérer généralisation, catégories rares, biais et conséquences. Les cas incertains peuvent nécessiter une revue humaine.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-033",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Un service conclut que chaque catégorie est fiable parce que le score moyen est bon. Quelle erreur commet-il ?",
+    "options": [
+      "Évaluer sur des données séparées",
+      "Examiner les erreurs par catégorie",
+      "Confondre précision globale et fiabilité de tous les groupes",
+      "Déployer sans mécanisme de revue des cas incertains"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’évaluation doit considérer généralisation, catégories rares, biais et conséquences. Les cas incertains peuvent nécessiter une revue humaine.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-034",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 2,
+    "stem": "Les demandes ambiguës sont automatiquement routées sans alerte ni possibilité d’examen. Quelle faiblesse est décrite ?",
+    "options": [
+      "Évaluer sur des données séparées",
+      "Examiner les erreurs par catégorie",
+      "Confondre précision globale et fiabilité de tous les groupes",
+      "Déployer sans mécanisme de revue des cas incertains"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’évaluation doit considérer généralisation, catégories rares, biais et conséquences. Les cas incertains peuvent nécessiter une revue humaine.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-035",
+    "chapter": 5,
+    "section": "5.3",
+    "level": 3,
+    "stem": "Quelles mesures permettent d’éprouver un classificateur au-delà d’un seul score global ?",
+    "options": [
+      "Évaluer sur des données séparées",
+      "Examiner les erreurs par catégorie",
+      "Confondre précision globale et fiabilité de tous les groupes",
+      "Déployer sans mécanisme de revue des cas incertains"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’évaluation doit considérer généralisation, catégories rares, biais et conséquences. Les cas incertains peuvent nécessiter une revue humaine.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-036",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 1,
+    "stem": "Une organisation conserve plusieurs milliards d’événements. Quel V décrit leur quantité ?",
+    "options": [
+      "Volume",
+      "Vélocité",
+      "Variété",
+      "Véracité"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Volume : quantité ; vélocité : rythme ; variété : formats ; véracité : fiabilité. La valeur concerne l’utilité métier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-037",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "Des capteurs produisent des événements en continu à très grande fréquence. Quel V décrit ce rythme ?",
+    "options": [
+      "Volume",
+      "Vélocité",
+      "Variété",
+      "Véracité"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Volume : quantité ; vélocité : rythme ; variété : formats ; véracité : fiabilité. La valeur concerne l’utilité métier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-038",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "Les sources combinent texte, images et transactions structurées. Quel V est illustré ?",
+    "options": [
+      "Volume",
+      "Vélocité",
+      "Variété",
+      "Véracité"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Volume : quantité ; vélocité : rythme ; variété : formats ; véracité : fiabilité. La valeur concerne l’utilité métier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-039",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "De nombreux relevés sont erronés ou de provenance incertaine. Quel V est en cause ?",
+    "options": [
+      "Volume",
+      "Vélocité",
+      "Variété",
+      "Véracité"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Volume : quantité ; vélocité : rythme ; variété : formats ; véracité : fiabilité. La valeur concerne l’utilité métier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-040",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "Une plateforme reçoit rapidement des images, journaux et tableaux. Quels V décrivent le rythme et la diversité des formats ?",
+    "options": [
+      "Volume",
+      "Vélocité",
+      "Variété",
+      "Véracité"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Volume : quantité ; vélocité : rythme ; variété : formats ; véracité : fiabilité. La valeur concerne l’utilité métier.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-041",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 1,
+    "stem": "Un pipeline réceptionne les événements émis par les applications. Quelle étape est décrite ?",
+    "options": [
+      "Ingestion",
+      "Nettoyage / transformation",
+      "Traitement par lots",
+      "Streaming"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un pipeline reçoit et prépare les données. Le batch regroupe avant traitement ; le streaming traite les événements au fil de leur arrivée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-042",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "On normalise les codes et traite les doublons avant l’analyse. Quelle étape réalise-t-on ?",
+    "options": [
+      "Ingestion",
+      "Nettoyage / transformation",
+      "Traitement par lots",
+      "Streaming"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un pipeline reçoit et prépare les données. Le batch regroupe avant traitement ; le streaming traite les événements au fil de leur arrivée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-043",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "Les ventes de la journée sont regroupées et analysées la nuit. Quel mode de traitement est décrit ?",
+    "options": [
+      "Ingestion",
+      "Nettoyage / transformation",
+      "Traitement par lots",
+      "Streaming"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un pipeline reçoit et prépare les données. Le batch regroupe avant traitement ; le streaming traite les événements au fil de leur arrivée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-044",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 2,
+    "stem": "Les mouvements de stock sont traités au fil de leur arrivée pour repérer rapidement une rupture. Quel mode est décrit ?",
+    "options": [
+      "Ingestion",
+      "Nettoyage / transformation",
+      "Traitement par lots",
+      "Streaming"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un pipeline reçoit et prépare les données. Le batch regroupe avant traitement ; le streaming traite les événements au fil de leur arrivée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-045",
+    "chapter": 5,
+    "section": "5.4",
+    "level": 3,
+    "stem": "Une alerte de stock dépend d’événements entrants et doit réagir au fil de l’eau. Quelles étapes ou approches sont explicitement nécessaires ?",
+    "options": [
+      "Ingestion",
+      "Nettoyage / transformation",
+      "Traitement par lots",
+      "Streaming"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Un pipeline reçoit et prépare les données. Le batch regroupe avant traitement ; le streaming traite les événements au fil de leur arrivée.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-046",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 1,
+    "stem": "Les données sont extraites, nettoyées puis chargées dans la cible. Quel schéma est décrit ?",
+    "options": [
+      "ETL",
+      "ELT",
+      "Entrepôt de données",
+      "Tableau de bord"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ETL transforme avant chargement ; ELT charge puis transforme ; l’entrepôt consolide l’historique ; le tableau affiche les indicateurs.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-047",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Les données sont chargées dans la cible avant les transformations. Quel schéma est décrit ?",
+    "options": [
+      "ETL",
+      "ELT",
+      "Entrepôt de données",
+      "Tableau de bord"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "ETL transforme avant chargement ; ELT charge puis transforme ; l’entrepôt consolide l’historique ; le tableau affiche les indicateurs.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-048",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Un stockage consolide plusieurs années de ventes de plusieurs magasins pour l’analyse. De quoi s’agit-il ?",
+    "options": [
+      "ETL",
+      "ELT",
+      "Entrepôt de données",
+      "Tableau de bord"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "ETL transforme avant chargement ; ELT charge puis transforme ; l’entrepôt consolide l’historique ; le tableau affiche les indicateurs.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-049",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Un écran présente délai médian, volume et taux de livraison à temps. Quel outil est décrit ?",
+    "options": [
+      "ETL",
+      "ELT",
+      "Entrepôt de données",
+      "Tableau de bord"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "ETL transforme avant chargement ; ELT charge puis transforme ; l’entrepôt consolide l’historique ; le tableau affiche les indicateurs.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-050",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Pour consolider l’historique puis afficher les indicateurs, quels composants sont complémentaires ?",
+    "options": [
+      "ETL",
+      "ELT",
+      "Entrepôt de données",
+      "Tableau de bord"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "ETL transforme avant chargement ; ELT charge puis transforme ; l’entrepôt consolide l’historique ; le tableau affiche les indicateurs.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-051",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Deux régions ne prennent pas la même date comme début de livraison. Quel préalable manque à leur comparaison ?",
+    "options": [
+      "Définition commune des métriques",
+      "Gestion des identifiants et annulations",
+      "Corrélation suffisante pour prouver une cause",
+      "Tableau visuel garantissant la qualité des données"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un indicateur comparable demande des définitions et données cohérentes. Une corrélation ou une belle présentation ne suffit pas à valider l’analyse.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-052",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Une commande figure deux fois et les commandes annulées gonflent le total. Quel travail faut-il entreprendre ?",
+    "options": [
+      "Définition commune des métriques",
+      "Gestion des identifiants et annulations",
+      "Corrélation suffisante pour prouver une cause",
+      "Tableau visuel garantissant la qualité des données"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un indicateur comparable demande des définitions et données cohérentes. Une corrélation ou une belle présentation ne suffit pas à valider l’analyse.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-053",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 3,
+    "stem": "Une région présente davantage de retards ; on conclut que sa localisation en est nécessairement la cause. Quelle erreur est commise ?",
+    "options": [
+      "Définition commune des métriques",
+      "Gestion des identifiants et annulations",
+      "Corrélation suffisante pour prouver une cause",
+      "Tableau visuel garantissant la qualité des données"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Un indicateur comparable demande des définitions et données cohérentes. Une corrélation ou une belle présentation ne suffit pas à valider l’analyse.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-054",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 2,
+    "stem": "Un responsable croit les chiffres fiables uniquement parce que le tableau est bien présenté. Quelle supposition fait-il ?",
+    "options": [
+      "Définition commune des métriques",
+      "Gestion des identifiants et annulations",
+      "Corrélation suffisante pour prouver une cause",
+      "Tableau visuel garantissant la qualité des données"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Un indicateur comparable demande des définitions et données cohérentes. Une corrélation ou une belle présentation ne suffit pas à valider l’analyse.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-055",
+    "chapter": 5,
+    "section": "5.5",
+    "level": 3,
+    "stem": "Quelles précautions rendent une comparaison de livraison entre régions interprétable ?",
+    "options": [
+      "Définition commune des métriques",
+      "Gestion des identifiants et annulations",
+      "Corrélation suffisante pour prouver une cause",
+      "Tableau visuel garantissant la qualité des données"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un indicateur comparable demande des définitions et données cohérentes. Une corrélation ou une belle présentation ne suffit pas à valider l’analyse.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-056",
+    "chapter": 5,
+    "section": "5.6",
+    "level": 1,
+    "stem": "Un robot ouvre un ancien logiciel et recopie des champs comme un utilisateur. Quelle technique utilise-t-il ?",
+    "options": [
+      "RPA",
+      "Intégration API",
+      "Refonte / stabilisation préalable",
+      "Supervision et traitement des erreurs"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La RPA agit via les interfaces ; l’API offre un contrat d’échange. Les règles et écrans doivent être assez stables, avec reprise et contrôle.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-057",
+    "chapter": 5,
+    "section": "5.6",
+    "level": 2,
+    "stem": "Deux systèmes transmettent directement leurs données via une interface programmable adaptée. Quelle technique est décrite ?",
+    "options": [
+      "RPA",
+      "Intégration API",
+      "Refonte / stabilisation préalable",
+      "Supervision et traitement des erreurs"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La RPA agit via les interfaces ; l’API offre un contrat d’échange. Les règles et écrans doivent être assez stables, avec reprise et contrôle.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-058",
+    "chapter": 5,
+    "section": "5.6",
+    "level": 3,
+    "stem": "Le logiciel n’a pas d’API, ses écrans changent chaque semaine et les règles sont ambiguës. Quelle orientation examiner avant un robot ?",
+    "options": [
+      "RPA",
+      "Intégration API",
+      "Refonte / stabilisation préalable",
+      "Supervision et traitement des erreurs"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "La RPA agit via les interfaces ; l’API offre un contrat d’échange. Les règles et écrans doivent être assez stables, avec reprise et contrôle.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-059",
+    "chapter": 5,
+    "section": "5.6",
+    "level": 2,
+    "stem": "Un bouton change et le robot s’arrête ; une alerte puis une reprise manuelle sont prévues. Quelle capacité opérationnelle est illustrée ?",
+    "options": [
+      "RPA",
+      "Intégration API",
+      "Refonte / stabilisation préalable",
+      "Supervision et traitement des erreurs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "La RPA agit via les interfaces ; l’API offre un contrat d’échange. Les règles et écrans doivent être assez stables, avec reprise et contrôle.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-060",
+    "chapter": 5,
+    "section": "5.6",
+    "level": 2,
+    "stem": "Pour automatiser un écran ancien sans API, avec règles simples et écrans stables, quelles composantes associer ?",
+    "options": [
+      "RPA",
+      "Intégration API",
+      "Refonte / stabilisation préalable",
+      "Supervision et traitement des erreurs"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "La RPA agit via les interfaces ; l’API offre un contrat d’échange. Les règles et écrans doivent être assez stables, avec reprise et contrôle.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-061",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 1,
+    "stem": "Un document décrit les opérations disponibles, données attendues, réponses et erreurs. Que définit-il ?",
+    "options": [
+      "Contrat API",
+      "Échange synchrone",
+      "Échange asynchrone",
+      "Idempotence"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une API décrit les opérations et données. Le synchrone attend une réponse ; l’asynchrone traite séparément ; l’idempotence évite des effets additionnels indésirables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-062",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 2,
+    "stem": "Le service commandes attend la réponse du service stock avant de continuer. Quel échange réalise-t-il ?",
+    "options": [
+      "Contrat API",
+      "Échange synchrone",
+      "Échange asynchrone",
+      "Idempotence"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une API décrit les opérations et données. Le synchrone attend une réponse ; l’asynchrone traite séparément ; l’idempotence évite des effets additionnels indésirables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-063",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 2,
+    "stem": "Une commande est publiée dans une file, puis traitée séparément par la logistique. Quel échange est décrit ?",
+    "options": [
+      "Contrat API",
+      "Échange synchrone",
+      "Échange asynchrone",
+      "Idempotence"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Une API décrit les opérations et données. Le synchrone attend une réponse ; l’asynchrone traite séparément ; l’idempotence évite des effets additionnels indésirables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-064",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 2,
+    "stem": "Une demande répétée avec la même clé ne crée pas une seconde commande. Quelle propriété est assurée ?",
+    "options": [
+      "Contrat API",
+      "Échange synchrone",
+      "Échange asynchrone",
+      "Idempotence"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Une API décrit les opérations et données. Le synchrone attend une réponse ; l’asynchrone traite séparément ; l’idempotence évite des effets additionnels indésirables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-065",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 3,
+    "stem": "Des événements sont traités plus tard et peuvent être livrés plusieurs fois sans créer de double expédition. Quels mécanismes sont nécessaires ?",
+    "options": [
+      "Contrat API",
+      "Échange synchrone",
+      "Échange asynchrone",
+      "Idempotence"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Une API décrit les opérations et données. Le synchrone attend une réponse ; l’asynchrone traite séparément ; l’idempotence évite des effets additionnels indésirables.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-066",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 2,
+    "stem": "Une file répond « message accepté » avant que la logistique le lise. Quel état est confirmé ?",
+    "options": [
+      "Message accepté par l’intermédiaire",
+      "Traitement métier terminé",
+      "Reprise et suivi d’état",
+      "Authentification et autorisation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’acceptation d’un message ne prouve pas sa réalisation métier. Une intégration prévoit états, erreurs, identité et droits.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-067",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 2,
+    "stem": "La logistique a effectué et confirmé l’opération attendue. Quel état est établi ?",
+    "options": [
+      "Message accepté par l’intermédiaire",
+      "Traitement métier terminé",
+      "Reprise et suivi d’état",
+      "Authentification et autorisation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’acceptation d’un message ne prouve pas sa réalisation métier. Une intégration prévoit états, erreurs, identité et droits.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-068",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 3,
+    "stem": "Un appel expire alors que son résultat reste inconnu. Quelle capacité faut-il prévoir avec l’idempotence ?",
+    "options": [
+      "Message accepté par l’intermédiaire",
+      "Traitement métier terminé",
+      "Reprise et suivi d’état",
+      "Authentification et autorisation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’acceptation d’un message ne prouve pas sa réalisation métier. Une intégration prévoit états, erreurs, identité et droits.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-069",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 2,
+    "stem": "Une API doit vérifier l’identité du système appelant et ce qu’il peut faire. Quels contrôles sont concernés ?",
+    "options": [
+      "Message accepté par l’intermédiaire",
+      "Traitement métier terminé",
+      "Reprise et suivi d’état",
+      "Authentification et autorisation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’acceptation d’un message ne prouve pas sa réalisation métier. Une intégration prévoit états, erreurs, identité et droits.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-070",
+    "chapter": 5,
+    "section": "5.7",
+    "level": 3,
+    "stem": "Pour une intégration qui peut échouer et qui échange des données sensibles, quelles capacités doivent être prévues ?",
+    "options": [
+      "Message accepté par l’intermédiaire",
+      "Traitement métier terminé",
+      "Reprise et suivi d’état",
+      "Authentification et autorisation"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "L’acceptation d’un message ne prouve pas sa réalisation métier. Une intégration prévoit états, erreurs, identité et droits.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-071",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 1,
+    "stem": "Un employé consulte des dossiers qu’il n’est pas autorisé à voir. Quel objectif est directement compromis ?",
+    "options": [
+      "Confidentialité",
+      "Intégrité",
+      "Disponibilité",
+      "Gouvernance des données"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Confidentialité protège l’accès ; intégrité l’exactitude et les modifications ; disponibilité l’accès attendu ; la gouvernance fixe règles et responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-072",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 1,
+    "stem": "Des montants sont modifiés sans autorisation. Quel objectif est directement compromis ?",
+    "options": [
+      "Confidentialité",
+      "Intégrité",
+      "Disponibilité",
+      "Gouvernance des données"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Confidentialité protège l’accès ; intégrité l’exactitude et les modifications ; disponibilité l’accès attendu ; la gouvernance fixe règles et responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-073",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 2,
+    "stem": "Une panne empêche tous les agents d’accéder au service pendant les heures prévues. Quel objectif est compromis ?",
+    "options": [
+      "Confidentialité",
+      "Intégrité",
+      "Disponibilité",
+      "Gouvernance des données"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Confidentialité protège l’accès ; intégrité l’exactitude et les modifications ; disponibilité l’accès attendu ; la gouvernance fixe règles et responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-074",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 2,
+    "stem": "On désigne un responsable de données et les règles de conservation et de qualité. Quelle démarche est décrite ?",
+    "options": [
+      "Confidentialité",
+      "Intégrité",
+      "Disponibilité",
+      "Gouvernance des données"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Confidentialité protège l’accès ; intégrité l’exactitude et les modifications ; disponibilité l’accès attendu ; la gouvernance fixe règles et responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-075",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 2,
+    "stem": "Une organisation veut encadrer les responsabilités et empêcher les lectures non autorisées. Quels enjeux associer ?",
+    "options": [
+      "Confidentialité",
+      "Intégrité",
+      "Disponibilité",
+      "Gouvernance des données"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Confidentialité protège l’accès ; intégrité l’exactitude et les modifications ; disponibilité l’accès attendu ; la gouvernance fixe règles et responsabilités.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-076",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 1,
+    "stem": "Un compte technique reçoit seulement les droits nécessaires à sa tâche. Quel principe est appliqué ?",
+    "options": [
+      "Moindre privilège",
+      "Restauration testée",
+      "Journalisation protégée et exploitable",
+      "Sauvegarde supposée suffisante sans essai"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les accès sont limités au nécessaire. Une sauvegarde doit pouvoir être restaurée ; un journal doit être protégé et utilisable.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-077",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 2,
+    "stem": "Une équipe vérifie réellement qu’elle peut récupérer les données dans les conditions attendues. Quel contrôle réalise-t-elle ?",
+    "options": [
+      "Moindre privilège",
+      "Restauration testée",
+      "Journalisation protégée et exploitable",
+      "Sauvegarde supposée suffisante sans essai"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les accès sont limités au nécessaire. Une sauvegarde doit pouvoir être restaurée ; un journal doit être protégé et utilisable.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-078",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 2,
+    "stem": "Les traces permettent d’étudier les incidents et leur accès est contrôlé. Quelle pratique est décrite ?",
+    "options": [
+      "Moindre privilège",
+      "Restauration testée",
+      "Journalisation protégée et exploitable",
+      "Sauvegarde supposée suffisante sans essai"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Les accès sont limités au nécessaire. Une sauvegarde doit pouvoir être restaurée ; un journal doit être protégé et utilisable.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-079",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 2,
+    "stem": "Des copies existent, mais personne n’a vérifié qu’elles peuvent être lues et restaurées. Quelle supposition fragile est faite ?",
+    "options": [
+      "Moindre privilège",
+      "Restauration testée",
+      "Journalisation protégée et exploitable",
+      "Sauvegarde supposée suffisante sans essai"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Les accès sont limités au nécessaire. Une sauvegarde doit pouvoir être restaurée ; un journal doit être protégé et utilisable.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-080",
+    "chapter": 5,
+    "section": "5.8",
+    "level": 3,
+    "stem": "Pour limiter les droits d’un robot et rendre ses actions investigables, quelles pratiques associer ?",
+    "options": [
+      "Moindre privilège",
+      "Restauration testée",
+      "Journalisation protégée et exploitable",
+      "Sauvegarde supposée suffisante sans essai"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les accès sont limités au nécessaire. Une sauvegarde doit pouvoir être restaurée ; un journal doit être protégé et utilisable.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-081",
+    "chapter": 5,
+    "section": "5.9",
+    "level": 2,
+    "stem": "Un outil de recrutement reproduit un déséquilibre historique entre groupes. Quel enjeu faut-il examiner ?",
+    "options": [
+      "Équité et analyse des biais",
+      "Transparence et recours",
+      "Impact sur le travail et les ressources",
+      "Conformité juridique suffisante pour toute acceptabilité"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’analyse éthique examine les préjudices, l’équité, les recours et les effets organisationnels. La conformité ne répond pas à toute question éthique.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-082",
+    "chapter": 5,
+    "section": "5.9",
+    "level": 2,
+    "stem": "Un candidat doit pouvoir comprendre et contester une décision automatisée. Quel mécanisme est en jeu ?",
+    "options": [
+      "Équité et analyse des biais",
+      "Transparence et recours",
+      "Impact sur le travail et les ressources",
+      "Conformité juridique suffisante pour toute acceptabilité"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’analyse éthique examine les préjudices, l’équité, les recours et les effets organisationnels. La conformité ne répond pas à toute question éthique.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-083",
+    "chapter": 5,
+    "section": "5.9",
+    "level": 2,
+    "stem": "Une optimisation accélère les dossiers mais accroît fortement la charge et la consommation de calcul. Quel impact faut-il étudier ?",
+    "options": [
+      "Équité et analyse des biais",
+      "Transparence et recours",
+      "Impact sur le travail et les ressources",
+      "Conformité juridique suffisante pour toute acceptabilité"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "L’analyse éthique examine les préjudices, l’équité, les recours et les effets organisationnels. La conformité ne répond pas à toute question éthique.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-084",
+    "chapter": 5,
+    "section": "5.9",
+    "level": 3,
+    "stem": "Une équipe estime qu’aucune discussion éthique n’est nécessaire dès lors qu’un dispositif est légal. Quelle assimilation fait-elle ?",
+    "options": [
+      "Équité et analyse des biais",
+      "Transparence et recours",
+      "Impact sur le travail et les ressources",
+      "Conformité juridique suffisante pour toute acceptabilité"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "L’analyse éthique examine les préjudices, l’équité, les recours et les effets organisationnels. La conformité ne répond pas à toute question éthique.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-085",
+    "chapter": 5,
+    "section": "5.9",
+    "level": 2,
+    "stem": "Pour un classement automatisé de candidatures, quelles mesures concernent directement l’équité et la possibilité de contester ?",
+    "options": [
+      "Équité et analyse des biais",
+      "Transparence et recours",
+      "Impact sur le travail et les ressources",
+      "Conformité juridique suffisante pour toute acceptabilité"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’analyse éthique examine les préjudices, l’équité, les recours et les effets organisationnels. La conformité ne répond pas à toute question éthique.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-086",
+    "chapter": 5,
+    "section": "5.10",
+    "level": 2,
+    "stem": "Une équipe veut choisir entre API et RPA sans avoir confirmé le rôle de la ressaisie dans les retards. Quelle action précède le choix ?",
+    "options": [
+      "Confirmer les causes avant de choisir",
+      "Évaluer plusieurs résultats et effets indésirables",
+      "Généraliser sur un seul KPI favorable",
+      "Supposer que l’IA sera supérieure avant le pilote"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le cas numérique relie diagnostic, options, pilote et résultats. Un résultat isolé ou la nouveauté d’un outil ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-087",
+    "chapter": 5,
+    "section": "5.10",
+    "level": 2,
+    "stem": "Les réaffectations diminuent ; il reste à vérifier délai, erreurs par catégorie et satisfaction. Quelle démarche est décrite ?",
+    "options": [
+      "Confirmer les causes avant de choisir",
+      "Évaluer plusieurs résultats et effets indésirables",
+      "Généraliser sur un seul KPI favorable",
+      "Supposer que l’IA sera supérieure avant le pilote"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le cas numérique relie diagnostic, options, pilote et résultats. Un résultat isolé ou la nouveauté d’un outil ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-088",
+    "chapter": 5,
+    "section": "5.10",
+    "level": 3,
+    "stem": "Le délai baisse, mais les erreurs sur les tickets rares explosent ; la solution est tout de même déployée partout. Quelle erreur est commise ?",
+    "options": [
+      "Confirmer les causes avant de choisir",
+      "Évaluer plusieurs résultats et effets indésirables",
+      "Généraliser sur un seul KPI favorable",
+      "Supposer que l’IA sera supérieure avant le pilote"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le cas numérique relie diagnostic, options, pilote et résultats. Un résultat isolé ou la nouveauté d’un outil ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-089",
+    "chapter": 5,
+    "section": "5.10",
+    "level": 2,
+    "stem": "Un projet déclare le routage IA gagnant sans comparaison avec l’existant. Quelle supposition fait-il ?",
+    "options": [
+      "Confirmer les causes avant de choisir",
+      "Évaluer plusieurs résultats et effets indésirables",
+      "Généraliser sur un seul KPI favorable",
+      "Supposer que l’IA sera supérieure avant le pilote"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Le cas numérique relie diagnostic, options, pilote et résultats. Un résultat isolé ou la nouveauté d’un outil ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  },
+  {
+    "id": "c5-090",
+    "chapter": 5,
+    "section": "5.10",
+    "level": 3,
+    "stem": "Quelles pratiques rendent la décision de poursuivre un pilote argumentée ?",
+    "options": [
+      "Confirmer les causes avant de choisir",
+      "Évaluer plusieurs résultats et effets indésirables",
+      "Généraliser sur un seul KPI favorable",
+      "Supposer que l’IA sera supérieure avant le pilote"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Le cas numérique relie diagnostic, options, pilote et résultats. Un résultat isolé ou la nouveauté d’un outil ne suffit pas.",
+    "source": "https://app.notion.com/p/426825d2e0c781d3b066fc23f6d38dfa",
+    "transversal": false
+  }
+]

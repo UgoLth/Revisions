@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tar.gz
+.sites-local/
+*.log
+.test-cache/

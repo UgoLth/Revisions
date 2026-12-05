@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Fondamentaux des SI/TI",
+    "subtitle": "Comprendre les systèmes, leurs usages et leur valeur.",
+    "sections": 9,
+    "color": "sage",
+    "source": "426825d2e0c78178a584e4eb01b5496f",
+    "count": 70
+  },
+  {
+    "id": 2,
+    "title": "Modélisation des processus",
+    "subtitle": "Représenter les activités, les flux et les décisions.",
+    "sections": 10,
+    "color": "blue",
+    "source": "426825d2e0c78188b8fdd1f1376c45b8",
+    "count": 85
+  },
+  {
+    "id": 3,
+    "title": "Analyse et diagnostic",
+    "subtitle": "Passer des symptômes à un diagnostic argumenté.",
+    "sections": 9,
+    "color": "purple",
+    "source": "426825d2e0c7819b93b5d902f5c1aea6",
+    "count": 75
+  },
+  {
+    "id": 4,
+    "title": "Changement et amélioration",
+    "subtitle": "Concevoir, accompagner et mesurer les améliorations.",
+    "sections": 10,
+    "color": "orange",
+    "source": "426825d2e0c78123bf78f35b75e7603e",
+    "count": 80
+  },
+  {
+    "id": 5,
+    "title": "Technologies numériques",
+    "subtitle": "Choisir les outils selon les besoins et les risques.",
+    "sections": 10,
+    "color": "pink",
+    "source": "426825d2e0c781d3b066fc23f6d38dfa",
+    "count": 90
+  }
+]
