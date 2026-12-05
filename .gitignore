@@ -4,3 +4,12 @@ dist/
 .sites-local/
 *.log
 .test-cache/
+.env
+.env.*
+!.env.example
+coverage/
+.DS_Store
+Thumbs.db
+*.zip
+.vercel/
+.netlify/

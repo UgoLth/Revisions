@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client';
 import { STORAGE_KEY, emptyProgress, shuffle, filterQuestions, createSession, finishSession, validateProgress } from './engine.mjs';
 import './styles.css';
 
+const BASE_URL = import.meta.env?.BASE_URL || '/';
+
 type Question={id:string;chapter:number;section:string;level:number;stem:string;options:string[];correct:number[];explanation:string;source:string;transversal:boolean;update?:string;sources?:{section:string;url:string}[]};
 type Chapter={id:number;title:string;subtitle:string;sections:number;color:string;count:number;source:string};
 type Case={id:string;title:string;sector:string;description:string;context:string;minutes:number;chapters:number[];questions:Question[]};
@@ -35,13 +37,13 @@ function App(){
  const [dialog,setDialog]=useState<{title:string;body:string;label:string;action:()=>void}|null>(null);
  const [install,setInstall]=useState<any>(null); const inputRef=useRef<HTMLInputElement>(null);
  useEffect(()=>{
-  Promise.all(['chapters','chapter-1','chapter-2','chapter-3','chapter-4','chapter-5','transversal','cases'].map(f=>fetch(`/data/${f}.json`).then(r=>{if(!r.ok)throw Error('Chargement impossible');return r.json()}))).then(([chapters,...rest])=>{
+  Promise.all(['chapters','chapter-1','chapter-2','chapter-3','chapter-4','chapter-5','transversal','cases'].map(f=>fetch(`${BASE_URL}data/${f}.json`).then(r=>{if(!r.ok)throw Error('Chargement impossible');return r.json()}))).then(([chapters,...rest])=>{
    const cases=rest.pop(); const questions=rest.flat(); const lookup=Object.fromEntries([...questions,...cases.flatMap((c:Case)=>c.questions)].map((q:Question)=>[q.id,q]));
    try { const raw=localStorage.getItem(STORAGE_KEY); if(raw)setProgress(validateProgress(JSON.parse(raw),lookup) as Progress); } catch {setNotice('La sauvegarde locale est inaccessible ou incompatible. Tu peux importer une sauvegarde dans les réglages.');}
    setData({chapters,questions,cases,lookup});
   }).catch(()=>setLoadError('Impossible de charger les questions. Vérifie ta connexion puis réessaie.'));
   const prompt=(e:Event)=>{e.preventDefault();setInstall(e)}; window.addEventListener('beforeinstallprompt',prompt);
-  if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+  if('serviceWorker' in navigator)navigator.serviceWorker.register(`${BASE_URL}sw.js`,{scope:BASE_URL}).catch(()=>{});
   return ()=>window.removeEventListener('beforeinstallprompt',prompt);
  },[]);
  useEffect(()=>{if(data)try{localStorage.setItem(STORAGE_KEY,JSON.stringify(progress))}catch{setNotice('Le navigateur ne permet pas de sauvegarder ta progression. Exporte-la avant de fermer cette page.')}},[progress,data]);

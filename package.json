@@ -4,10 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "tsc --noEmit && vite build && node scripts/build-offline.mjs",
+    "dev": "vite --configLoader native --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --configLoader native && node scripts/build-offline.mjs",
     "test": "node --test tests/*.test.mjs",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "vite preview --configLoader native --host 127.0.0.1",
+    "check:dist": "node scripts/check-dist.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",
@@ -18,6 +19,10 @@
     "@types/react-dom": "^19.2.0",
     "typescript": "^5.9.3",
     "vite": "^7.2.0",
-    "jsdom": "^27.0.0"
+    "jsdom": "^27.0.0",
+    "esbuild": "^0.28.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }

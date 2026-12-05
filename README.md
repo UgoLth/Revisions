@@ -1,5 +1,7 @@
 # Révisions AOT5121
 
+Le projet est prêt à être poussé dans un dépôt Git et déployé sur GitHub Pages, Vercel ou Netlify. Voir le [guide de mise en ligne](DEPLOIEMENT.md) pour les commandes et les réglages. Node.js 24 est utilisé par le déploiement automatique.
+
 Application personnelle en français, React + TypeScript + Vite. Sans compte applicatif, serveur métier, base de données ni appel à une IA.
 
 ## Utilisation locale
@@ -40,6 +42,9 @@ Le build génère un service worker avec cache versionné du site et de tous les
 ```powershell
 npm.cmd test
 npm.cmd run build
+npm.cmd run check:dist
 ```
 
 Les tests vérifient la structure des 500 exercices, les filtres, la notation stricte, la sauvegarde, l’import et la reprise. Un test React dans un DOM simulé parcourt un quiz, la pause/reprise, les corrections, un cas complet et le dialogue de sauvegarde. Ces tests ne remplacent pas un contrôle visuel dans les navigateurs ni une relecture pédagogique. Le contenu n’utilise pas d’informations externes nécessaires à la résolution des questions.
+
+Le contrôle `check:dist` vérifie les ressources compilées, le manifeste, les banques et les réponses du service worker hors connexion. Les chemins fonctionnent à la racine d’un domaine ou sous le nom du dépôt GitHub Pages. Le cache est isolé par chemin d’hébergement.
