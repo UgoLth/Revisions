@@ -40,7 +40,8 @@ jobs:
           path: dist
 
   deploy:
-    if: github.event_name != 'pull_request'
+    # Keep repository upload separate from activating the public website.
+    if: github.event_name != 'pull_request' && vars.ENABLE_PAGES == 'true'
     needs: build
     runs-on: ubuntu-latest
     permissions:

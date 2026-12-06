@@ -31,8 +31,9 @@ Après le premier push :
 
 1. Ouvrir le dépôt GitHub puis **Settings → Pages**.
 2. Sous **Build and deployment → Source**, sélectionner **GitHub Actions**.
-3. Dans **Actions**, ouvrir **Vérifier et déployer sur GitHub Pages**, puis **Run workflow** sur `main` si le premier essai a précédé l’activation de Pages.
-4. Récupérer l’adresse dans le résultat du déploiement ou dans **Settings → Pages**.
+3. Dans **Settings → Secrets and variables → Actions → Variables**, créer la variable de dépôt `ENABLE_PAGES` avec la valeur `true` pour activer la publication. Sans cette variable, le code est vérifié mais aucun site n’est publié.
+4. Dans **Actions**, ouvrir **Vérifier et déployer sur GitHub Pages**, puis **Run workflow** sur `main`.
+5. Récupérer l’adresse dans le résultat du déploiement ou dans **Settings → Pages**.
 
 L’adresse habituelle est `https://TON-COMPTE.github.io/revision-aot5121/`. Le nom du dépôt est détecté automatiquement : les questions, icônes et le mode hors connexion fonctionnent sous ce sous-chemin. Un dépôt nommé `TON-COMPTE.github.io` utilise automatiquement `/`.
 
