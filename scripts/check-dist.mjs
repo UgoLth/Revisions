@@ -39,17 +39,30 @@ for (const ref of meta.FILES) {
 const cached = new Map(meta.FILES.map(url => [url, { cached: url }]));
 const deleted = [];
 const caches = {
-  open: async () => ({ match: async path => cached.get(path) }),
+  open: async () => ({ match: async path => cached.get(path), put: async (path,response) => { cached.set(path,response); } }),
   keys: async () => [meta.CACHE, `${meta.PREFIX}old`, 'another-application'],
   delete: async key => { deleted.push(key); return true; }
 };
 self.clients = { claim: async () => {} };
-vm.runInNewContext(worker, { self, caches, fetch: () => { throw Error('Une ressource précachée ne doit pas nécessiter le réseau.'); }, URL });
+const network = { available: false };
+const fetchMock = async () => {
+  if (!network.available) throw Error('Hors connexion');
+  return { ok: true, fresh: true, clone: () => ({ cached: base, version: 'fresh' }) };
+};
+vm.runInNewContext(worker, { self, caches, fetch: fetchMock, URL });
 for (const [pathname, mode, expected] of [[`${base}data/chapter-1.json`, 'cors', `${base}data/chapter-1.json`], [base, 'navigate', base]]) {
   let response;
   listeners.fetch({ request: { url: `${origin}${pathname}`, method: 'GET', mode }, respondWith: promise => { response = promise; } });
   assert.equal((await response)?.cached, expected, 'Le hors connexion doit servir les bonnes ressources.');
 }
+network.available = true;
+let freshPage;
+listeners.fetch({ request: { url: `${origin}${base}`, method: 'GET', mode: 'navigate' }, respondWith: promise => { freshPage = promise; } });
+assert.equal((await freshPage).fresh, true, 'La navigation en ligne doit récupérer la dernière interface.');
+network.available = false;
+let offlinePage;
+listeners.fetch({ request: { url: `${origin}${base}`, method: 'GET', mode: 'navigate' }, respondWith: promise => { offlinePage = promise; } });
+assert.equal((await offlinePage).version, 'fresh', 'La dernière interface doit rester disponible hors connexion.');
 let activation;
 listeners.activate({ waitUntil: promise => { activation = promise; } });
 await activation;
